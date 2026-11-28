@@ -1,0 +1,246 @@
+{
+ "date": "2026-11-29",
+ "status": "published",
+ "demo": false,
+ "checkedAt": [
+  "2026-11-29T07:20:43+08:00",
+  "2026-11-29T07:21:15+08:00",
+  "2026-11-29T07:21:33+08:00",
+  "2026-11-29T07:22:20+08:00",
+  "2026-11-29T07:24:26+08:00",
+  "2026-11-29T07:27:29+08:00"
+ ],
+ "publishedAt": "2026-11-29T07:45:00+08:00",
+ "keyTakeaways": [
+  {
+   "headline": "DNB's next phase: RM5.2b private funding, capacity running ahead of plan, and the government's exit now in sight",
+   "soWhat": "Five years on, Digital Nasional has RM5.2 billion in funding backed by CelcomDigi, Maxis and YTL Power, says demand is ahead of shareholder projections, and confirms MOF Inc keeps only a golden share with no funding obligations - the equity exit guided for early 4Q2026 effectively puts the national 5G network in private hands, and the funding load now sits on three listed MNOs whose shares have been sold down this year.",
+   "sectorKeys": [
+    "aiTelcoIct"
+   ],
+   "itemIds": [
+    "2026-11-29-ai-1"
+   ]
+  },
+  {
+   "headline": "A very light Saturday elsewhere: Sarawak's election and Sabah's floods dominated the news day; Vestland's 3Q is the only fresh corporate number",
+   "soWhat": "Vestland grew 3Q net profit 28.6% to RM14.1m with a RM1.8b order book and a new Kelantan infrastructure job - small-cap construction continues to convert public-sector work. Everything else in-window was politics, floods, global wires or commentary; the edition is honestly thin rather than padded.",
+   "sectorKeys": [
+    "construction"
+   ],
+   "itemIds": [
+    "2026-11-29-con-1"
+   ]
+  }
+ ],
+ "sectors": [
+  {
+   "sectorKey": "aiTelcoIct",
+   "theme": "DNB's capacity ramp and the shape of the government's exit - the one substantive weekend story in scope",
+   "items": [
+    {
+     "id": "2026-11-29-ai-1",
+     "headline": "DNB ramps up 5G capacity on RM5.2b MNO-backed funding; MOF Inc keeps golden share only as equity exit nears",
+     "verdict": "Watch",
+     "freshness": "current",
+     "publishedDate": "2026-11-28",
+     "detail": "Digital Nasional Bhd is ramping up network capacity after securing RM5.2 billion in funding backed by its three mobile network operator shareholders CelcomDigi Bhd, Maxis Bhd and YTL Power International Bhd, CEO Datuk Azman Ismail told The Edge in its Nov 30 weekly issue (published online 28 Nov). DNB says actual demand is ahead of what shareholders projected, with upgrades ongoing since it received a new 100MHz spectrum block in place of the block given to U Mobile, the second-network builder; DNB holds 200MHz of contiguous 3,300-3,500MHz mid-band, the largest in Malaysia. MOF Inc retains a special 'golden' share 'to safeguard national interest' but no longer has any funding obligations, with the parties working to complete the government's equity exit - previously guided for early 4Q2026 - effectively putting DNB in private hands.",
+     "soWhat": "The funding burden for the national 5G network now sits on three listed MNOs whose shares have been beaten down year-to-date, and their just-released 3Q results did not yet incorporate DNB's losses - watch how DNB support shows up in CelcomDigi/Maxis/YTL Power accounts from 4Q. EPF members are exposed too: the fund owns 13.62% of Maxis and 10.73% of CelcomDigi per November filings.",
+     "sources": [
+      {
+       "publisher": "The Edge",
+       "url": "https://theedgemalaysia.com/node/827734",
+       "title": "DNB set for next phase",
+       "date": "2026-11-28"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sectorKey": "propertyDevelopment",
+   "theme": "No verified in-window news within scope",
+   "items": []
+  },
+  {
+   "sectorKey": "construction",
+   "theme": "Vestland's steady quarter - small-cap D&B keeps converting, with a public-sector pivot under way",
+   "items": [
+    {
+     "id": "2026-11-29-con-1",
+     "headline": "Vestland 3Q net profit up 28.6% to RM14.1m on D&B progress; order book RM1.8b, new Kelantan infrastructure job",
+     "verdict": "Positive",
+     "freshness": "recent",
+     "publishedDate": "2026-11-27",
+     "detail": "Vestland Bhd posted a 28.6% year-on-year rise in net profit to RM14.1 million as revenue climbed 17.1% to RM250.9 million for 3QFY26 (ended Sept 30), propelled by its design-and-build segment - anchored by Pinnacle Ara Damansara, Council Home Taman Desa, Kajang Industrial Park and Armani Hallson KLCC - and by civil engineering works, largely a newly secured infrastructure project in Kelantan. Outstanding order book stands at RM1.8 billion as at September. For the nine months, revenue rose 19.8% to RM700.6 million and earnings 15.9% to RM34.1 million; building construction generated 84.6% of revenue, with RM525 million from design-and-build contracts. (The Star, citing a company release; published 27 Nov but missed by yesterday's listing sweep, so carried today with its actual date.)",
+     "soWhat": "A RM1.8b order book against RM700.6m nine-month revenue gives comfortable forward cover, and the Kelantan win marks a deliberate pivot into public-sector infrastructure to diversify away from private D&B - joint MD Datuk Liew Foo Heen flagged more public-sector participation ahead.",
+     "sources": [
+      {
+       "publisher": "The Star",
+       "url": "https://www.thestar.com.my/business/business-news/2026/11/27/vestland-posts-stronger-3q-earnings-order-book-at-rm18bil",
+       "title": "Vestland posts stronger 3Q earnings, order book at RM1.8bil",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sectorKey": "propertyInvestment",
+   "theme": "No verified in-window retail-property news",
+   "items": []
+  },
+  {
+   "sectorKey": "plantation",
+   "theme": "No verified in-window news within scope",
+   "items": []
+  },
+  {
+   "sectorKey": "capitalFinancing",
+   "theme": "No verified in-window licensed-moneylending news",
+   "items": []
+  },
+  {
+   "sectorKey": "consumerFinancing",
+   "theme": "No verified in-window civil-servant financing news",
+   "items": []
+  },
+  {
+   "sectorKey": "cablesManufacturing",
+   "theme": "No verified in-window news within scope",
+   "items": []
+  },
+  {
+   "sectorKey": "buildingMaterialsIbs",
+   "theme": "No verified in-window IBS/wall-panel or watchlist news",
+   "items": []
+  },
+  {
+   "sectorKey": "hotels",
+   "theme": "No verified in-window news within scope",
+   "items": []
+  }
+ ],
+ "sectorCoverage": {
+  "aiTelcoIct": "1 item: DNB's RM5.2b MNO-backed funding, capacity ramp and government equity-exit update from The Edge's Nov 30 weekly (teaser published 28 Nov; full interview in print).",
+  "propertyDevelopment": "No verified in-window news within scope. EdgeProp's one new piece (Westin Residences Penang 90% take-up) is an unlisted-developer marketing item - logged, not itemised.",
+  "construction": "1 item: Vestland's 3QFY26 results (Star, 27 Nov) - missed by yesterday's listing sweep and carried with its actual date.",
+  "propertyInvestment": "No verified in-window retail-property news.",
+  "plantation": "No verified in-window news within scope.",
+  "capitalFinancing": "No verified in-window licensed-moneylending news.",
+  "consumerFinancing": "No verified in-window civil-servant financing news.",
+  "cablesManufacturing": "No verified in-window news within scope.",
+  "buildingMaterialsIbs": "No verified in-window IBS/wall-panel or watchlist news.",
+  "hotels": "No verified in-window news within scope."
+ },
+ "generalCoverage": [
+  "Edition window: from the 28 Nov edition's verified cutoff (07:29:17 MYT 28 Nov) to 07:27:29 MYT (actual final recheck: feeds refreshed 07:27:10, Edge homepage re-read 07:27:29 - nothing new). Saturday was a light business-news day - the Sarawak state election and Sabah floods dominated the portals. The Edge was checked via the cloud browser: all 16 listing nodes above 827733 resolved with created epochs via in-page fetch, all in-window; the rest were election, foreign or utility news. Bursa filings were checked via the KLSE Screener mirror: no Saturday filings (market closed), and page-1's latest 27 Nov filing (7:24pm) matches yesterday's capture cutoff, so no late-Friday filings were missed. The Star's business listing was swept in the browser (28-29 Nov links; RSS 404s) and EdgeProp's listing likewise (one new content ID).",
+  "Coverage is complete within the stated sources, period and sector scope - not exhaustive. The Malaysian Reserve stayed Cloudflare-terminal under the no-challenge-bypass rule. Bernama's feed URL now returns a 404 page after four days of save-failures; Bernama content still reached coverage via Malay Mail/BH/Star rewrites. KiniBiz has been stale since September 2026. Malaysiakini's feed fetched but parsed no items. TNGlobal's main feed 403s daily; its WP API fallback returned a byte-identical response to yesterday (suspected stale cache - treated as no new content, flagged here). Sinar Harian's undated listing and the MOF/MCMC sites are not statically extractable."
+ ],
+ "watchlistCoverage": [
+  "No item-level watchlist flags today: no watchlist company was named as a party in any in-window story.",
+  "Bursa page-1 check: no Saturday filings and no new watchlist-company filings after yesterday's 7:24pm capture cutoff.",
+  "Southern Cable: the 27 Nov 5:48pm substantial-shareholder-change filing remains body-unreadable from the mirror - unverified, no flag.",
+  "Kitacon: the three ~5:32pm 27 Nov shareholding notices remain unreadable from the mirror - unverified, no flag.",
+  "Chin Hin Group Bhd: 3Q results filed 26 Nov 6:29pm - numbers still unverified as no press coverage has appeared through this cutoff; carried.",
+  "GDB Holdings: flag stands - no filing 26-28 Nov.",
+  "Crest Group: flag stands - UCREST is a different entity, not watchlist Crest Group.",
+  "Zetrix AI (context, not watchlist): the Macquarie injunction hearing is Monday 1 Dec - watch for the outcome in tomorrow's edition."
+ ],
+ "sourceTally": [
+  {
+   "source": "The Edge",
+   "scanned": 16,
+   "used": 1,
+   "status": "checked",
+   "note": "via cloud browser listing + in-page fetch",
+   "publishers": [
+    "The Edge"
+   ]
+  },
+  {
+   "source": "Malay Mail",
+   "scanned": 56,
+   "used": 0,
+   "status": "checked",
+   "note": "money + malaysia RSS",
+   "publishers": []
+  },
+  {
+   "source": "NST / Business Times",
+   "scanned": 50,
+   "used": 0,
+   "status": "checked",
+   "note": "RSS",
+   "publishers": []
+  },
+  {
+   "source": "FMT",
+   "scanned": 50,
+   "used": 0,
+   "status": "checked",
+   "note": "RSS",
+   "publishers": []
+  },
+  {
+   "source": "The Sun",
+   "scanned": 10,
+   "used": 0,
+   "status": "checked",
+   "note": "RSS",
+   "publishers": []
+  },
+  {
+   "source": "Berita Harian",
+   "scanned": 50,
+   "used": 0,
+   "status": "checked",
+   "note": "RSS",
+   "publishers": []
+  },
+  {
+   "source": "TNGlobal",
+   "scanned": 0,
+   "used": 0,
+   "status": "checked",
+   "note": "main feed 403; WP API fallback byte-identical to yesterday - suspected stale cache",
+   "publishers": []
+  },
+  {
+   "source": "The Star",
+   "scanned": 29,
+   "used": 1,
+   "status": "checked",
+   "note": "browser listing sweep + curl bodies",
+   "publishers": [
+    "The Star"
+   ]
+  },
+  {
+   "source": "The Malaysian Reserve",
+   "scanned": 0,
+   "used": 0,
+   "status": "blocked",
+   "note": "Cloudflare-terminal under the no-solver rule",
+   "publishers": []
+  },
+  {
+   "source": "EdgeProp",
+   "scanned": 1,
+   "used": 0,
+   "status": "checked",
+   "note": "browser listing sweep",
+   "publishers": []
+  },
+  {
+   "source": "Bursa announcements",
+   "scanned": 0,
+   "used": 0,
+   "status": "checked",
+   "note": "page-1 check via KLSE Screener mirror; no Saturday filings",
+   "publishers": [
+    "Bursa announcement (via KLSE Screener mirror)"
+   ]
+  }
+ ]
+}

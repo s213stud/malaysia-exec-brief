@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "checkSources": [
+  "The Edge",
+  "Malay Mail",
+  "NST / Business Times",
+  "FMT",
+  "The Sun",
+  "Berita Harian",
+  "TNGlobal",
+  "The Star",
+  "The Malaysian Reserve",
+  "EdgeProp",
+  "Bursa announcements"
+ ],
+ "note": "All listed portals attempted. 2 items on a very light Saturday business-news day (Sarawak election and Sabah floods dominated coverage): DNB's RM5.2b-funded capacity ramp and government equity-exit update (Edge weekly teaser), and Vestland's 3QFY26 results (Star, published 27 Nov, missed by yesterday's listing sweep and itemised today with its actual date). No new watchlist flags. TMR Cloudflare-terminal; Bernama feed now 404s; KiniBiz stale; Malaysiakini parsed empty; TNGlobal WP fallback byte-identical to yesterday (suspected stale cache). GDB and Crest flags stand; Chin Hin 3Q numbers still unverified (no press through this cutoff). Zetrix: Macquarie injunction hearing Monday 1 Dec - watch."
+}
