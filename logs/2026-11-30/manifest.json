@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "checkSources": [
+  "The Edge",
+  "Malay Mail",
+  "NST / Business Times",
+  "FMT",
+  "The Sun",
+  "Berita Harian",
+  "TNGlobal",
+  "The Star",
+  "The Malaysian Reserve",
+  "EdgeProp",
+  "Bursa announcements"
+ ],
+ "note": "All listed portals attempted. 1 item on a light Monday-morning window: Fahmi on two MCMC licensing models for e-commerce platforms. FMT feed host moved to cms.freemalaysiatoday.com (old URL 403s). TMR Cloudflare-terminal; Bernama 404; KiniBiz empty; Malaysiakini parsed empty. No watchlist flags. Zetrix: Macquarie injunction hearing is on 1 Dec, which is Tuesday (tomorrow) - earlier notes calling it Monday had the weekday wrong."
+}

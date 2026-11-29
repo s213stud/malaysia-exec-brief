@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-30",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-11-30T07:21:56+08:00",
+    "2026-11-30T07:22:10+08:00",
+    "2026-11-30T07:22:24+08:00",
+    "2026-11-30T07:25:01+08:00",
+    "2026-11-30T07:26:00+08:00",
+    "2026-11-30T07:26:02+08:00"
+  ],
+  "publishedAt": "2026-11-30T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "E-commerce platforms may face two licences: MCMC for online harms, KPDN for consumers",
+      "soWhat": "Fahmi says the government leans toward two licensing models and is ready to activate licensing if needed; KPDN's e-commerce bill is due by mid-2027. Marketplaces should plan for dual-regulator compliance.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-11-30-ai-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "E-commerce regulation takes shape: two licensing models under study",
+      "items": [
+        {
+          "id": "2026-11-30-ai-1",
+          "headline": "Government weighs two licensing models for e-commerce platforms: MCMC licences for online harms, KPDN rules for consumer matters",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-11-29",
+          "detail": "The Ministry of Communications and MCMC are examining two licensing models for e-commerce platforms to address online harms and protect consumers, Communications Minister and government spokesperson Datuk Seri Fahmi Fadzil said after a workshop on prohibited online goods and services on Sunday. MCMC would issue licences covering online-harm obligations, while consumer-related matters would be regulated by the Ministry of Domestic Trade and Cost of Living (KPDN), which is drafting its own e-commerce bill expected by mid-2027. The ministry and MCMC are prepared to activate a licensing mechanism should the need arise. The workshop, the first of its kind, brought together more than 13 e-commerce platforms and government agencies and agreed guidelines for identifying prohibited products (dangerous drugs, child sexual abuse material, firearms and similar) under existing laws. This follows the e-Commerce Bill item of 28 Nov, where KPDN told Parliament the bill would target algorithmic manipulation and discriminatory pricing.",
+          "soWhat": "Platforms now face a possible two-regulator regime: an MCMC licence for online-harm duties on top of KPDN consumer-protection rules under the mid-2027 bill. Marketplaces and logistics or payment partners should expect compliance scope and content-takedown obligations to widen, and the licensing trigger is left open ('should the need arise').",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827790",
+              "title": "Govt looking at two licensing models for e-commerce platforms, says Fahmi",
+              "date": "2026-11-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window news within scope",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "1 item: Fahmi on two MCMC licensing models for e-commerce platforms (The Edge, dateline 29 Nov). Four bylined StarBiz columns on data centres, Pentamaster, petrochemicals and Alliance Bank read or scanned and logged, not itemised; the Citaglobal DC piece analyses the 17 Nov MoU already itemised.",
+    "propertyDevelopment": "No verified in-window news within scope. Berita Harian's Setia EcoHill 2 Business Park 85% take-up piece restates the figure seen and not itemised on 19 Nov (duplicate). EdgeProp's three new pieces are project-profile Reviews, not news.",
+    "construction": "No verified in-window news within scope.",
+    "propertyInvestment": "No verified in-window news within scope.",
+    "plantation": "No verified in-window news within scope.",
+    "capitalFinancing": "No verified in-window news within scope.",
+    "consumerFinancing": "No verified in-window news within scope.",
+    "cablesManufacturing": "No verified in-window news within scope.",
+    "buildingMaterialsIbs": "No verified in-window news within scope.",
+    "hotels": "No verified in-window news within scope."
+  },
+  "generalCoverage": [
+    "Edition window: from the 29 Nov edition's verified cutoff (07:27:29 MYT 29 Nov) to 07:26:02 MYT 30 Nov (actual final recheck: feeds 07:26:00, Edge homepage 07:26:02, nothing newer than node 827794). Light window: the Sarawak election and Sabah floods still dominated. The Edge: 10 listing nodes above 827779 resolved with created epochs via in-page fetch, all in-window. Bursa mirror page-1 check at 07:22: all 30 rows dated 27 Nov (latest 7:24pm), so no weekend or Monday-morning filings. The Star business listing and EdgeProp listing were swept in the browser.",
+    "Coverage is complete within the stated sources, period and sector scope - not exhaustive. The Malaysian Reserve stayed Cloudflare-terminal under the no-challenge-bypass rule. FMT's feed moved: the old URL now returns 403 and the cms.freemalaysiatoday.com host was used instead. Bernama's feed URL returns a 404 page; KiniBiz returned an empty response (stale since Sep 2026); Malaysiakini parsed no items; TNGlobal's main feed 403s daily and its WP fallback had zero in-window posts. Sinar Harian's undated listing and MOF/MCMC sites are not statically extractable."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa page-1 check: no weekend or Monday-morning filings, so no new watchlist-company filings since the 28 Nov capture.",
+    "Southern Cable: the 27 Nov 5:48pm substantial-shareholder-change filing remains body-unreadable from the mirror - unverified, no flag.",
+    "Kitacon: the three ~5:32pm 27 Nov shareholding notices remain unreadable from the mirror - unverified, no flag.",
+    "Chin Hin Group Bhd: 3Q results filed 26 Nov 6:29pm - numbers still unverified, no press coverage through this cutoff; carried.",
+    "GDB Holdings: flag stands - no filing 26-30 Nov.",
+    "Crest Group: flag stands - UCREST is a different entity, not watchlist Crest Group.",
+    "Zetrix AI (context, not watchlist): the Macquarie injunction hearing is on 1 Dec, which is a Tuesday (tomorrow). Earlier notes called it Monday; the weekday was wrong."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "via cloud browser listing + in-page fetch",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 52,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia RSS",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS via cms host (old URL 403)",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "main feed 403; WP API fallback, zero in-window",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "browser listing sweep + curl bodies",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare-terminal under the no-solver rule",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 3,
+      "used": 0,
+      "status": "checked",
+      "note": "browser listing sweep",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "page-1 check via KLSE Screener mirror; no weekend filings",
+      "publishers": [
+        "Bursa announcement (via KLSE Screener mirror)"
+      ]
+    }
+  ]
+}
