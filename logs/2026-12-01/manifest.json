@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "checkSources": [
+  "The Edge",
+  "Malay Mail",
+  "NST / Business Times",
+  "FMT",
+  "The Sun",
+  "Berita Harian",
+  "TNGlobal",
+  "The Star",
+  "The Malaysian Reserve",
+  "EdgeProp",
+  "Bursa announcements"
+ ],
+ "note": "All listed portals attempted. 15 items across 6 sectors. Heavier window: 30 Nov 3Q results (Mah Sing, UOA, IOI Corp, HeiTech Padu, Zetrix AI) plus TM's formal acceptance of the RM2.7b Salam cable USP job. TMR Cloudflare-terminal; Bernama fetch failed; KiniBiz stale; Malaysiakini parsed empty; NST headline-only. No watchlist item flags; Zetrix Macquarie injunction hearing is today, 1 Dec (Tuesday), no outcome by the 07:27 cutoff."
+}

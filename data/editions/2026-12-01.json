@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-01",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-01T07:21:30+08:00",
+    "2026-12-01T07:22:21+08:00",
+    "2026-12-01T07:23:19+08:00",
+    "2026-12-01T07:24:42+08:00",
+    "2026-12-01T07:26:44+08:00",
+    "2026-12-01T07:27:13+08:00"
+  ],
+  "publishedAt": "2026-12-01T07:35:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "TM formally accepts the RM2.7b Salam submarine-cable USP job, works from 15 Dec",
+      "soWhat": "Signed terms give TM 25-year owner-operator economics on the national cable spine; reserved fibre pairs shape wholesale capacity for data-centre and backhaul demand.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-01-ai-1"
+      ]
+    },
+    {
+      "headline": "Zetrix AI’s 3Q shows the strain behind the sukuk chain: profit -34.4%, cash down to RM194.1m, negative working capital",
+      "soWhat": "The Macquarie winding-up injunction hearing is today, 1 Dec; Kenanga says the unit-trust loss could push Bintulu Port into a 4Q loss. A fresh 511.83m-option ESOS offer adds a dilution watch.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-01-ai-2",
+        "2026-12-01-ai-3",
+        "2026-12-01-ai-4"
+      ]
+    },
+    {
+      "headline": "Developer 3Q results split: Mah Sing grows, UOA flat on tax, UEM Sunrise discounts its South Africa exit",
+      "soWhat": "Demand for affordable product is holding while sales momentum thins elsewhere; IOI Properties’ 3.88% SGD notes mark the current cost of offshore funding.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-01-pd-1",
+        "2026-12-01-pd-2",
+        "2026-12-01-pd-3",
+        "2026-12-01-pd-4"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "TM signs on for the RM2.7b Salam cable; Zetrix’s 3Q exposes the strain behind the sukuk chain",
+      "items": [
+        {
+          "id": "2026-12-01-ai-1",
+          "headline": "TM Tech formally accepts the RM2.7b Salam submarine-cable USP appointment: three work packages, construction from 15 Dec, 25-year operations",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Telekom Malaysia’s wholly owned TM Technology Services Sdn Bhd has formally accepted its appointment as Universal Service Provider for the Salam (Saluran Malaysia) submarine cable system under the second Universal Service Provision plan. The RM2.7 billion project is split into three work packages of about RM700 million, RM1.2 billion and RM800.4 million; works begin 15 December 2026 with a 36-month construction period, after which TM will own and operate the system for 25 years, with four fibre pairs reserved. This follows the government approval itemised in the 18 Nov edition.",
+          "soWhat": "The award now has signed terms: TM locks in 25-year owner-operator economics on the national cable spine, and the reserved fibre pairs shape future wholesale capacity for data-centre and telco backhaul demand.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827961",
+              "title": "Telekom Malaysia to own, operate RM2.7b Salam submarine cable system for 25 years",
+              "date": "2026-11-30"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/tm-unit-in-rm27bil-submarine-cable-project-deal",
+              "title": "TM unit in RM2.7bil submarine cable project deal",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-2",
+          "headline": "Zetrix AI 3Q net profit falls 34.4% to RM144.54m as development costs jump RM1.16b; current liabilities exceed current assets",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Zetrix AI Bhd’s 3Q net profit fell 34.4% to RM144.54 million with revenue down 23.6%, while capitalised development costs jumped RM1.16 billion in the quarter. Cash fell to RM194.1 million from RM533.06 million, borrowings stand at about RM2.2 billion and current liabilities now exceed current assets. The filing also discloses a RM353.13 million Inland Revenue Board claim and the continuing suspension of its JPJ service. The balance-sheet strain sits behind the sukuk remediation chain itemised since 20 Nov (Bursa rejection, appeal, dividend deferral request to 31 Dec, and the RM147.9m Bintulu Port unit-trust loss).",
+          "soWhat": "The sukuk stress is now paired with a thinner cash buffer, RM2.2b of borrowings and negative working capital; the Macquarie winding-up injunction hearing is today, 1 Dec, and its outcome sets the next leg of the chain.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827959",
+              "title": "Zetrix AI's development costs jump RM1.16b in 3Q; current liabilities exceed current assets",
+              "date": "2026-11-30"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714099",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-3",
+          "headline": "Zetrix AI makes a fresh 511.83m share-option offer at 4.51 sen after its earlier 788.83m offer lapsed",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Zetrix AI announced a fresh offer of 511.83 million share options at 4.51 sen each, after its previous offer of 788.83 million options lapsed (bourse filing via The Edge).",
+          "soWhat": "A second, smaller option grant lands while the group is asking creditors for time; watch take-up, dilution and any link to funding the sukuk remediation.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827960",
+              "title": "Zetrix AI makes fresh 512 mil share option offer after previous 789 mil offer lapses",
+              "date": "2026-11-30"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714115",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-4",
+          "headline": "Bintulu Port could sink into the red on Zetrix-sukuk unit-trust losses, Kenanga flags; target price cut to RM6.00",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Kenanga Research says the RM147.9 million loss on unit trusts exposed to Zetrix AI sukuk is roughly twice Bintulu Port’s year-to-date earnings and could push the port operator into a fourth-quarter loss, treating it as a one-off; it cut its target price to RM6.00 from RM7.00 (attributed analyst note). This follows the 28 Nov item on Bintulu Port flagging the paper loss itself.",
+          "soWhat": "The first quantified sell-side read on the sukuk fallout for a listed issuer; watch whether other unit-trust holders disclose similar hits as fund valuations finalise.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827825",
+              "title": "Bintulu Port could sink into red over unit trust losses, Kenanga flags",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-5",
+          "headline": "Gigabyte probes possible diversion of Malaysia-bound Nvidia AI hardware to China, Bloomberg reports",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Taiwan’s Gigabyte is investigating the possible diversion of Malaysia-bound Nvidia AI server hardware to China, Bloomberg reported. The probe follows last week’s reporting that Nvidia Blackwell chips turned up at a China site (28 Nov edition).",
+          "soWhat": "If diversion is confirmed, Malaysia’s AI-hardware import chain lands inside US export-control scrutiny; data-centre builders counting on Nvidia racks face both supply and compliance risk.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/11/30/taiwans-gigabyte-probes-possible-diversion-of-malaysia-bound-nvidia-ai-hardware-to-china/245389",
+              "title": "Taiwan's Gigabyte probes possible diversion of Malaysia-bound Nvidia AI hardware to China",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-6",
+          "headline": "Anwar assures Malaysia has sufficient energy supply for the next two years despite data-centre demand",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Prime Minister Anwar Ibrahim said Malaysia has sufficient energy supply for the next two years despite data-centre demand, pointing also to cross-border links under the Asean Power Grid.",
+          "soWhat": "Near-term power availability for data-centre builds is affirmed at the headline level; the explicit two-year horizon tells operators that beyond 2028 supply depends on grid upgrades and regional imports.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/11/30/anwar-assures-malaysia-has-sufficient-energy-supply-for-next-two-years-despite-data-centre-demand/245419",
+              "title": "Anwar assures Malaysia has sufficient energy supply for next two years despite data centre demand",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-7",
+          "headline": "Fahmi tells MCMC to study quantum-safe communications to protect national data from foreign espionage",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Communications Minister Fahmi Fadzil has directed MCMC to study quantum-safe communications, citing the need to protect Malaysia’s national data from foreign espionage; the study sits alongside the national critical infrastructure (NCII) protection agenda.",
+          "soWhat": "An early signal of a national migration path toward quantum-resistant encryption; telcos and critical-infrastructure operators should track the study’s scope for future compliance obligations.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/11/30/fahmi-tells-mcmc-to-study-quantum-safe-communications-to-protect-malaysias-national-data-from-foreign-espionage/245388",
+              "title": "Fahmi tells MCMC to study quantum-safe communications to protect Malaysia’s national data from foreign espionage",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-ai-8",
+          "headline": "HeiTech Padu swings to a RM29.84m 3Q net loss even as revenue grows 39.9% to RM105m",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "HeiTech Padu Bhd posted a 3Q net loss of RM29.84 million against a RM473,000 net profit a year earlier, on revenue up 39.9% to RM105 million. Its two big government system-integration jobs are mid-delivery: NIISe is 36.75% complete and the JPJ REVAMP project 64.46% complete.",
+          "soWhat": "Losses are landing while two flagship government platforms are still being built, pointing at cost-recognition or delivery pressure; margin recovery now hinges on NIISe and JPJ REVAMP milestones.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/11/30/heitech-padu-records-40-revenue-growth-in-3q",
+              "title": "HeiTech Padu records 40% revenue growth in 3Q",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "3Q results: Mah Sing grows, UOA flat on tax, UEM Sunrise tries South Africa exit again",
+      "items": [
+        {
+          "id": "2026-12-01-pd-1",
+          "headline": "Mah Sing 3Q net profit rises 3.2% to RM68.39m as revenue climbs 11% to RM705.98m",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "Mah Sing Group Bhd’s 3Q net profit rose 3.2% to RM68.39 million on revenue up 11% to RM705.98 million. For the nine months, property-development revenue grew 7% to RM1.57 billion while the manufacturing segment’s revenue fell 5.9%.",
+          "soWhat": "Affordable-housing demand is still carrying the development engine; the drag is manufacturing, so read margins segment by segment rather than from the headline.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/11/30/mah-sing-posts-stronger-3q-earnings-as-revenue-climbs-11pc/245360",
+              "title": "Mah Sing posts stronger 3Q earnings as revenue climbs 11pc",
+              "date": "2026-11-30"
+            },
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918566/mah-sing%E2%80%99s-3q-revenue-rises-11-rm706m",
+              "title": "Mah Sing’s 3Q revenue rises 11% to RM706m",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-pd-2",
+          "headline": "UOA Development 3Q net profit edges up 0.7% to RM116.48m on a lower tax line as revenue falls 15.6%",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "UOA Development Bhd’s 3Q net profit rose 0.7% to RM116.48 million, held up by lower tax, while revenue fell 15.6%. Nine-month property sales totalled RM485.8 million with unbilled sales of RM515.8 million (results filed 27 Nov, reported 30 Nov).",
+          "soWhat": "Operating momentum is soft: profit growth came from tax, not sales, and RM515.8 million of unbilled sales gives limited forward cover.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918559",
+              "title": "UOA Development 3Q net profit edges up on lower tax",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-pd-3",
+          "headline": "UEM Sunrise makes a third attempt to exit its South African unit, at less than half the original asking price",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "UEM Sunrise Bhd is selling its 80.4% stake in South Africa’s Roc-Union for 64.3 million rand (about RM15.2 million), less than half the price sought when the exit was first attempted in 2022. This is the group’s third attempt to dispose of the unit.",
+          "soWhat": "A third attempt at a deep discount shows the cost of the legacy overseas book; completion would finally clear the South African exposure from the portfolio.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827926",
+              "title": "UEM Sunrise makes third attempt to exit South African unit at half its original asking price",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-01-pd-4",
+          "headline": "IOI Properties prices S$200m (about RM639m) of medium-term notes at 3.88%, due December 2029",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "IOI Properties Group Bhd priced S$200 million (about RM639 million) of medium-term notes at 3.88%, maturing 7 December 2029, with a listing on the Singapore Exchange.",
+          "soWhat": "Singapore-dollar funding stays open for Malaysian developers with SGD assets; 3.88% for three years sets a current reference point for cross-currency funding decisions.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/11/30/ioi-properties-prices-s200mil-medium-term-notes-at-388",
+              "title": "IOI Properties prices S$200mil medium-term notes at 3.88%",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "IOI Corp: headline up, underlying down",
+      "items": [
+        {
+          "id": "2026-12-01-pl-1",
+          "headline": "IOI Corp 1QFY27 PBT rises to RM509.4m, but underlying profit slips 9%; plantation segment up 17%",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "IOI Corporation Bhd’s 1QFY2027 profit before tax rose to RM509.4 million from RM487 million a year earlier, but excluding forex and fair-value items underlying PBT fell 9%. The plantation segment’s profit rose 17% to RM496.7 million on better palm-product prices and volumes.",
+          "soWhat": "Headline growth leans on non-operating items while underlying earnings soften; the plantation division remains the earnings anchor.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/ioi-corps-1q-profit-rises-on-stronger-performance",
+              "title": "IOI Corp's 1Q profit rises on stronger performance",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "YTL REIT locks in 15-year Niseko lease income",
+      "items": [
+        {
+          "id": "2026-12-01-hotels-1",
+          "headline": "YTL Hospitality REIT leases Moxy Niseko to Niseko Village for 15 years from 1 Dec at RM8.66m a year, with 5% step-ups every five years",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-11-30",
+          "detail": "YTL Hospitality REIT signed a 15-year lease for the Moxy Niseko hotel with Niseko Village K.K., a YTL Corporation subsidiary, from 1 December 2026. Annual rent is about RM8.66 million for the first five years, stepping up 5% every five years. The lease is a related-party transaction.",
+          "soWhat": "Long-dated, escalating JPY rental income with built-in growth for the REIT, though the related-party terms deserve a governance note for unitholders.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/11/30/ytl-hospitality-reit-leases-moxy-niseko-for-15-years",
+              "title": "YTL Hospitality REIT leases Moxy Niseko for 15 years",
+              "date": "2026-11-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "8 items: TM’s formal acceptance of the Salam USP job (The Edge + The Star, 30 Nov), Zetrix AI 3Q and fresh ESOS offer (The Edge + Bursa mirror), Kenanga on Bintulu Port’s Zetrix-sukuk exposure (attributed), Gigabyte’s Nvidia-diversion probe (Malay Mail, Bloomberg-sourced), Anwar’s two-year energy assurance, Fahmi’s quantum-safe study directive (Malay Mail), HeiTech Padu’s 3Q loss (The Star). The Star’s Axiata management-change story and its TA Securities, BIMB (TIME) and RHB (SOP) analyst-note pieces were read and logged, not itemised.",
+    "propertyDevelopment": "4 items: Mah Sing 3Q (Malay Mail + EdgeProp), UOA Development 3Q (EdgeProp, filed 27 Nov and reported 30 Nov), UEM Sunrise’s third South Africa exit attempt (The Edge), IOI Properties’ SGD MTN pricing (The Star). EdgeProp’s PAC/PHB RM7b piece read and logged, not itemised.",
+    "construction": "No verified in-window news within scope. Econpile coverage is an attributed CIMB Securities analyst note (The Star), logged not itemised.",
+    "propertyInvestment": "No verified in-window news within scope (retail scope only).",
+    "plantation": "1 item: IOI Corp 1QFY27 (The Star). Sarawak Oil Palms coverage is an attributed RHB Research analyst note, logged not itemised.",
+    "capitalFinancing": "No verified in-window news within scope.",
+    "consumerFinancing": "No verified in-window news within scope.",
+    "cablesManufacturing": "No verified in-window news within scope. Southern Cable’s 30 Nov filings are logged under the watchlist; bodies unreadable from the mirror.",
+    "buildingMaterialsIbs": "No verified in-window news within scope (IBS/wall-panel and named-watchlist scope only).",
+    "hotels": "1 item: YTL Hospitality REIT’s 15-year Moxy Niseko lease (The Star)."
+  },
+  "generalCoverage": [
+    "Edition window: from the 30 Nov edition’s verified cutoff (07:26:02 MYT 30 Nov) to 07:27:13 MYT 1 Dec (actual final rechecks: Edge homepage 07:26:44, feeds 07:26:58-07:27:13). A heavier results-day window: the Edge returned 24 in-window listing nodes (created epochs resolved via in-page fetch), the Star’s listing carried about 37 business links, and the Bursa mirror capture held 690 filings (647 dated 30 Nov; none dated 1 Dec before the open).",
+    "Coverage is complete within the stated sources, period and sector scope - not exhaustive. The Malaysian Reserve stayed Cloudflare-terminal under the no-challenge-bypass rule. Bernama’s feed fetch failed; KiniBiz is stale (0 in-window, quiet since Sep 2026); Malaysiakini parsed no items; TNGlobal’s main feed 403s and its WP fallback held 9 in-window posts, all out of scope; NST bodies are not statically extractable (headline-only source); Sinar Harian’s undated listing and the MOF/MCMC sites are not statically extractable."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa mirror capture at 07:23:19 MYT: no 1 Dec pre-open filings. Tuju Setia filed its quarterly results at 5:40pm 30 Nov (filing body unreadable from the mirror, unverified; no press coverage by cutoff).",
+    "Pesona: routine share-buyback filing 5:39pm 30 Nov. Chin Hin Group Bhd: two filings 30 Nov (5:06pm and 6:22pm), bodies unreadable from the mirror, unverified.",
+    "Southern Cable: Changes in Shareholdings 5:52pm 30 Nov plus an Additional Listing 11:49am 30 Nov; bodies unreadable from the mirror, unverified.",
+    "GDB Holdings, Crest Group, Kitacon, OKA, Master Tec, TCS, Inta Bina, Nestcon: no new filings seen in the capture.",
+    "Zetrix AI (context, not watchlist): the Macquarie injunction hearing is today, 1 Dec (Tuesday). No outcome was reported by the 07:27 cutoff; the next check should pick it up."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 24,
+      "used": 5,
+      "status": "checked",
+      "note": "via cloud browser listing + in-page fetch",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 63,
+      "used": 4,
+      "status": "checked",
+      "note": "money + malaysia RSS; bodies via browser DOMParser",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS, headline-only",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS via cms host",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 9,
+      "used": 0,
+      "status": "checked",
+      "note": "main feed 403; WP API fallback",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 37,
+      "used": 5,
+      "status": "checked",
+      "note": "browser listing sweep + curl bodies",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare-terminal under the no-solver rule",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 3,
+      "used": 2,
+      "status": "checked",
+      "note": "browser listing sweep",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 9,
+      "used": 2,
+      "status": "checked",
+      "note": "KLSE Screener mirror capture; bodies unreadable",
+      "publishers": [
+        "Bursa announcement (via KLSE Screener mirror)"
+      ]
+    }
+  ]
+}

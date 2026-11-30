@@ -1,0 +1,78 @@
+{
+ "complete": true,
+ "note": "690 filings captured at 07:23:19 MYT across the mirror pages (647 dated 30 Nov down to the 27 Nov overlap): 647 dated 30 Nov, 41 dated 27 Nov, one each 28/29 Nov; no 1 Dec pre-open filings. Bodies unreadable from the mirror; watchlist-company filings logged below remain unverified unless corroborated by press coverage.",
+ "results": [
+  {
+   "title": "30 Nov ZETRIX AI BERHAD Financial Results 5:39pm (quarterly results)",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714099",
+   "opened": false,
+   "decision": "included",
+   "reason": "filing mirrored; body unreadable from mirror; contents corroborated via The Edge coverage",
+   "itemId": "2026-12-01-ai-2"
+  },
+  {
+   "title": "30 Nov ZETRIX AI BERHAD General Announcement (fresh ESOS offer)",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714115",
+   "opened": false,
+   "decision": "included",
+   "reason": "filing mirrored; body unreadable from mirror; contents corroborated via The Edge coverage",
+   "itemId": "2026-12-01-ai-3"
+  },
+  {
+   "title": "30 Nov TUJU SETIA BERHAD Financial Results 5:40pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11713830",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "watchlist company; results body unreadable from mirror and no press coverage by cutoff, unverified",
+   "itemId": null
+  },
+  {
+   "title": "30 Nov PESONA METRO HOLDINGS BERHAD share buyback 5:39pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11713833",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "30 Nov CHIN HIN GROUP BERHAD SBB/General Announcement 5:06pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11713599",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "30 Nov CHIN HIN GROUP BERHAD General Announcement 6:22pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714012",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "body unreadable from mirror, unverified",
+   "itemId": null
+  },
+  {
+   "title": "30 Nov SOUTHERN CABLE GROUP BERHAD Changes in Shareholdings 5:52pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11713918",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "body unreadable from mirror, unverified",
+   "itemId": null
+  },
+  {
+   "title": "30 Nov SOUTHERN CABLE GROUP BERHAD Additional Listing 11:49am",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11713511",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine listing of shares",
+   "itemId": null
+  },
+  {
+   "title": "30 Nov CITAGLOBAL BERHAD Financial Results 6:10pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11713979",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "not a watchlist company; body unreadable from mirror",
+   "itemId": null
+  }
+ ]
+}
