@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "checkSources": [
+  "The Edge",
+  "Malay Mail",
+  "NST / Business Times",
+  "FMT",
+  "The Sun",
+  "Berita Harian",
+  "TNGlobal",
+  "The Star",
+  "The Malaysian Reserve",
+  "EdgeProp",
+  "Bursa announcements"
+ ],
+ "note": "All listed portals attempted. 11 items across 5 sectors. Lead: Zetrix AI disclosed RM2.87m of sukuk payments due 30 Nov remain outstanding (filing read in full from the mirror) on the day of its Macquarie injunction hearing; no hearing outcome reported by the 07:28 cutoff. Two MM stories excluded after in-body datelines showed 26 Nov republications under 1 Dec feed timestamps. TMR Cloudflare-terminal; Bernama fetch failed; KiniBiz stale; Malaysiakini parsed empty; NST headline-only. Watchlist: Southern Cable/Pesona/Chin Hin filings logged, unverified."
+}

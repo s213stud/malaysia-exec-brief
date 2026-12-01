@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-02",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-02T07:21:21+08:00",
+    "2026-12-02T07:22:30+08:00",
+    "2026-12-02T07:23:40+08:00",
+    "2026-12-02T07:24:13+08:00",
+    "2026-12-02T07:26:33+08:00",
+    "2026-12-02T07:28:27+08:00"
+  ],
+  "publishedAt": "2026-12-02T07:33:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Zetrix AI misses RM2.87m of sukuk payments due 30 Nov, disclosed on the day of its Macquarie injunction hearing",
+      "soWhat": "A second missed payment turns the remediation into an active default; recovery across the RM2.0b programme now hinges on the hearing outcome, not reported by the 07:28 cutoff, and the 31 Dec dividend promise.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-02-ai-1"
+      ]
+    },
+    {
+      "headline": "Power delivery is now the explicit currency of data-centre commitments: Anwar ties Google’s US$15b to TNB, AWS reaffirms US$6b",
+      "soWhat": "Grid credibility is the make-or-break input for the DC pipeline; the premium shifts to transmission build-out and sites with secured supply.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-02-ai-2",
+        "2026-12-02-ai-3"
+      ]
+    },
+    {
+      "headline": "Contractor orderbooks keep growing on solar and data-centre work: Cypark RM250m, Kee Ming RM62m",
+      "soWhat": "LSS PETRA 5+ awards are converting into EPCC books and DC M&E subcontract flow continues through export-control noise; both are leading indicators for construction activity.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-02-con-1",
+        "2026-12-02-con-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Zetrix misses another sukuk payment on hearing day; power delivery becomes the DC investment story",
+      "items": [
+        {
+          "id": "2026-12-02-ai-1",
+          "headline": "Zetrix AI misses RM2.87m of sukuk payments due 30 Nov, adding to an earlier default, on the day of its Macquarie injunction hearing",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Zetrix AI Bhd announced that the nominal value and expected periodic distribution on its Sukuk Wakalah Series No. 2 (RM1,452,328.77) and Series No. 13 (RM1,414,109.59), which fell due on 30 November 2026, remain outstanding; the company said it is taking steps to settle as soon as practicable and that the outstanding amounts are less than 5% of net assets (bourse filing read in full; NST headlines it as adding to an earlier payment default). The disclosure landed on 1 Dec, the day of the Macquarie winding-up injunction hearing; no hearing outcome had been reported by this edition’s cutoff. The chain so far: 20 Nov Bursa rejection of the remediation plan, 24 Nov appeal, 25 Nov request to pay the dividend by 31 Dec, 27 Nov the RM147.9m Bintulu Port unit-trust loss.",
+          "soWhat": "A second missed payment turns the sukuk remediation from a proposal into an active default while the court decides the winding-up injunction; recovery expectations across the RM2.0b programme, and the unit trusts that marked it off, now hinge on the hearing outcome and the 31 Dec dividend promise.",
+          "sources": [
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714538",
+              "title": "Zetrix AI - Islamic Medium Term Notes (Sukuk Wakalah) programme: Series 2 and 13 payments remain outstanding",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/business/corporate/2026/12/1590333/zetrix-ai-misses-rm287mil-sukuk-payments-adding-earlier-payment",
+              "title": "Zetrix AI misses RM2.87mil sukuk payments, adding to earlier payment default",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-ai-2",
+          "headline": "Anwar: Google’s US$15b Malaysia investment hinged on confidence in TNB’s power supply",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Prime Minister Anwar Ibrahim said Google’s top management told him that confidence in Malaysia’s stability and Tenaga Nasional Bhd’s ability to deliver a reliable, sustainable power supply was one of the most critical factors behind the company’s US$15 billion (about RM61.1 billion) investment decision. This follows the 5 Nov item on Google’s 2027-2028 commitment covering new data-centre campuses in Selangor and Negeri Sembilan.",
+          "soWhat": "The PM is explicitly tying hyperscale commitments to grid credibility: power delivery is now the make-or-break input for Malaysia’s data-centre pipeline, which raises the premium on TNB’s transmission build-out and on sites with secured supply.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/anwar-googles-us15bil-investment-reflects-confidence-in-tnbs-power-supply-capability",
+              "title": "Anwar: Google's US$15bil investment reflects confidence in TNB's power supply capability",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/01/anwar-googles-us15b-investment-reflects-confidence-in-tnbs-ability-to-ensure-reliable-power-supply/245546",
+              "title": "Anwar: Google's US$15b investment reflects confidence in TNB's ability to ensure reliable power supply",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-ai-3",
+          "headline": "AWS says its US$6b commitment through 2037 anchors Malaysia’s AI data-centre hub ambitions",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Amazon Web Services said Malaysia is emerging as an AI data-centre hub underpinned by the AWS Asia Pacific (Malaysia) Region, and that its US$6 billion infrastructure investment commitment in Malaysia through 2037 would anchor the country’s AI strategy, AWS ASEAN managing director Jeff Johnson told an ASEAN media briefing at AWS re:Invent 2026 in Las Vegas (vendor statement, attributed). The US$6b commitment was first itemised on 27 Oct.",
+          "soWhat": "A reaffirmation rather than new money, but it keeps the hyperscaler build-out on track alongside Google’s commitment; watch for actual capacity commissioning dates and power hook-ups rather than headline figures.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/aws-sees-malaysia-as-emerging-ai-data-centre-hub",
+              "title": "AWS sees Malaysia as emerging AI data centre hub",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/01/aws-us6b-investment-commitment-underpins-malaysias-ai-hub-ambitions/245437",
+              "title": "AWS' US$6b investment commitment underpins Malaysia's AI hub ambitions",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-ai-4",
+          "headline": "Fahmi: the RM235m MySiren warning system is fully funded by telcos through the USP Fund, no taxpayer money",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Communications Minister Fahmi Fadzil told the Dewan Negara that the RM235 million National Early Warning System (MySiren), including SST, is funded entirely through the Universal Service Provision Fund, which comprises telecommunications companies’ contributions, with no government allocation; he said this does not compromise the fund’s rural-infrastructure objective, and rejected cost comparisons with other countries’ systems as unfair.",
+          "soWhat": "Telco-funded via USP means the industry, not the Treasury, carries the RM235m; operators should treat USP levy usage as an expanding cost category, now spanning warning systems on top of rural coverage and the Salam cable build.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/01/malaysias-rm235m-mysiren-warning-system-funded-by-telcos-not-taxpayers-says-fahmi/245491",
+              "title": "Malaysia's RM235m MySiren warning system funded by telcos, not taxpayers, says Fahmi",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-ai-5",
+          "headline": "Microlink shareholders vote out Sean Yap two weeks after his appointment; second director also removed",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Microlink Solutions Bhd shareholders voted against re-electing executive director Sean Yap Shon Leong (50.67% against) at the AGM on 1 Dec, two weeks after his 17 Nov appointment; Yap is the fund manager at the centre of M&A Equity Holdings’ review into his links to Next Lion Holdings. Fellow ED Wong Kwang Chwen also lost his re-election (93.62% against), while two other directors were re-elected with about 61% support.",
+          "soWhat": "A rare shareholder revolt at a listed technology provider signals governance scrutiny spreading from the M&A Equity/Next Lion affair; watch for further board exits and any regulatory findings from the review.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828114",
+              "title": "Sean Yap voted out of Microlink board just two weeks after appointment",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Industrial land absorbs FDI; IWCity monetises JB land; CHGP doubles its launch pipeline",
+      "items": [
+        {
+          "id": "2026-12-02-pd-1",
+          "headline": "IWCity sells 1.06ha of Johor Baru freehold land for RM16.9m, part paid in future commercial units",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Iskandar Waterfront City Bhd’s indirect unit Bayou Management Sdn Bhd signed an SPA to sell 1.06 hectares of vacant freehold land in Johor Baru to Nexa Southern Sdn Bhd for RM16.9 million: RM11.5 million cash (RM100 psf) plus RM5.4 million in kind via three commercial units to be built on the site. The balance is due within three months; units transfer within 36 months.",
+          "soWhat": "A small monetisation that trades land for future stock: two-thirds cash now, the rest exposed to the buyer delivering the commercial units within three years.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/iwcity-sells-johor-baru-land-for-rm169mil",
+              "title": "IWCity sells Johor Baru land for RM16.9mil",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714526",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-pd-2",
+          "headline": "EcoWorld sells EBP V site to Taiwan’s Grape King Bio for a RM62.5m first Malaysian plant",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Eco World Development Group Bhd, through Paragon Pinnacle Sdn Bhd, signed an SPA with MYGK Bio Sdn Bhd, a unit of Taiwan-listed Grape King Bio Ltd, for a 2.324-acre leasehold parcel at Central Gate in Eco Business Park V, Puncak Alam. Grape King Bio will invest about RM62.5 million in its first Malaysian manufacturing plant (about 60,000 sq ft of health-supplement production lines) as its Southeast Asia base.",
+          "soWhat": "Industrial land keeps absorbing regional FDI: EcoWorld’s business parks are converting Taiwan supply-chain diversification into land sales, the model that drives its industrial segment.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/ecoworld-inks-land-deal-with-taiwans-grape-king-bio-for-rm625mil-manufacturing-plant",
+              "title": "EcoWorld inks land deal with Taiwan's Grape King Bio for RM62.5mil manufacturing plant",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-pd-3",
+          "headline": "Chin Hin Group Property lines up four 2027 launches with RM3.7b GDV, including a RM2.11b Jalan Sultan Ismail project",
+          "verdict": "Positive",
+          "freshness": "recent",
+          "publishedDate": "2026-12-01",
+          "detail": "Chin Hin Group Property Bhd (CHGP) targets four launches in 2027 with combined GDV of about RM3.7 billion, group CEO Chang Tze Yoong told The Edge Weekly (23-29 Nov issue, surfaced online 1 Dec): The NeX Phase 2 in Kota Damansara (RM612m, 1Q27), Alvera serviced apartments in Taman Melawati (RM503m, 1Q27), Elios Hills in Puncak Jalil (RM560m, 3Q27) and a Jalan Sultan Ismail mixed-use project (Phase 1 GDV RM2.11b, 3Q27). CHGP recorded RM1.68b of property sales in 2025 versus RM400m in 2023. Note: CHGP is Chin Hin Group Property Bhd, the separately listed property arm, not watchlist Chin Hin Group Bhd.",
+          "soWhat": "The pipeline more than doubles CHGP’s launch run-rate and marks its push into industrial and KL city-centre mixed-use; execution of the RM2.11b Jalan Sultan Ismail phase is the swing factor.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/827043",
+              "title": "Cover Story: CHGP sharpens property focus",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Solar and data-centre awards fatten orderbooks",
+      "items": [
+        {
+          "id": "2026-12-02-con-1",
+          "headline": "Cypark wins RM250m EPCC for a 99.99MWac solar plant in Port Dickson; orderbook rises to RM2.65b",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Cypark Resources Bhd’s wholly owned Cypark Sdn Bhd accepted a letter of award from SunPark (Pasir Panjang) Sdn Bhd for EPCC works on a 99.99MWac solar photovoltaic plant in Pasir Panjang, Port Dickson, Negeri Sembilan, under the Large Scale Solar PETRA 5+ programme. The contract takes Cypark’s outstanding orderbook to about RM2.65 billion; it is the group’s second major EPCC win this year after the Kenyir floating solar project in April.",
+          "soWhat": "LSS PETRA 5+ awards are now converting into contractor orderbooks; Cypark consolidates its position in utility-scale solar delivery, with execution across a RM2.65b book the next watch point.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/cypark-secures-rm250mil-solar-epcc-contract-in-negeri-sembilan",
+              "title": "Cypark secures RM250mil solar EPCC contract in Negeri Sembilan",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714554",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-02-con-2",
+          "headline": "Kee Ming wins RM62m electrical works contract for a data centre, due January 2028",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "Kee Ming Group Bhd accepted a letter of award from a third-party contractor for the supply, installation, testing, commissioning and maintenance of electrical works for a data centre project worth RM62 million, scheduled for completion by 14 January 2028. The M&E engineering provider said demand continues despite US technology export-policy noise around the DC sector. This follows its RM44.17m hyperscale DC subcontract in Puncak Alam itemised on 5 Nov.",
+          "soWhat": "A second DC award in a month shows the M&E supply chain is still winning work through the export-control noise; subcontract flow to listed M&E players is a useful leading indicator for DC construction activity.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/01/kee-ming-secures-rm62mil-data-centre-electrical-works-contract",
+              "title": "Kee Ming secures RM62mil data centre electrical works contract",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714383",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "IGB REIT’s unexplained 23% intraday plunge triggers short-selling suspension",
+      "items": [
+        {
+          "id": "2026-12-02-pi-1",
+          "headline": "IGB REIT plunges 23% intraday before recovering; Bursa suspends intraday short selling",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-01",
+          "detail": "IGB Real Estate Investment Trust fell as much as 23.1% to RM2.10 in early trading on 1 Dec after a burst of trades at 9:29am, triggering Bursa Malaysia’s intraday short-selling suspension (trigger at >15% below reference) and a temporary lift of the dynamic price threshold between 10:57am and 11:07am. Units recovered to close at RM2.71, down 0.73%, on 855,536 units; management declined to comment, noting the price returned to its usual range. IGB REIT owns Mid Valley Megamall, The Gardens Mall and Mid Valley Southkey.",
+          "soWhat": "An unexplained opening auction cascade in the country’s bellwether retail REIT, with no fundamental news, points at a trading or order-flow incident rather than a retail-sector signal; watch for any Bursa inquiry or unitholder notice.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828033",
+              "title": "IGB REIT tumbles 23% in early trade before recovering, triggers short-selling suspension",
+              "date": "2026-12-01"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714145",
+              "title": "Special Announcement: suspension of IDSS for IGBREIT",
+              "date": "2026-12-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "5 items: Zetrix AI’s missed RM2.87m sukuk payments (Bursa filing read in full from the mirror + NST headline attribution), Anwar on Google’s US$15b and TNB power (The Star + Malay Mail), AWS’s US$6b reaffirmation at re:Invent (attributed vendor statement), Fahmi on telco-funded RM235m MySiren (Malay Mail), Microlink’s shareholder vote-out (The Edge). Two Malay Mail stories with 1 Dec feed timestamps were excluded after in-body datelines showed they were 26 Nov republications (data-centre selectivity; e-commerce bill).",
+    "propertyDevelopment": "3 items: IWCity’s RM16.9m JB land sale (The Star + filing), EcoWorld’s Grape King Bio land deal at EBP V (The Star; EdgeProp twin logged as duplicate), CHGP’s RM3.7b-GDV 2027 launch pipeline (The Edge Weekly feature, entity kept distinct from watchlist Chin Hin Group Bhd).",
+    "construction": "2 items: Cypark’s RM250m LSS PETRA 5+ solar EPCC and Kee Ming’s RM62m data-centre electrical works (both The Star + filings).",
+    "propertyInvestment": "1 item: IGB REIT’s intraday 23% plunge and IDSS suspension (The Edge + Bursa special announcements). Retail-REIT scope.",
+    "plantation": "No verified in-window news within scope.",
+    "capitalFinancing": "No verified in-window news within scope.",
+    "consumerFinancing": "No verified in-window news within scope.",
+    "cablesManufacturing": "No verified in-window news within scope. Southern Cable’s 1 Dec EPF shareholding-change filing is logged under the watchlist; body unreadable from the mirror.",
+    "buildingMaterialsIbs": "No verified in-window news within scope (IBS/wall-panel and named-watchlist scope only).",
+    "hotels": "No verified in-window news within scope."
+  },
+  "generalCoverage": [
+    "Edition window: from the 1 Dec edition’s verified cutoff (07:27:13 MYT 1 Dec) to 07:28:27 MYT 2 Dec (actual final rechecks: Edge homepage 07:28:26 with zero new nodes, feeds 07:28:27 with one updated NST obituary, out of scope). The Edge returned 32 listed nodes resolved by created epoch; the Star carried 29 business-news links plus 5 insight columns; the Bursa mirror capture held 900 filings (432 dated 1 Dec, none dated 2 Dec before the open), and the Zetrix default filing was read in full from the mirror for the first time.",
+    "Coverage is complete within the stated sources, period and sector scope - not exhaustive. The Malaysian Reserve stayed Cloudflare-terminal under the no-challenge-bypass rule. Bernama’s feed fetch failed; KiniBiz returned an empty response (stale since Sep 2026); Malaysiakini parsed no items; TNGlobal’s main feed 403s and its WP fallback held 12 in-window posts, all out of scope; NST bodies are not statically extractable (headline-only source, used with attribution); Sinar Harian’s undated listing and the MOF/MCMC sites are not statically extractable."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa mirror capture at 07:23:40 MYT: 432 filings dated 1 Dec, none dated 2 Dec before the open. Chin Hin Group Bhd: routine buyback 5:48pm. Pesona Metro: routine buyback 5:29pm plus a proposed share subdivision/consolidation 5:15pm - body unreadable from the mirror, unverified.",
+    "Southern Cable: EPF change-in-shareholdings notice 5:24pm 1 Dec - body unreadable from the mirror, unverified.",
+    "Tuju Setia (results filed 30 Nov 5:40pm, body still unreadable and no press coverage), GDB Holdings, Crest Group, Kitacon, OKA, Master Tec, TCS, Inta Bina, Nestcon: no new filings seen in the capture.",
+    "Zetrix AI (context, not watchlist): the Macquarie injunction hearing was 1 Dec; no outcome reported by the 07:28 cutoff. The company separately disclosed RM2.87m of missed sukuk payments (ai-1) and made an additional-listing filing 11:46am."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 32,
+      "used": 3,
+      "status": "checked",
+      "note": "via cloud browser listing + in-page fetch",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 65,
+      "used": 3,
+      "status": "checked",
+      "note": "money + malaysia RSS; bodies via browser DOMParser; 2 stale republications excluded",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "RSS, headline-only, used with attribution",
+      "publishers": [
+        "NST / Business Times"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS via cms host",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 12,
+      "used": 0,
+      "status": "checked",
+      "note": "main feed 403; WP API fallback",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 34,
+      "used": 6,
+      "status": "checked",
+      "note": "browser listing sweep + curl bodies",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare-terminal under the no-solver rule",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "browser listing sweep",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 17,
+      "used": 5,
+      "status": "checked",
+      "note": "KLSE Screener mirror capture; Zetrix default filing read in full",
+      "publishers": [
+        "Bursa announcement (via KLSE Screener mirror)"
+      ]
+    }
+  ]
+}

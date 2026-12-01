@@ -1,0 +1,142 @@
+{
+ "complete": true,
+ "note": "900 filings captured at 07:23:40 MYT across the mirror pages down to the 30 Nov overlap: 432 dated 1 Dec, none dated 2 Dec before the open. The Zetrix AI sukuk-default filing (11714538) was read in full from the mirror; other filing bodies remain unreadable from the mirror and are unverified unless corroborated by press coverage.",
+ "results": [
+  {
+   "title": "01 Dec ZETRIX AI BERHAD General Announcement 7:01pm - SUKUK WAKALAH: Series 2 and 13 payments due 30 Nov remain outstanding",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714538",
+   "opened": true,
+   "decision": "included",
+   "reason": "filing body read in full from the mirror; itemised",
+   "itemId": "2026-12-02-ai-1"
+  },
+  {
+   "title": "01 Dec CYPARK RESOURCES BERHAD General Announcement 7:10pm - Acceptance of Letter of Award",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714554",
+   "opened": false,
+   "decision": "included",
+   "reason": "filing corroborates the Cypark EPCC story itemised from The Star; body not separately opened",
+   "itemId": "2026-12-02-con-1"
+  },
+  {
+   "title": "01 Dec KEE MING GROUP BERHAD General Announcement 5:37pm - Acceptance of Letter of Award",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714383",
+   "opened": false,
+   "decision": "included",
+   "reason": "filing corroborates the Kee Ming DC contract story itemised from The Star; body not separately opened",
+   "itemId": "2026-12-02-con-2"
+  },
+  {
+   "title": "01 Dec ISKANDAR WATERFRONT CITY BERHAD General Announcement 6:54pm - transaction",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714526",
+   "opened": false,
+   "decision": "included",
+   "reason": "filing corroborates the IWCity land sale itemised from The Star; body not separately opened",
+   "itemId": "2026-12-02-pd-1"
+  },
+  {
+   "title": "01 Dec Special Announcement 9:34am - suspension of IDSS for IGBREIT (5227)",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714145",
+   "opened": false,
+   "decision": "included",
+   "reason": "exchange notice corroborates the IGB REIT item from The Edge; body not separately opened",
+   "itemId": "2026-12-02-pi-1"
+  },
+  {
+   "title": "01 Dec Special Announcement 10:51am - dynamic price threshold upliftment IGBREIT",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714151",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "second exchange notice on the IGB REIT move; covered in the same item",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec ZETRIX AI BERHAD Additional Listing 11:46am",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714153",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine additional listing (ESOS-related); body unreadable, unverified",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec MICROLINK SOLUTIONS BERHAD General Meetings 6:26pm - outcome of AGM",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714485",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "AGM poll results corroborate the Microlink story itemised from The Edge",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec SOUTHERN CABLE GROUP BERHAD Changes in Shareholdings 5:24pm - EPF",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714312",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "watchlist company; body unreadable from mirror, unverified",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec PESONA METRO HOLDINGS BERHAD Shares Buy Back 5:29pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714347",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec PESONA METRO HOLDINGS BERHAD General Announcement 5:15pm - subdivision/consolidation of shares",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714279",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "watchlist company; proposed share subdivision, body unreadable from mirror, unverified",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec CHIN HIN GROUP BERHAD Shares Buy Back 5:48pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714412",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec IGB BERHAD Shares Buy Back 5:39pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714375",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec IGB REAL ESTATE INVESTMENT TRUST Changes in Shareholdings 5:22pm - EPF",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714308",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine substantial-shareholder notice on the day of the price swing; body unreadable, unverified",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec UMS INTEGRATION LIMITED General Announcement 1:03pm - proposed Vietnam property acquisition",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714181",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "outside sector scope",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec UMS INTEGRATION LIMITED General Announcement 6:52pm - HCMC property acquisition",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714522",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "outside sector scope",
+   "itemId": null
+  },
+  {
+   "title": "01 Dec DATASONIC GROUP BERHAD General Announcement 6:39pm - non-related-party transaction",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714502",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "factory purchase logged from The Star; body unreadable, unverified",
+   "itemId": null
+  }
+ ]
+}
