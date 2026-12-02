@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-03",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-03T07:20:15+08:00",
+    "2026-12-03T07:21:52+08:00",
+    "2026-12-03T07:23:47+08:00",
+    "2026-12-03T07:26:03+08:00",
+    "2026-12-03T07:28:22+08:00",
+    "2026-12-03T07:29:19+08:00"
+  ],
+  "publishedAt": "2026-12-03T07:35:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Putrajaya shifts the power bill onto data centres: developers must fund new plants under user-pays, and a second utility beside TNB is under study",
+      "soWhat": "Grid expansion cost moves formally onto DC developers, repricing project economics toward operators with secured or self-generated supply; any second-utility move would reshape the TNB monopoly the build-out leans on.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-03-ai-3",
+        "2026-12-03-ai-4"
+      ]
+    },
+    {
+      "headline": "Huang acknowledges under oath that Nvidia chips were diverted to China, as the DOJ subpoenas Nvidia",
+      "soWhat": "The reversal sharpens enforcement risk along the Malaysia transit route already under probe; expect tighter compliance demands on local assemblers, distributors and DC buyers of US-origin AI hardware.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-03-ai-2"
+      ]
+    },
+    {
+      "headline": "A housing-policy stack lands for 2027: full eSPA enforcement, a 5%-deposit Option to Purchase, a national housing big-data system and a Strata Act review",
+      "soWhat": "Buyer protection hardens into structural change: smaller refundable deposits, transparent HDA flows and a public demand reference shift launch planning and de-risk off-plan buying.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-03-pd-1",
+        "2026-12-03-pd-2",
+        "2026-12-03-pd-3"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "DC power costs shift to developers; Huang reverses on chip diversion; WTS Capital bets 12x its value on Japan capacity",
+      "items": [
+        {
+          "id": "2026-12-03-ai-1",
+          "headline": "WTS Capital commits RM1.39b, over 12 times its market cap, to lease AI data-centre capacity in Japan",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "WTS Capital Bhd (formerly Systech Bhd) is committing RM1.39 billion over five years, more than 12 times its current market capitalisation of about RM113.1 million, to secure dedicated data-centre capacity in Japan for its AI infrastructure business. Wholly owned Systech Digital Solutions Sdn Bhd signed four data-centre lease agreements (RM678.07 million) and four operations-and-maintenance agreements (RM714.94 million) with a Japan-based data-infrastructure provider whose identity it did not disclose, citing confidentiality. The group said the move gives it its own AI-computing operating base in Japan, extending beyond solution delivery.",
+          "soWhat": "A micro-cap pledging 12x its own value on undisclosed-counterparty offshore capacity is an outsized bet on Japanese AI-compute demand; the funding plan and the partner’s identity are the diligence questions, and it adds a Malaysia-listed vehicle to the Japan DC build-out.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828266",
+              "title": "WTS Capital commits up to RM1.39 bil, over 12 times its market cap, to lease AI data centre capacity in Japan",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714675",
+              "title": "WTS Capital Bhd - data centre lease agreements",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/03/wts-capital-forays-into-japans-ai-data-centre-market",
+              "title": "WTS Capital forays into Japan’s AI data centre market",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-ai-2",
+          "headline": "Nvidia’s Huang acknowledges under oath that AI chips were diverted to China, reversing years of denials",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Nvidia Corp CEO Jensen Huang acknowledged under oath that his company’s AI chips were diverted into China, according to a US House Foreign Affairs Committee readout of legislator questioning (attributed). He reportedly called chip smuggling a \"complex problem\" and declined to say whether he stood by previous remarks that diversion does not exist; the panel noted Washington has long pressed Nvidia on the black market that grew after 2022 export curbs. Separately, NST reports the US Department of Justice has subpoenaed Nvidia as chip-smuggling probes widen (headline-level). This escalates the thread running through the 28 Nov Blackwell/Alice Huang story and the 30 Nov Gigabyte probe into Malaysia-bound hardware.",
+          "soWhat": "An on-record reversal by Huang sharpens enforcement risk along the Malaysia transit route already under probe; expect tighter compliance demands on local assemblers, distributors and DC buyers handling US-origin AI hardware.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828199",
+              "title": "Huang says Nvidia chips were diverted to China, reversing denials",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/world/world/2026/12/1591104/us-doj-subpoenas-nvidia-chip-smuggling-probes-widen",
+              "title": "U.S. DOJ subpoenas Nvidia as chip-smuggling probes widen",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "The Sun",
+              "url": "https://thesun.my/news/world-news/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china/",
+              "title": "US lawmaker says Nvidia chief acknowledged some chips diverted to China",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-ai-3",
+          "headline": "Large data-centre developers must fund their own new power plants under a user-pays approach, says Fadillah",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Large-scale data-centre developers are required to fully finance the construction of new power plants and additional infrastructure for their projects, so household users are not burdened with higher electricity costs, Deputy Prime Minister Datuk Seri Fadillah Yusof said in a written Dewan Rakyat reply to Datuk Seri Ismail Sabri Yaakob. The government will plan separately for the additional electricity needs of large-scale DCs, developers bear the full commercial risk and construction cost, and none of it is passed to other consumers or the government under the \"user-pays\" pricing approach for large users including DCs and energy-intensive industries. This follows the 1 Dec item on Anwar tying Google’s US$15b commitment to confidence in TNB’s supply.",
+          "soWhat": "The cost of grid expansion is being formally shifted onto DC developers: project economics now carry generation capex, which favours operators with secured supply or self-generation and raises the hurdle for speculative capacity.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/berita/nasional/2026/12/1740989/pemaju-pusat-data-perlu-tanggung-kos-loji-jana-kuasa-baharu",
+              "title": "Pemaju pusat data perlu tanggung kos loji jana kuasa baharu",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/news/national/2026/12/1591052/data-centres-pay-extra-power-capacity-not-households",
+              "title": "Data centres to pay for extra power capacity, not households",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-ai-4",
+          "headline": "Second electricity utility alongside TNB needs deeper scrutiny, deputy minister tells Parliament",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "The proposal to establish a second electricity utility company alongside Tenaga Nasional Bhd requires deeper scrutiny, particularly on cost implications for consumers, Deputy Energy Transition and Water Transformation Minister Datuk Seri Abdul Rahman Mohamad told the Dewan Rakyat, adding that supply-system security and regulatory-framework readiness must also be considered. He was replying to Mohd Sany Hamzan (PH-Hulu Langat), who asked whether the government would study the need for a second utility to enhance competition.",
+          "soWhat": "A second-utility study is on the table but not endorsed; any move toward competition in transmission or retail supply would reprice TNB’s monopoly position that the DC build-out currently leans on.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/02/a-rival-to-tnb-govt-says-proposal-for-second-electricity-utility-company-needs-closer-scrutiny/245650",
+              "title": "A rival to TNB? Govt says proposal for second electricity utility company needs closer scrutiny",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "A 2027 housing-policy stack: eSPA enforcement, Option to Purchase, big-data planning, strata review; industrial parks chase green power and China capital",
+      "items": [
+        {
+          "id": "2026-12-03-pd-1",
+          "headline": "KPKT fully enforces eSPA from 1 Jan 2027 and adds a 5%-deposit Option to Purchase with 4% p.a. refund interest",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "The Housing and Local Government Ministry will fully enforce electronic sale-and-purchase agreements (eSPA) under the Housing Development (Control and Licensing) Act 1966 from 1 January 2027, Minister Nga Kor Ming said (Bernama). eSPA has recorded 97,647 transactions worth RM59.3 billion since January, with legally valid cryptographic digital signatures and 35-year record retention, closing date-manipulation room for Liquidated Ascertained Damages claims and letting the National Housing Department trace money into Housing Development Accounts from day one. From the same date, an Option to Purchase mechanism caps buyer deposits at 5% in an audited HDA account to lock a unit price, with full refund plus 4% p.a. interest if a project is cancelled, ahead of a build-to-order model in 2027 on the way to build-then-sell.",
+          "soWhat": "The buyer-protection stack hardens into a structural shift: 5% deposits plus refund-with-interest de-risk off-plan buying and give developers a real-demand gauge, while eSPA makes HDA flows transparent from day one.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/berita/nasional/2026/12/1740858/kpkt-laksana-espa-sepenuhnya-mulai-1-januari-2027-perkukuh",
+              "title": "KPKT laksana eSPA sepenuhnya mulai 1 Januari 2027, perkukuh perlindungan pembeli rumah",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-pd-2",
+          "headline": "KPKT to launch National Housing Big Data system in 2027 to match supply to local demand and budgets",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "KPKT will launch the National Housing Big Data system next year to help developers and state governments plan housing projects based on local demand and buyers’ affordability, Deputy Minister Datuk Aiman Athirah Sabu told the Dewan Negara. The system will guide developers on the types of houses and price ranges suitable for each locality, aiming to prevent supply-demand mismatch including completed-but-unsold homes; she said no such reference system exists today.",
+          "soWhat": "A public affordability-and-demand reference changes launch planning: developers get a government-published read on what to build where, and mispriced pipelines become harder to justify to boards and lenders.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/02/build-what-buyers-can-afford-govt-set-to-launch-housing-big-data-system-in-2027/245628",
+              "title": "Build what buyers can afford: Govt set to launch housing big data system in 2027",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-pd-3",
+          "headline": "KPKT reviews Strata Management Act to strengthen JMB and MC governance",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "KPKT is reviewing the Strata Management Act 2013 (Act 757) to strengthen the governance of Joint Management Bodies and Management Corporations, Deputy Minister Datuk Aiman Athirah Sabu said in the Dewan Rakyat Special Chamber. The review aims to enhance Commissioners of Buildings’ enforcement capabilities and address management challenges in low- and medium-cost schemes, complemented by eStrata digitalisation, the Strata Management 3.0 guidebook and continuous JMB/MC training.",
+          "soWhat": "Tighter strata governance raises compliance expectations for high-rise management: developers and property managers should expect stronger COB enforcement and disclosure standards on maintenance charges and sinking funds.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828291",
+              "title": "Ministry reviewing Strata Management Act to strengthen JMB, MC governance",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-pd-4",
+          "headline": "Malaysia-China partners sign HOAs for a proposed US$5b halal industrial and DataTech park in Kedah",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Two heads of agreement were signed in Shenzhen, China, for a proposed US$5 billion halal industrial and DataTech park in Kedah, The Marq International said, according to EdgeProp; the first HOA covers the proposed park and the second a related arrangement. Details on the parties, land and timeline were not disclosed in the report (statement-attributed, early-stage).",
+          "soWhat": "A headline-grabbing but HOA-stage proposal: worth tracking for land identification and anchor investors before treating the US$5b figure as committed capital.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918615/malaysia-china-partners-eye-us5b-halal-industrial-and-datatech-park-kedah",
+              "title": "Malaysia-China partners eye US$5b halal industrial and DataTech park in Kedah",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-pd-5",
+          "headline": "EcoWorld teams with Ditrolic to explore renewable power supply for its industrial parks, including hyperscale DC tenants",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Eco World Development Group Bhd signed a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore supplying renewable electricity to corporate customers at its industrial parks, covering existing and prospective tenants including multinational companies and hyperscale data-centre operators within its Quantum and Eco Business Parks. EcoWorld will promote Ditrolic’s renewable supply capacity to its customer network while Ditrolic reserves and allocates part of its capacity to eligible customers it accepts.",
+          "soWhat": "Green-power access becomes part of industrial-park product: pairing land with reserved renewable supply is aimed squarely at hyperscale DC tenants whose site decisions now hinge on credible clean power.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/03/ecoworld-malaysia-ditrolic-to-explore-green-power-for-industrial-parks",
+              "title": "EcoWorld Malaysia, Ditrolic to explore green power for industrial parks",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918611/ecoworld-ditrolic-explore-renewable-power-supply-industrial-parks",
+              "title": "EcoWorld, Ditrolic explore renewable power supply for industrial parks",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Gamuda adds a RM2.09b Sydney station; Adnex fits out Menara TNB Gold; Nestcon sues over RM8.4m unpaid",
+      "items": [
+        {
+          "id": "2026-12-03-con-1",
+          "headline": "Gamuda bags RM2.09b Sydney Metro West Pyrmont integrated station development",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Gamuda Bhd, via wholly owned Gamuda Engineering Pty Ltd, won the Sydney Metro West – Pyrmont Integrated Station Development project worth RM2.09 billion, covering design and construction of the Pyrmont metro station and associated infrastructure. The site links to the previously awarded Parramatta integrated station development; the proposed approved concept features apartments above the station with car parking, commercial space, ground-floor retail and community areas (bourse filing).",
+          "soWhat": "Another flagship Australian rail win extends Gamuda’s overseas book and repeats its station-plus-property model; Australian execution now anchors a growing share of group earnings visibility.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/03/gamuda-bags-sydney-contract-worth-rm2bil",
+              "title": "Gamuda bags Sydney contract worth RM2bil",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714616",
+              "title": "Gamuda Bhd - Sydney Metro West Pyrmont ISD project award",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-con-2",
+          "headline": "Adnex wins RM28.5m fit-out works at Menara TNB Gold, KL",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Adnex Group Bhd accepted a letter of award from Cushman & Wakefield Malaysia Sdn Bhd for fit-out works and services at Menara TNB Gold, Kuala Lumpur, worth RM28.5 million, covering 163,259 sq ft. A subcontract is to be executed by 15 December 2026, with works running six months to expected completion on 14 June 2027.",
+          "soWhat": "A modest award but a named corporate-HQ fit-out keeps Adnex’s orderbook replenishing; interiors players remain a secondary read on office occupancy and tenant capex.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/03/adnex-lands-rm285mil-fit-out-works",
+              "title": "Adnex lands RM28.5mil fit-out works",
+              "date": "2026-12-02"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714655",
+              "title": "Adnex Group Bhd - acceptance of letter of award",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-03-con-3",
+          "headline": "Nestcon sues Premier Baycity for RM8.37m unpaid on a Shah Alam apartment contract",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-02",
+          "detail": "Nestcon Bhd’s wholly owned Nestcon Builders Sdn Bhd filed a writ and statement of claim against Premier Baycity Sdn Bhd in the Kuala Lumpur High Court on 2 December (Civil Suit WA-22NCC-1009-12/2026), claiming RM8,371,653.92 over a proposed apartment development in Shah Alam (filing read in full from the mirror). The original contract sum was RM113.75 million, revised to a final RM125,374,216.23; the claim covers RM5,367,702.75 still owed on Interim Payment Certificate No. 39 (RM7,367,702.75 certified, RM2 million paid) and RM3,003,951.17 under Final Certificate No. 40 dated 3 July 2026, plus 5% p.a. interest.",
+          "soWhat": "A certified-but-unpaid receivable of RM8.4m against a RM26m-revenue-scale contractor is material to cash conversion; the suit signals receivables stress in the small-cap building segment rather than an isolated dispute.",
+          "sources": [
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11714693",
+              "title": "Nestcon Bhd - material litigation: civil suit against Premier Baycity",
+              "date": "2026-12-02"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "nestcon"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: WTS Capital’s RM1.39b Japan AI-DC lease commitment (The Edge + filing + The Star), Huang’s under-oath acknowledgment of chip diversion to China with DOJ subpoena context (The Edge + NST headline + The Sun wire, attributed), Fadillah’s user-pays rule making DC developers fund new power plants (Berita Harian body + NST headline), and the second-utility scrutiny reply (Malay Mail).",
+    "propertyDevelopment": "5 items: full eSPA enforcement plus the 5%-deposit Option to Purchase from 1 Jan 2027 (Bernama via Berita Harian), the National Housing Big Data system for 2027 (Malay Mail), the Strata Management Act review (The Edge), the US$5b Kedah halal/DataTech park HOAs (EdgeProp, statement-attributed), and EcoWorld’s Ditrolic green-power collaboration for its industrial parks (The Star + EdgeProp).",
+    "construction": "3 items: Gamuda’s RM2.09b Sydney Metro West Pyrmont ISD (The Star + filing), Adnex’s RM28.5m Menara TNB Gold fit-out (The Star + filing), and Nestcon’s RM8.37m suit against Premier Baycity (filing read in full from the mirror; watchlist).",
+    "propertyInvestment": "No verified in-window news within scope.",
+    "plantation": "No verified in-window news within scope. The Star’s Unioleo IPO story is a waste-tyre recycler, not a plantation company; Indonesia’s DSI sole-exporter proposal is logged as foreign policy.",
+    "capitalFinancing": "No verified in-window news within scope.",
+    "consumerFinancing": "No verified in-window news within scope.",
+    "cablesManufacturing": "No verified in-window news within scope. Southern Cable’s 2 Dec EPF shareholding-change filing is logged under the watchlist; body not opened.",
+    "buildingMaterialsIbs": "No verified in-window news within scope (IBS/wall-panel and named-watchlist scope only).",
+    "hotels": "No verified in-window news within scope."
+  },
+  "generalCoverage": [
+    "Edition window: from the 2 Dec edition’s verified cutoff (07:28:27 MYT 2 Dec) to 07:29:19 MYT 3 Dec (actual final rechecks: Edge homepage 07:28:52 with zero new nodes beyond 828300, feeds 07:29:19 with no new in-scope items). The Edge returned 23 in-window nodes resolved by created epoch; the Star carried 40 business links plus 5 insight columns; the Bursa mirror capture held 3,540 filing rows (300 dated 2 Dec, none dated 3 Dec before the open), with the Nestcon litigation and Mah Sing extension filings read in full from the mirror.",
+    "Coverage is complete within the stated sources, period and sector scope - not exhaustive. The Malaysian Reserve stayed Cloudflare-terminal under the no-challenge-bypass rule. Bernama’s feed fetch failed; KiniBiz returned an empty response (stale since Sep 2026); Malaysiakini parsed no items; TNGlobal’s main feed 403s and its WP fallback held 4 in-window posts, all out of scope; NST bodies are not statically extractable (headline-only source, used with attribution); Sinar Harian’s undated listing and the MOF/MCMC sites are not statically extractable."
+  ],
+  "watchlistCoverage": [
+    "Item-level watchlist flag: Nestcon Bhd is a party in item 2026-12-03-con-3 (RM8.37m suit against Premier Baycity; filing read in full from the mirror).",
+    "Bursa mirror capture 07:22-07:27 MYT: 300 filings dated 2 Dec, none dated 3 Dec before the open. Chin Hin Group Bhd: change-in-shareholdings notice (Datuk Seri Chiau Beng) 5:04pm plus a routine buyback 5:42pm. Pesona Metro: routine buyback 5:40pm.",
+    "Southern Cable: EPF change-in-shareholdings notice 5:20pm 2 Dec - body not opened, unverified.",
+    "Tuju Setia, GDB Holdings, Crest Group, Kitacon, OKA, Master Tec, TCS, Inta Bina: no new filings seen in the capture.",
+    "Zetrix AI (context, not watchlist): no outcome from the 1 Dec Macquarie injunction hearing had been reported by the 07:29 cutoff; a DagangNews piece notes the ESOS offer was cut 35% after most eligible staff and directors declined, following the earlier lapsed-offer item. The missed-payments chain stands as itemised on 2 Dec."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 23,
+      "used": 3,
+      "status": "checked",
+      "note": "via cloud browser listing + in-page fetch",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 64,
+      "used": 2,
+      "status": "checked",
+      "note": "money + malaysia RSS; bodies via browser DOMParser",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 2,
+      "status": "checked",
+      "note": "RSS, headline-only, used with attribution",
+      "publishers": [
+        "NST / Business Times"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS via cms host",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "RSS",
+      "publishers": [
+        "The Sun"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 2,
+      "status": "checked",
+      "note": "RSS + browser bodies",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 4,
+      "used": 0,
+      "status": "checked",
+      "note": "main feed 403; WP API fallback",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 41,
+      "used": 4,
+      "status": "checked",
+      "note": "browser listing sweep + curl bodies",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare-terminal under the no-solver rule",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 10,
+      "used": 2,
+      "status": "checked",
+      "note": "browser listing sweep",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 15,
+      "used": 4,
+      "status": "checked",
+      "note": "KLSE Screener mirror capture; Nestcon and Mah Sing filings read in full",
+      "publishers": [
+        "Bursa announcement (via KLSE Screener mirror)"
+      ]
+    }
+  ]
+}
