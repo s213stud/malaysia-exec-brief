@@ -1,0 +1,94 @@
+{
+ "complete": true,
+ "note": "510 filing rows captured 07:23-07:24 MYT across mirror pages down to the 2 Dec morning overlap: 410 dated 3 Dec, none dated 4 Dec before the open. The Vestland letter-of-award filing and the United Malacca dealings disclosure were read in full from the mirror; other filings unopened unless corroborated by press coverage.",
+ "results": [
+  {
+   "title": "03 Dec VESTLAND BERHAD General Announcement 5:14pm - LETTER OF AWARD from Johnson Fluid Engineering",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715022",
+   "opened": true,
+   "decision": "included",
+   "reason": "filing read in full from the mirror; itemised",
+   "itemId": "2026-12-04-con-1"
+  },
+  {
+   "title": "03 Dec PTT SYNERGY GROUP BERHAD General Announcement 6:06pm - Letter of Award by Sime Darby Property",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715224",
+   "opened": false,
+   "decision": "included",
+   "reason": "filing corroborates the PTT Synergy story itemised from The Star; body not separately opened",
+   "itemId": "2026-12-04-con-2"
+  },
+  {
+   "title": "03 Dec UNITED MALACCA BERHAD General Announcement 9:32am - TAKE-OVERS & MERGERS",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714917",
+   "opened": true,
+   "decision": "seen-not-itemised",
+   "reason": "read: routine dealings disclosure under the unconditional mandatory take-over offer announced 12 Oct; not new",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec PESONA METRO HOLDINGS BERHAD Shares Buy Back 5:33pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715102",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec CHIN HIN GROUP BERHAD Shares Buy Back 5:45pm",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715162",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine buyback filing",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec SOUTHERN CABLE GROUP BERHAD Changes in Shareholdings 6:06pm - EPF",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715226",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "watchlist company; EPF notice, body not opened",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec GREEN PACKET BERHAD General Announcement 12:43pm - non-related-party transaction",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714930",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "small tech divestment, logged from The Star",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec HEXTAR CAPITAL BERHAD General Announcement 5:06pm - non-related-party transaction",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714978",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "outside sector scope, body not opened",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec LIANSON FLEET GROUP BERHAD General Announcement 6:26pm - acquisition of vessel",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715248",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "shipping, outside sector scope",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec MERIDIAN BERHAD General Announcement 7:19pm - PRACTICE NOTE 17",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715289",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "PN17 notice, logged",
+   "itemId": null
+  },
+  {
+   "title": "03 Dec SIME DARBY PROPERTY BERHAD Changes in Shareholdings 6:09pm - KWAP",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715228",
+   "opened": false,
+   "decision": "seen-not-itemised",
+   "reason": "routine substantial-shareholder notice",
+   "itemId": null
+  }
+ ]
+}

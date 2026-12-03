@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-04",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-04T07:21:46+08:00",
+    "2026-12-04T07:22:41+08:00",
+    "2026-12-04T07:23:32+08:00",
+    "2026-12-04T07:24:31+08:00",
+    "2026-12-04T07:25:42+08:00",
+    "2026-12-04T07:26:04+08:00"
+  ],
+  "publishedAt": "2026-12-04T07:33:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "The data-centre power-cost stack tightens again: a 10.5x load connection charge, a 30% renewable floor, DCTF approval and possible tiered tariffs",
+      "soWhat": "Entry economics for new DC capacity have fundamentally tightened within 48 hours of the user-pays generation rule; existing approved capacity gains scarcity value.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-04-ai-1"
+      ]
+    },
+    {
+      "headline": "Chip-curf enforcement reaches Malaysian DC tenancies: DayOne drops Megaspeed’s Speedmatrix as Huang’s Senate grilling continues",
+      "soWhat": "The Entity List designation is unwinding real Malaysian leases; landlords now carry de facto counterparty-screening obligations, and bipartisan Senate anger raises the odds of legislation hitting the whole corridor.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-04-ai-2",
+        "2026-12-04-ai-3"
+      ]
+    },
+    {
+      "headline": "Developer strategies split between recurring-income pivots and DC land timing: SimeProp’s SHIFT32 versus CGSI’s EcoWorld caution",
+      "soWhat": "The largest developer is going capital-light toward 40% recurring profit by 2032 while DC land-sales recognition timelines stretch; both reprice developer earnings visibility into 2027.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-04-pd-1",
+        "2026-12-04-pd-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Connection charges jump 10-fold, tiered tariffs loom, and chip curbs unwind Malaysian DC tenancies",
+      "items": [
+        {
+          "id": "2026-12-04-ai-1",
+          "headline": "New data centres face a more than 10-fold load connection charge, a 30% renewable floor and possible tiered tariffs",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "New data centre projects are now subject to a load connection charge of RM89.64 per kW, up from RM8.50 per kW, the Digital Ministry said in a written parliamentary reply, adding that data centres account for about 7% of Peninsular Malaysia’s electricity supply and that new projects must meet a minimum 30% renewable-energy usage threshold. Every application is evaluated by the Data Centre Task Force, co-led by the Digital and Investment, Trade and Industry Ministries, before approval; data centres in Johor, Selangor and Negeri Sembilan use 28.68 million litres of water a day. Separately, Prime Minister Anwar Ibrahim told a TNB staff dialogue that electricity tariffs for data-centre investors should be reviewed, raising the possibility of tiered rates for highly profitable companies and multinationals, with no household tariff hike for now.",
+          "soWhat": "The cost stack on new DC capacity keeps compounding: yesterday’s user-pays generation rule, today’s 10.5x connection charge and 30% renewable floor, with tiered tariffs next. Entry economics for new capacity have fundamentally tightened; existing approved capacity gains scarcity value.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828425",
+              "title": "New data centre projects subject to more than 10-fold increase in load connection charge",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/news/nation/2026/12/1591813/new-data-centre-projects-subject-higher-load-connection-charge",
+              "title": "New data centre projects subject to higher load connection charge",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/berita/nasional/2026/12/1742665/pusat-data-di-johor-selangor-dan-negeri-sembilan-guna-2868-juta",
+              "title": "Pusat data di Johor, Selangor dan Negeri Sembilan guna 28.68 juta liter air sehari",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918633/putrajaya-weighs-tiered-power-tariffs-data-centres",
+              "title": "Putrajaya weighs tiered power tariffs for data centres",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-04-ai-2",
+          "headline": "DayOne cuts ties with Megaspeed’s Malaysian unit Speedmatrix after US chip curbs",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "DayOne Data Centers Ltd is terminating its contracts with Speedmatrix, the Malaysian unit of Megaspeed International Pte Ltd, the latest computing landlord to distance itself from the Singaporean company at the centre of the Nvidia chip-smuggling controversy, people familiar with the matter said (attributed). Speedmatrix had rented 18MW of capacity from DayOne; DayOne began reaching out to lenders on 24 Nov, immediately after Megaspeed and its units were added to the US Entity List. DC owners are intensifying tenant scrutiny after the US moved to further restrict Chinese tech companies’ access to advanced American hardware; many Southeast Asian \"neoclouds\", including Megaspeed, provide Chinese customers remote access to advanced Nvidia chips.",
+          "soWhat": "The Entity List designation is now unwinding real Malaysian DC leases: landlords face counterparty-screening obligations de facto, and 18MW of stranded capacity at DayOne is an early read on how chip-curf enforcement reshapes tenancy across Johor and KL facilities.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828324",
+              "title": "DayOne said to cut ties with Megaspeed’s Malaysian unit following US chip curbs",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-04-ai-3",
+          "headline": "Huang faces an angry Senate over chip diversion as his lawyer’s testimony raises new questions",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "Jensen Huang faced angry senators from both parties who said the Nvidia CEO failed to explain why his company’s chips ended up in China and seemed unable to answer basic questions in his House testimony earlier in the week. Senate Banking Committee chairman Tim Scott opened: \"We are here today because our national security was jeopardised - it is still being jeopardised... If advanced chips are going to China, that door must be slammed shut.\" Huang struck a conciliatory tone, saying Nvidia would strive to \"get to the bottom\" of reports. Separately, testimony from an Nvidia lawyer - who said a suspected Chinese spy had sought a job at the company - raised new questions that contradicted the CEO’s account (FMT, The Star). This follows yesterday’s item on Huang’s House acknowledgment that diversion occurred.",
+          "soWhat": "Bipartisan Senate anger raises the odds of legislation rather than just enforcement: export-compliance obligations are likely to harden for every intermediary in the Malaysia-Singapore AI-hardware corridor already hit by the Megaspeed blacklisting.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828440",
+              "title": "Nvidia’s Huang faces angry Senate focused on chip diversion",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/nvidia-lawyer-says-alleged-chinese-spy-sought-job-contradicts",
+              "title": "Nvidia lawyer says suspected Chinese spy sought job, contradicting CEO",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/testimony-from-nvidia-lawyer-raises-new-questions-for-ceo-huang",
+              "title": "Testimony from Nvidia lawyer raises new questions for CEO Huang",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "SimeProp pivots to a 40% recurring-profit fund model; CGSI turns cautious on EcoWorld’s DC land timing; stamp-duty relief confirmed for 1 Jan",
+      "items": [
+        {
+          "id": "2026-12-04-pd-1",
+          "headline": "SimeProp’s SHIFT32 targets 40% recurring profit by 2032 via a land-development and fund model",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "Sime Darby Property Bhd is targeting recurring income at 40% of profits by 2032, versus 20% in the first nine months of 2026, unveiling details of its SHIFT32 strategic masterplan (2026-2032) at its inaugural Investor Day. CIMB Research called SHIFT32 \"a decisive shift… to embrace a land development and fund model that broadens SimeProp’s fee-based income whilst de-risking its balance sheet\", tapping third-party capital and equity stakes (research view, attributed).",
+          "soWhat": "Malaysia’s largest developer is formally pivoting from pure trading margins toward a capital-light fund model: recurring-income assets and fee income change how its landbank gets valued, and set the template peers will be benchmarked against.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/simeprop-eyes-40-recurring-profit-mix",
+              "title": "SimeProp eyes 40% recurring profit mix",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-04-pd-2",
+          "headline": "CGSI cuts EcoWorld FY26-28 EPS by 5-19% on slower DC land-sales recognition; TP RM2.30",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "CGS International Research pencilled in a more conservative data-centre land-sales recognition timeline for Eco World Development Group Bhd amid recent headwinds, cutting FY26-FY28 earnings per share by 5% to 19% and lowering its target price to RM2.30, maintaining a 40% discount to revalued net asset value of RM3.83 per share (research view, attributed; the stock last traded at RM1.74). CGSI said it remains confident in EcoWorld Malaysia’s secured DC land sales.",
+          "soWhat": "A visible marker of the DC land-deal cycle cooling at the recognition stage: sales remain secured but billing timelines stretch, which compresses near-term earnings for developers with DC-heavy pipelines even as long-term demand holds.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/measured-pace-for-ecoworld-dc-land-deals",
+              "title": "Measured pace for EcoWorld DC land deals",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-04-pd-3",
+          "headline": "First-home stamp duty exemption up to RM750,000 to be gazetted by end-December for a 1 Jan start",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "The stamp duty exemption order for first residential home purchases, extended up to RM750,000, is expected to be gazetted before 31 December so the incentive can start on 1 January 2027, IRB deputy CEO (Policy) Rosnita Ahmad told Bernama. Under Budget 2027, first homes priced up to RM500,000 get a 100% exemption; homes at RM500,001-RM750,000 get 100% on the first RM500,000 and 50% on the remainder - savings of up to RM15,875 on a RM750,000 home (EdgeProp calculation). Guidelines and FAQs follow gazettement.",
+          "soWhat": "Confirms the demand-side lever lands on schedule for 1Q27: full duty relief up to RM750k supports first-home absorption in the mass-market segment where developers’ 2027 launches are concentrated.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/03/lhdn-first-home-stamp-duty-exemption-for-properties-up-to-rm750000-to-take-effect-jan-1/245747",
+              "title": "LHDN: First-home stamp duty exemption for properties up to RM750,000 to take effect Jan 1",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918638/rm750000-first-home-could-attract-rm15875-stamp-duty-savings",
+              "title": "RM750,000 first home could attract RM15,875 in stamp duty savings",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Flood-mitigation and township infrastructure convert to orderbooks: Vestland RM175m, PTT Synergy RM89m",
+      "items": [
+        {
+          "id": "2026-12-04-con-1",
+          "headline": "Vestland wins RM175.2m retaining-wall package for the Kelantan Integrated River Basin Development",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "Vestland Bhd’s indirect wholly owned Vestland Infra Sdn Bhd accepted a letter of award from Johnson Fluid Engineering Sdn Bhd on 3 December to undertake the construction and completion of retaining wall and associated works (Package 2) for the Integrated River Basin Development project in Kelantan, for a contract sum of RM175,157,491.06 (filing read in full from the mirror).",
+          "soWhat": "A sizeable civil-works win from the flood-mitigation spending cycle: river-basin packages are converting into contractor orderbooks, and the award nearly doubles the scale of Vestland’s typical contract size.",
+          "sources": [
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11715022",
+              "title": "Vestland Bhd - letter of award from Johnson Fluid Engineering",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/vestland-wins-rm175mil-river-basin-project",
+              "title": "Vestland wins RM175mil river basin project",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-04-con-2",
+          "headline": "PTT Synergy bags RM89m main infrastructure works at Sime Darby Property’s Elmina North, Gombak",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "PTT Synergy Group Bhd accepted a letter of award from Sime Darby Property (Elmina North) Sdn Bhd for the proposed construction and completion of main infrastructure works and ancillary works for Stage 1 (Package 1) in Gombak, Selangor, worth RM89 million. The group said the award is in the ordinary course of business, at arm’s length and on commercial terms.",
+          "soWhat": "Developer infrastructure spending keeps flowing to mid-cap contractors: Sime Darby Property’s Elmina North staging gives PTT Synergy a named-township anchor contract to build on.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ptt-synergy-bags-rm89mil-gombak-project",
+              "title": "PTT Synergy bags RM89mil Gombak project",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11715224",
+              "title": "PTT Synergy Group Bhd - letter of award by Sime Darby Property",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "MSPO certification reaches 81.5% of smallholder area while a record 3.62m-tonne stockpile pressures prices",
+      "items": [
+        {
+          "id": "2026-12-04-pla-1",
+          "headline": "81.53% of smallholder oil palm area now MSPO-certified as EUDR readiness work continues",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "As of 31 August 2026, 81.53% of oil palm planted area belonging to smallholders was certified under the Malaysian Sustainable Palm Oil (MSPO) scheme, the Plantation and Commodities Ministry said in a written parliamentary reply on EUDR readiness. Geolocation and plantation polygon data via the GeoSAWIT portal is being rolled out in stages, with coverage of 83% in Peninsular Malaysia, 90% in Sabah and 29% in Sarawak; MPOB support covers training, basic equipment and audit-cost incentives for smallholders.",
+          "soWhat": "Certification coverage is the gating item for smallholder access to EU markets under deforestation rules: Sarawak’s 29% GeoSAWIT coverage is the weak link in the compliance chain buyers will audit.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828431",
+              "title": "More than 81% of smallholders’ oil palm plantations MSPO-certified - Plantation Ministry",
+              "date": "2026-12-03"
+            },
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1742661/sebanyak-8153-keluasan-sawit-pekebun-kecil-persendirian",
+              "title": "Sebanyak 81.53% keluasan sawit pekebun kecil persendirian dipersijilkan MSPO",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-04-pla-2",
+          "headline": "Malaysia’s palm oil stockpile hits a record 3.62m tonnes; some growers reportedly told to halt harvesting",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-03",
+          "detail": "Malaysia is harvesting more palm fruit than its mills can handle, with stockpiles hitting a record 3.62 million tonnes and some growers reportedly told to temporarily stop harvesting, The Star reports, noting every hour counts for smallholders as ripe fruit spoils. Palm oil futures dropped over 1% on stockpile concerns, with a weaker ringgit capping losses.",
+          "soWhat": "A record overhang pressures CPO prices and mill margins into year-end; watch for export-policy responses and forced production cuts at estates whose logistics, not agronomy, become the binding constraint.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/03/malaysia-has-too-much-palm-oil",
+              "title": "Malaysia has too much palm oil",
+              "date": "2026-12-03"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window news within scope.",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: the >10-fold load connection charge plus 30% renewable floor and DCTF approval for new DCs, with tiered tariffs under consideration (The Edge body + NST headline + Berita Harian water twin + EdgeProp); DayOne cutting ties with Megaspeed’s Malaysian unit Speedmatrix (The Edge, attributed to people familiar); Huang’s Senate grilling and the Nvidia-lawyer testimony (The Edge + FMT + The Star).",
+    "propertyDevelopment": "3 items: SimeProp’s SHIFT32 plan for 40% recurring profit by 2032 (The Star, CIMB view attributed), CGSI’s 5-19% EPS cut on EcoWorld’s slower DC land recognition (The Star, attributed), and the first-home stamp duty exemption gazettement timeline (Malay Mail + EdgeProp).",
+    "construction": "2 items: Vestland’s RM175.2m Kelantan river-basin package (filing read in full from the mirror + The Star) and PTT Synergy’s RM89m Elmina North infrastructure award (The Star + filing).",
+    "plantation": "2 items: 81.53% MSPO smallholder certification with GeoSAWIT rollout detail (The Edge + Berita Harian twin) and the record 3.62m-tonne stockpile with reported harvest halts (The Star, attributed).",
+    "propertyInvestment": "No verified in-window news within scope.",
+    "capitalFinancing": "No verified in-window news within scope.",
+    "consumerFinancing": "No verified in-window news within scope.",
+    "cablesManufacturing": "No verified in-window news within scope. Southern Cable’s 3 Dec EPF shareholding-change filing is logged under the watchlist; body not opened.",
+    "buildingMaterialsIbs": "No verified in-window news within scope (IBS/wall-panel and named-watchlist scope only).",
+    "hotels": "No verified in-window news within scope."
+  },
+  "generalCoverage": [
+    "Edition window: from the 3 Dec edition’s verified cutoff (07:29:19 MYT 3 Dec) to 07:26:04 MYT 4 Dec (actual final rechecks: Edge homepage 07:26:01 with zero new nodes beyond 828442, feeds 07:26:04 with no new in-scope items). The Edge returned 29 in-window nodes resolved by created epoch; the Star carried 36 business links plus 5 insight columns; the Bursa mirror capture held 510 filing rows (410 dated 3 Dec, none dated 4 Dec before the open), with the Vestland award and United Malacca dealings filings read in full from the mirror.",
+    "Coverage is complete within the stated sources, period and sector scope - not exhaustive. The Malaysian Reserve stayed Cloudflare-terminal under the no-challenge-bypass rule. Bernama’s feed fetch failed; Malaysiakini’s feed 404s today; KiniBiz has no in-window items (stale since Sep 2026); TNGlobal’s main feed 403s and its WP fallback held 13 in-window posts, all out of scope; NST bodies are not statically extractable (headline-only source, used with attribution); Sinar Harian’s undated listing and the MOF/MCMC sites are not statically extractable."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa mirror capture 07:23-07:24 MYT: 410 filings dated 3 Dec, none dated 4 Dec before the open. Pesona Metro: three routine treasury-share/buyback filings. Chin Hin Group Bhd: routine buyback 5:45pm.",
+    "Southern Cable: EPF change-in-shareholdings notice 6:06pm 3 Dec - body not opened, unverified.",
+    "Tuju Setia, GDB Holdings, Crest Group, Kitacon, OKA, Master Tec, TCS, Inta Bina, Nestcon: no new filings seen in the capture.",
+    "Zetrix AI (context, not watchlist): no outcome from the 1 Dec Macquarie injunction hearing had been reported by the 07:26 cutoff (portal sweep plus web search). The missed-payments chain stands as itemised on 2 Dec."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 29,
+      "used": 4,
+      "status": "checked",
+      "note": "via cloud browser listing + in-page fetch",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 62,
+      "used": 1,
+      "status": "checked",
+      "note": "money + malaysia RSS; bodies via browser DOMParser",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "RSS via /feed (the /rss/business path 404s); headline-only, used with attribution",
+      "publishers": [
+        "NST / Business Times"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 20,
+      "used": 1,
+      "status": "checked",
+      "note": "RSS via cms host",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "RSS via thesun.my/feed (thesundaily.my times out)",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 2,
+      "status": "checked",
+      "note": "RSS; twin headlines used as corroboration",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 13,
+      "used": 0,
+      "status": "checked",
+      "note": "main feed 403; WP API fallback",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 37,
+      "used": 6,
+      "status": "checked",
+      "note": "browser listing sweep + curl bodies",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare-terminal under the no-solver rule",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 10,
+      "used": 2,
+      "status": "checked",
+      "note": "browser listing sweep + body read",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 11,
+      "used": 2,
+      "status": "checked",
+      "note": "KLSE Screener mirror capture; Vestland filing read in full",
+      "publishers": [
+        "Bursa announcement (via KLSE Screener mirror)"
+      ]
+    }
+  ]
+}
