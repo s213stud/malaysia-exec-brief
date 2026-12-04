@@ -1,0 +1,34 @@
+{
+ "The Malaysian Reserve": {
+  "status": "blocked",
+  "note": "Cloudflare-terminal per the no-solver rule"
+ },
+ "Bernama": {
+  "status": "blocked",
+  "note": "RSS 404 at 07:25"
+ },
+ "Malaysiakini": {
+  "status": "blocked",
+  "note": "feed 404s today"
+ },
+ "KiniBiz": {
+  "status": "blocked",
+  "note": "no in-window items, stale since Sep 2026"
+ },
+ "Sinar Harian": {
+  "status": "blocked",
+  "note": "undated listing, not statically checkable"
+ },
+ "MOF / MCMC": {
+  "status": "blocked",
+  "note": "not statically extractable"
+ },
+ "NST / Business Times": {
+  "status": "blocked",
+  "note": "403 on /feed and /rss/business at 07:25"
+ },
+ "TNGlobal": {
+  "status": "checked",
+  "note": "main site 403; WP API fallback used, 16 in-window all out of scope; API unreachable at 07:29 recheck"
+ }
+}

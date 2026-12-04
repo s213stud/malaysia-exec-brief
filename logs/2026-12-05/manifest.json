@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "checkSources": [
+  "The Edge",
+  "Malay Mail",
+  "NST / Business Times",
+  "FMT",
+  "The Sun",
+  "Berita Harian",
+  "TNGlobal",
+  "The Star",
+  "The Malaysian Reserve",
+  "EdgeProp",
+  "Bursa announcements"
+ ],
+ "note": "All listed portals attempted. 10 items across 3 sectors. Lead: Zetrix raised RM15.86m from staff ESOS while in default on its RM2b sukuk; Kenanga quantifies China-linked DC exposure at up to 41% with up to 10% of the pipeline at risk from US reshoring; WCT bags a RM388.4m PLUS widening package. No Zetrix/Macquarie hearing outcome reported by the 07:29 cutoff. NST 403 on both feed variants; TMR Cloudflare-terminal; Bernama 404; Malaysiakini 404; TNGlobal WP API unreachable at recheck; MM bodies not extractable. Watchlist: only routine buybacks (Pesona, Kitacon, Chin Hin)."
+}

@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-05",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-05T07:21:37+08:00",
+    "2026-12-05T07:23:19+08:00",
+    "2026-12-05T07:24:02+08:00",
+    "2026-12-05T07:25:41+08:00",
+    "2026-12-05T07:26:53+08:00",
+    "2026-12-05T07:28:31+08:00",
+    "2026-12-05T07:29:54+08:00"
+  ],
+  "publishedAt": "2026-12-05T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Zetrix AI raised RM15.86 million from employee share options while in default on its RM2 billion sukuk",
+      "soWhat": "Staff are buying in at 4.51 to 5.4 sen even as the company carries a RM2 billion sukuk default, a RM314 million JPJ debt and a RM353.1 million IRB tax demand; the Macquarie injunction-hearing outcome from 1 Dec is still unreported.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-05-ai-1"
+      ]
+    },
+    {
+      "headline": "Kenanga maps Malaysia's data-centre exposure: up to 41% Chinese-linked, up to 10% of the pipeline at risk from US reshoring, as lenders tighten chip-linked loans",
+      "soWhat": "The research quantifies how much of the 7.42GW identified pipeline depends on the China nexus; with Washington's Nov 19 licence rules already delaying syndicated loans, execution risk is moving from headline to financing.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-05-ai-2",
+        "2026-12-05-ai-3"
+      ]
+    },
+    {
+      "headline": "Construction order flow stays busy: WCT bags a RM388.4 million PLUS widening package and PTT Synergy lodges a RM100 million sukuk for a Klang warehouse, while Putrajaya reclaims 59 River of Life plots",
+      "soWhat": "Big-ticket public infrastructure is still landing with listed builders, and the Cabinet's land clawback signals a firmer line on stalled government-linked land deals.",
+      "sectorKeys": [
+        "construction",
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-05-con-1",
+        "2026-12-05-con-2",
+        "2026-12-05-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Zetrix raises staff cash amid default; Kenanga quantifies China-linked DC exposure; lenders tighten on chip licences",
+      "items": [
+        {
+          "id": "2026-12-05-ai-1",
+          "headline": "Zetrix AI raises RM15.86 million from employee share options while in sukuk default",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "Zetrix AI Bhd raised RM15.86 million from its employees' share option scheme, comprising RM14.96 million from 277 million shares under its previous 5.4 sen offer and RM902,000 from a maiden 20 million-share issuance under the latest 4.51 sen offer made on 30 Nov, according to bourse disclosures up to Friday. All ESOS shares are exercisable immediately. The raise lands as the company remains in default on its RM2 billion sukuk, owes RM314 million to the Road Transport Department, faces a RM353.1 million Inland Revenue Board tax demand and has deferred some dividend payments to 31 Dec. The earlier 5.4 sen offer of 23 Oct lapsed after most eligible recipients declined; the 4 Dec additional-listing filing corroborates the new share issuance.",
+          "soWhat": "Staff money is funding a company in default; the ESOS proceeds are small against the sukuk, JPJ and IRB stack, but each issuance dilutes while the 1 Dec Macquarie injunction-hearing outcome remains unreported.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828505",
+              "title": "Zetrix AI raises RM15.86 mil through employee share options amid mounting financial woes",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11715416",
+              "title": "ZETRIX AI BERHAD - Additional Listing",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-ai-2",
+          "headline": "Chinese-linked operators account for up to 41% of Malaysia's data-centre capacity, and up to 10% of the pipeline is at risk from US reshoring - Kenanga",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "Kenanga Research estimates Chinese-linked operators account for about 22% of Malaysia's identified data-centre capacity across 36 projects totalling 7.42 gigawatts, rising to as much as 41% if all Singapore-based operators are classified as Chinese-linked, compared with 1.98GW, or 27%, linked to US operators. In a separate note, the house estimated that up to 10% of Malaysia's data-centre pipeline could be at risk from US president Donald Trump's plan to restrict American companies from building such projects overseas, and that only about 36% of overseas US hyperscaler capacity could potentially be relocated to the US. The government has confirmed Malaysia will comply with US rules on data centres that use American chip technology.",
+          "soWhat": "Both numbers come from the same research house on the same day: the China-linked share defines the sector's exposure to tighter US chip rules, while the reshoring estimate sizes the demand that could be pulled back onshore.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828485",
+              "title": "Chinese-linked operators account for up to 41% of Malaysia's data centre capacity - Kenanga estimates",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/04/malaysia-s-data-centre-projects-may-be-hit-by-us-reshoring-plan",
+              "title": "Malaysia's data centre projects may be hit by US reshoring plan",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-ai-3",
+          "headline": "US chip curbs spur closer scrutiny of Asia's AI data-centre financing, with syndicated loans delayed - Reuters",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "Washington's chip export controls effective 19 Nov have led to more scrutiny of borrowers and delays to loan syndication plans, as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licences they need, Reuters reported, citing people with knowledge of the matter. Lenders are tightening loan requirements and may require borrowers to show they have a US licence before allowing them to draw funds to buy chips. Syndicated loans for data centres in Southeast Asia have totalled US$48 billion since 2023, according to a Natixis report.",
+          "soWhat": "Financing is the transmission channel from export controls to Malaysian projects: drawdowns on the US$48 billion regional loan book now hinge on licence proof, which raises execution risk for announced capacity.",
+          "sources": [
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/us-chip-curbs-spur-closer-scrutiny-of-asia-s-ai-data-centre-financing",
+              "title": "US chip curbs spur closer scrutiny of Asia's AI data centre financing",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-ai-4",
+          "headline": "Trump defends Nvidia's Huang after Senate grilling, says he saw nothing criminal - AFP",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-12-05",
+          "detail": "US president Donald Trump defended Nvidia boss Jensen Huang a day after his Senate grilling, saying Friday he saw nothing criminal in the chip magnate's actions and that he wanted Congress to wrap up its hearings, AFP reported. Huang had admitted that Nvidia's chips had been smuggled abroad; Trump had earlier pushed for Nvidia to reinstate Huang after he resigned over the scandal last month, which the company did after 11 days. A separate AFP explainer details how the scandal exposes Chinese access to US chips through loopholes in Malaysia, Thailand and beyond.",
+          "soWhat": "Political cover from the White House could shorten the congressional pressure on Nvidia, but the Malaysia-linked diversion thread remains live in the background of local DC-chip compliance.",
+          "sources": [
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/05/trump-defends-nvidia-s-huang-after-senate-bashing",
+              "title": "Trump defends Nvidia's Huang after Senate bashing",
+              "date": "2026-12-05"
+            },
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips",
+              "title": "How the Nvidia scandal exposes Chinese access to US chips",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-ai-5",
+          "headline": "Privasia's Perak data-centre EPCC contract with Inspur revised down RM70 million to RM499 million",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "Privasia Technology Bhd's indirect wholly owned Silver Streams Technofarm Sdn Bhd signed an addendum on 2 Dec revising the contract price for its proposed 10.06MW IT-load data centre and associated works in Bagan Datuk, Perak, down RM70 million to RM499 million from RM569 million. The EPCC contract was awarded to Inspur Communication Malaysia Sdn Bhd, and the reduction follows an accepted value-engineering proposal; the revised fixed lump sum includes a RM15.38 million provisional sum for project management consultant fees. Privasia said the adjustments should optimise project costs and contribute positively to earnings and net assets over the project's duration. The project was first flagged in this brief on 14 Oct when MITI approved it conditional on off-grid power of up to 50MW.",
+          "soWhat": "A 12% price cut via value engineering improves the project's cost base, but the Inspur contractor link keeps the China-supply-chain dimension of Malaysian DC builds in view against the tightening US rules.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/privasia039s-perak-data-centre-contract-price-revised-down-to-rm499mil",
+              "title": "Privasia's Perak data centre contract price revised down to RM499mil",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Putrajaya claws back 59 River of Life plots; E&O consolidates a RM189.9m KL condo site; Scientex's Pulai land goes unconditional",
+      "items": [
+        {
+          "id": "2026-12-05-pd-1",
+          "headline": "Government to reclaim 59 River of Life land plots over breach of conditions, with green spaces and low-income housing planned",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "The Cabinet decided Friday to reclaim 59 plots of Kuala Lumpur land allocated under the 2017 River of Life project after stipulated terms and conditions were not met, Prime Minister Anwar Ibrahim said, adding that the plots revert to government ownership. Smaller plots will become green spaces, while others will be developed for public benefit, particularly suitable housing for low-income groups. Anwar said the project had clearly not progressed as expected under the 2017 decision, which he described as having effectively signed away all 59 plots.",
+          "soWhat": "A Cabinet-level land clawback over unmet conditions raises the compliance bar for holders of government-linked land, and frees central-KL plots for housing and green-space use.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828488",
+              "title": "Govt to reclaim 59 land plots from 'River of Life' project due to breach of conditions - PM",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/04/terms-not-met-putrajaya-reclaims-59-river-of-life-plots-in-kl-plans-green-spaces-and-public-housing/245960",
+              "title": "Terms not met: Putrajaya reclaims 59 River of Life plots in KL, plans green spaces and public housing",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-pd-2",
+          "headline": "E&O takes control of KP Urban, the buyer in a proposed RM189.9 million KL freehold site and condominium deal",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "Eastern & Oriental Bhd has taken control of KP Urban Sdn Bhd, the buyer in a proposed RM189.9 million acquisition of a freehold site with a 30-storey condominium in Kuala Lumpur. In a filing on 3 Dec, E&O said a supplemental agreement revised the shareholders' decision-making and approval rights, making KP Urban an indirect subsidiary effective the same day. The ownership split is unchanged, with KCB Holdings Sdn Bhd holding 66.67% and Golden Urban Nite Sdn Bhd holding 33.33%; E&O will now consolidate KP Urban into group financial statements.",
+          "soWhat": "Consolidation puts the RM189.9 million KL project fully on E&O's balance sheet, a firmer commitment to the capital's high-end residential pipeline.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918648/eo-takes-control-kp-urban-proposed-rm1899m-kl-property-deal",
+              "title": "E&O takes control of KP Urban in proposed RM189.9m KL property deal",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-pd-3",
+          "headline": "Scientex's RM580.16 million Pulai land deal turns unconditional, with completion seen by March 2027",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "Scientex Bhd's RM580.16 million acquisition of 14 freehold parcels in Pulai, Johor, became unconditional on 3 Dec after the conditions under the sale and purchase agreement were met, the group said in a filing. Completion is expected in March 2027, ahead of the original second-half 2027 timetable, once wholly owned Scientex Quatari Sdn Bhd pays the outstanding balance and any applicable late-payment interest. The SPA with Pangkal Budiman Sdn Bhd, a Leong Hup-linked subsidiary, was signed on 6 Oct.",
+          "soWhat": "One of the year's larger Johor land deals is now locked in, adding to Scientex's development land bank near the Singapore-facing growth corridor.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918651/scientex%E2%80%99s-rm58016m-pulai-land-deal-turns-unconditional",
+              "title": "Scientex's RM580.16m Pulai land deal turns unconditional",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "WCT lands a RM388.4m PLUS widening package; PTT Synergy funds a Klang warehouse with a RM100m sukuk",
+      "items": [
+        {
+          "id": "2026-12-05-con-1",
+          "headline": "WCT bags RM388.4 million PLUS highway widening contract in Johor",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "WCT Holdings Bhd's wholly owned WCT Berhad on 4 Dec accepted a letter of acceptance dated 2 Dec from Projek Lebuhraya Usahasama Bhd for the construction of additional lanes on the North-South Expressway between Yong Peng (Utara) and Senai (Utara), Phase 3: Simpang Renggam to Machap, for RM388,409,167.90 inclusive of SST. The works cover site clearance, demolition, earthworks, drainage, pavement, road markings and furniture, geotechnical works, bridge structures, environmental protection, utility relocation and road lighting, and are to be completed within 36 months from the 22 Dec 2026 commencement date. No directors or major shareholders have an interest in the award.",
+          "soWhat": "A near-RM400 million public highway package strengthens WCT's order book and keeps PLUS corridor widening flowing to listed builders into 2027.",
+          "sources": [
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11715481",
+              "title": "WCT HOLDINGS BERHAD - Letter of Acceptance (PLUS additional lanes, Simpang Renggam - Machap)",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/wct-bags-rm3884mil-plus-highway-widening-contract-in-johor",
+              "title": "WCT bags RM388.4mil PLUS highway widening contract in Johor",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-05-con-2",
+          "headline": "PTT Synergy lodges RM100 million sukuk to fund a warehouse in Bandar Bukit Raja 3, Klang",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-04",
+          "detail": "PTT Synergy Group Bhd on Friday lodged a sukuk murabahah facility of up to RM100 million with the Securities Commission to help finance a warehouse development in Bandar Bukit Raja 3, Klang, fund working capital for wholly owned PTT Synexis Sdn Bhd and invest in a private mandate account as a sinking fund for periodic profit payments. The Islamic private debt notes, lodged by PTT Synexis, are guaranteed by the group, will be issued at par and carry a 24-month tenure; the investor and profit rate were not disclosed. PTT Synergy's borrowings stood at RM882.2 million at end-September against RM30.77 million in cash and RM71.73 million in fixed deposits. The sukuk follows the RM89 million Sime Darby Property award itemised in yesterday's edition.",
+          "soWhat": "The group is funding logistics development with short-tenure sukuk while borrowings already approach RM900 million; leverage around its warehouse build-out is the metric to watch.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828567",
+              "title": "PTT Synergy lodges RM100 mil sukuk to fund warehouse in Klang",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ptt-synergy-unit-proposes-rm100mil-sukuk-issuance",
+              "title": "PTT Synergy unit proposes RM100mil sukuk issuance",
+              "date": "2026-12-04"
+            },
+            {
+              "publisher": "Bursa announcement (via KLSE Screener mirror)",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11715636",
+              "title": "PTT SYNERGY GROUP BERHAD - Lodgement by PTT Synexis Sdn Bhd of RM100m sukuk murabahah facility",
+              "date": "2026-12-04"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "5 items: the Zetrix ESOS raise amid default (The Edge + Bursa filing); Kenanga's China-linked capacity and reshoring-risk estimates (The Edge + FMT); Reuters on chip-curbs scrutiny of Asian DC financing (FMT); AFP on Trump defending Huang plus the AFP Malaysia-loopholes explainer (FMT); Privasia's revised RM499 million Inspur EPCC (The Star). The Malay Mail Nvidia-scandal long-form was headline-only this run (body not extractable in the browser); the FMT AFP twin was used instead.",
+    "propertyDevelopment": "3 items: the 59-plot River of Life reclamation (The Edge + Malay Mail); E&O's consolidation of KP Urban and Scientex's unconditional Pulai deal (both EdgeProp, from 3 Dec filings published 4 Dec). Logged, not itemised: Komarkcorp's RM40 million Cheras factory sale and Sapura Industrial's RM10.48 million Melaka land sale turning unconditional, WCT's WCity VOUG Shoppes 50% take-up, E&O and Mah Sing Deloitte awards (EdgeProp), and the Sun's Mabuco Land Vista Alam piece (Spotlight branded section, excluded).",
+    "construction": "2 items: WCT's RM388.4 million PLUS Phase 3 widening LOA (Bursa filing read in full + The Star) and PTT Synergy's RM100 million sukuk for the Bandar Bukit Raja 3 warehouse (The Edge + The Star). Logged, not itemised: QL Resources' RM332.89 million QL InnoFood Park Phase 1 Package 5 award to private contractor Rimarisan Sdn Bhd (Bursa filing read in full + The Star); Lion Industries' proposed RM394.9 million disposal of its idle Banting iron plant to Green Esteel (steel manufacturing, outside building-materials scope).",
+    "plantation": "Checked: Bursa mirror filings (buybacks at Johor Plantations, EPF notices at United Plantations and Johor Plantations - routine), feeds (palm-olein classification trade note via Berita Harian is trade classification, not itemised). No verified in-window plantation news.",
+    "propertyInvestment": "Checked: EdgeProp, The Star, feeds. The Hektar REIT trustee/manager suit over Kolej Yayasan Saad leases (RM1.24 billion alleged losses) is an education-asset dispute, outside the retail-only scope; logged. KK Mart's IPO oversubscription is a retailer, not retail property; logged.",
+    "capitalFinancing": "Checked: feeds, Bursa mirror, portals. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds and portals. Sabah's RM3,000 aid payment to civil servants (Malay Mail) is state aid, not financing; logged. MyDigital ID integration into the financial sector (The Edge, headline-level) is digital-ID policy; logged.",
+    "cablesManufacturing": "Checked: Bursa mirror and portals for Southern Cable, Master Tec and peers. No verified in-window cable-manufacturer news.",
+    "buildingMaterialsIbs": "Checked: Bursa mirror and portals for OKA, Chin Hin and IBS names. The Lion Industries-Green Esteel RM395 million Banting plant story involves steel manufacturing and a Sabah relocation plan; logged as adjacent but outside the IBS/wall-panel scope.",
+    "hotels": "Checked: EdgeProp, The Star, feeds. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 4 Dec edition's verified cutoff (07:26:04 MYT 4 Dec) to 07:29:54 MYT 5 Dec (actual final rechecks: FMT/Berita Harian/theSun feeds 07:29:33-07:29:44, in-window items re-triaged with no new in-scope items; Sun Spotlight piece checked 07:30:11). Saturday edition: Bursa filings cover Friday 4 Dec; markets are closed today.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge returned 25 in-window nodes resolved by created epoch (bodies read for all in-scope candidates); the Star carried the 4 Dec business listing plus 5 Dec insight columns; the Bursa mirror capture held 482 filings dated 4 Dec (earliest 10:07am), with the WCT, QL, Zetrix and PTT filings inspected.",
+    "Access gaps this run: NST feed returned 403 on both /feed and /rss/business (retry at 07:25) - NST coverage is headline-level from feed titles seen earlier this week only; The Malaysian Reserve remains Cloudflare-terminal; Bernama's RSS returned 404; the Malaysiakini feed continues to 404; TNGlobal's main site is 403 and its WordPress API fallback timed out at the 07:29 recheck (16 in-window items were triaged from the earlier fetch); Malay Mail article bodies did not render in the browser this run, so the AFP wire twin via FMT was used for the Nvidia explainer.",
+    "Zetrix watch: the 1 Dec Macquarie injunction-hearing outcome had still not been reported by any checked source as of the 07:29 cutoff (web search at 07:28 found nothing newer than the 1 Dec missed-payments reports); the chain now includes Friday's RM15.86 million ESOS raise (ai-1)."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa mirror capture 07:23-07:24 MYT: 482 filings dated 4 Dec. Pesona Metro: routine share buyback 5:34pm. Kumpulan Kitacon: routine buyback notice 5:39pm. Chin Hin Group Bhd: routine buyback 5:58pm.",
+    "OKA, Southern Cable, Master Tec, Crest Group, Tuju Setia, GDB Holdings, TCS, Inta Bina, Nestcon: no new filings seen in the capture.",
+    "Zetrix AI (context, not watchlist): additional-listing filing 2:30pm corroborates the ESOS raise in ai-1; no Macquarie hearing outcome reported by cutoff."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 25,
+      "used": 4,
+      "status": "checked",
+      "note": "cloud browser listing + in-page fetch; bodies read for in-scope candidates",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 65,
+      "used": 1,
+      "status": "checked",
+      "note": "money + malaysia feeds; article bodies not extractable this run",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "403 on /feed and /rss/business at 07:25",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 24,
+      "used": 3,
+      "status": "checked",
+      "note": "cms feed; wire pieces attributed to Reuters/AFP in text",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "Mabuco Land piece is Spotlight branded content, excluded",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-scope items",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 16,
+      "used": 0,
+      "status": "checked",
+      "note": "main site 403; WordPress API fallback triaged, unreachable at 07:29 recheck",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 25,
+      "used": 3,
+      "status": "checked",
+      "note": "business listing; insight columns logged as commentary",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 13,
+      "used": 2,
+      "status": "checked",
+      "note": "latest-news listing; datelines verified in body",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 482,
+      "used": 3,
+      "status": "checked",
+      "note": "KLSE Screener mirror, pages 1-23; WCT, QL, Zetrix, PTT filings inspected",
+      "publishers": [
+        "Bursa announcement (via KLSE Screener mirror)"
+      ]
+    }
+  ]
+}
