@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "checkSources": [
+  "The Edge",
+  "Malay Mail",
+  "NST / Business Times",
+  "FMT",
+  "The Sun",
+  "Berita Harian",
+  "TNGlobal",
+  "The Star",
+  "The Malaysian Reserve",
+  "EdgeProp",
+  "Bursa announcements"
+ ],
+ "note": "All listed portals attempted. 3 items across 2 sectors on a quiet Saturday. Lead: Nvidia widens its compliance review to Taiwan shipments and delays its quarterly report on material weaknesses; Malaysia and Singapore will explore a joint chip-restriction strategy; record 3.62m-tonne palm oil inventories force mill halts (MPOB, Bloomberg-attributed). No Zetrix/Macquarie hearing outcome by cutoff. NST 403; TMR Cloudflare-terminal; Bernama 404; Malaysiakini 404; TNGlobal API unreachable; Bursa weekend page-1 check only."
+}

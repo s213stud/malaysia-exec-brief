@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-06",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-06T07:21:09+08:00",
+    "2026-12-06T07:21:31+08:00",
+    "2026-12-06T07:22:03+08:00",
+    "2026-12-06T07:22:30+08:00",
+    "2026-12-06T07:22:35+08:00",
+    "2026-12-06T07:22:56+08:00",
+    "2026-12-06T07:22:57+08:00"
+  ],
+  "publishedAt": "2026-12-06T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Nvidia widens its compliance review to Taiwan shipments and delays its quarterly report over material weaknesses in internal controls",
+      "soWhat": "The chip-diversion fallout is moving from testimony to filings: delayed results and a shipment re-evaluation deepen supply-chain uncertainty for every market in the re-export chain, including Malaysia's data-centre build-out.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-06-ai-1"
+      ]
+    },
+    {
+      "headline": "Malaysia and Singapore will compare notes and explore a joint strategy on tariffs and semiconductor restrictions",
+      "soWhat": "A coordinated stance between the region's two chip-linked economies would matter for how both handle US export-control pressure; for now it is an intent, not a policy.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-06-ai-2"
+      ]
+    },
+    {
+      "headline": "Record 3.62 million-tonne palm oil inventories are forcing some mills to halt processing as refineries limit intake",
+      "soWhat": "The glut is now an operational problem, not just a price problem: halted mills and quality erosion in stored oil pressure upstream earnings into year-end.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-06-pl-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Nvidia's compliance review reaches Taiwan shipments; Putrajaya and Singapore to coordinate on chip restrictions",
+      "items": [
+        {
+          "id": "2026-12-06-ai-1",
+          "headline": "Nvidia re-evaluates Taiwan shipments for US compliance and delays its quarterly report over internal-control failures",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-05",
+          "detail": "Nvidia said it is re-evaluating some product shipments in Taiwan for compliance with US law, disclosing the review in a regulatory filing after CEO Jensen Huang's testimony before US lawmakers this week. The company is delaying its quarterly financial report after identifying material weaknesses in internal controls, including failures by senior management to disclose relationships that could give rise to conflicts of interest. Bloomberg has reported that two Chinese companies installed Nvidia's Blackwell chips in a Shanghai data centre linked to Alice Huang, the woman at the centre of the controversy surrounding the CEO. The development follows Friday's AFP report that President Trump defended Huang and urged Congress to wrap up its hearings.",
+          "soWhat": "The scandal has crossed from hearings into accounting and logistics: a delayed quarterly report plus a Taiwan shipment review raises near-term uncertainty for the advanced-chip supply chain that Malaysia's data-centre pipeline depends on.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828599",
+              "title": "Nvidia flags Taiwan chip shipments in US compliance review",
+              "date": "2026-12-05"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/05/nvidia-delays-quarterly-report-over-internal-control-failures-amid-probe-into-ceo-jensen-huangs-affairs/246054",
+              "title": "Nvidia delays quarterly report over internal control failures amid probe into CEO Jensen Huang's affairs",
+              "date": "2026-12-05"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-06-ai-2",
+          "headline": "Malaysia and Singapore to compare notes and explore a joint strategy on tariffs and chip restrictions - Anwar",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-05",
+          "detail": "Malaysia and Singapore will continue to exchange notes to explore a joint strategy to navigate rising global trade barriers, tariffs and semiconductor restrictions, Prime Minister Anwar Ibrahim said in a joint statement at the 13th Malaysia-Singapore Leaders' Retreat in Tambun, Ipoh. Anwar said Malaysia, now a semiconductor and chip hub, must deal with the restrictions and will engage chip manufacturers, as Singapore's Prime Minister Lawrence Wong has done, to see how the impact could be mitigated, with coordination between the relevant ministries of both countries.",
+          "soWhat": "A joint Malaysia-Singapore line on chip restrictions would carry weight with Washington and the industry; until ministries produce detail, treat it as signalling rather than policy.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828596",
+              "title": "Malaysia, Singapore to jointly explore strategy on tariffs, chip restrictions - Anwar",
+              "date": "2026-12-05"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window developer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window construction news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Record inventories force mill halts; Malaysia takes the producers' council chair into 2027",
+      "items": [
+        {
+          "id": "2026-12-06-pl-1",
+          "headline": "Some palm oil mills halt processing and fruit purchases as record 3.62 million-tonne inventories clog storage - MPOB",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-05",
+          "detail": "Some Malaysian palm oil mills have paused processing and purchases of fresh fruit as refineries limit crude palm oil intake amid record-high inventories, the Malaysian Palm Oil Board said late Friday in response to Bloomberg News queries. Storage pressures and peak seasonal production have accelerated the build-up of crude palm oil at some mills, forcing temporary halts while awaiting delivery slots at refineries. National inventories reached an all-time high of 3.62 million tonnes at end-October, and Bloomberg reported this week that the glut is eroding the quality of some stored supplies, leaving millers struggling to clear lower-grade oil. Separately, Malaysia will seek to expand global market access for palm oil while safeguarding smallholders as it takes the chair of the Council of Palm Oil Producing Countries in 2027 (Malay Mail, headline-level from Jakarta).",
+          "soWhat": "The inventory glut is now disrupting operations, not just prices: halted mills and degrading stored oil squeeze upstream cash flow and raise the stakes for the demand-opening push Malaysia plans as council chair.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828586",
+              "title": "Some palm oil mills halted as storage runs out - MPOB",
+              "date": "2026-12-05"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/05/malaysia-to-push-for-wider-palm-oil-market-access-as-it-takes-global-producers-council-chair-in-2027/246046",
+              "title": "Malaysia to push for wider palm oil market access as it takes global producers' council chair in 2027",
+              "date": "2026-12-05"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "2 items: Nvidia's Taiwan-shipment compliance review and delayed quarterly report (The Edge body + Malay Mail); the Malaysia-Singapore chip-restriction coordination pledge from the Leaders' Retreat (The Edge). Logged, not itemised: TSMC's fresh US$100 billion US investment pledge at a Trump event (Malay Mail), the US AI sell-off on OpenAI revenue concerns (Malay Mail), Hon Hai's 49% revenue jump on AI demand, the UK's AI-crisis-hotline call and the Sea x OpenAI regional hackathon starting in Malaysia (all The Edge), plus the Star's AI insight columns (commentary).",
+    "propertyDevelopment": "Checked: The Edge, EdgeProp (same 4 Dec listing, no new rows), the Star (columns only), feeds. No verified in-window developer news.",
+    "construction": "Checked: The Edge, Bursa mirror page 1 (no filings dated 5-6 Dec; the newest rows are 4 Dec evening filings already in yesterday's capture), the Star, feeds. The Edge's 3Q earnings wrap flags margin compression in construction among other sectors; logged as analysis. The RTS Link February 2027 launch reaffirmation is a restated timeline; logged.",
+    "plantation": "1 item: the MPOB mill-halt disclosure on record inventories (The Edge, responding to Bloomberg queries, attributed), with Malaysia's 2027 CPOPC-chair market-access push folded in from the Malay Mail at headline level.",
+    "propertyInvestment": "Checked: EdgeProp, the Star, feeds. No verified in-window retail-property news.",
+    "capitalFinancing": "Checked: feeds and portals. The Tekun Nasional new-entrepreneurs push (Malay Mail) is micro-credit policy, outside licensed moneylending; logged.",
+    "consumerFinancing": "Checked: feeds and portals. The Sara redemption update (98%, RM200 million still available, The Edge) is an aid programme; logged.",
+    "cablesManufacturing": "Checked: portals and Bursa mirror page 1. No verified in-window cable-manufacturer news.",
+    "buildingMaterialsIbs": "Checked: portals and Bursa mirror page 1 for OKA, Chin Hin and IBS names. No verified in-window news.",
+    "hotels": "Checked: EdgeProp, the Star, feeds. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 5 Dec edition's verified cutoff (07:29:54 MYT 5 Dec) to 07:22:57 MYT 6 Dec (actual final rechecks: all five feeds re-fetched 07:22:56-07:22:57 with identical in-window counts, no new items). Sunday edition covering Saturday's news; Bursa is closed weekends and the mirror page-1 check at 07:22 found no filings dated 5 or 6 Dec.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge returned 24 in-window nodes resolved by created epoch (bodies read for all in-scope candidates); the Star carried only insight/Short Position/StarBiz7 columns dated 5-6 Dec (logged as commentary); EdgeProp's news listing is unchanged from 4 Dec.",
+    "Access gaps this run: NST returned 403 on both /feed and /rss/business at 07:21 - NST coverage is a gap today; The Malaysian Reserve remains Cloudflare-terminal; Bernama's RSS returned 404; the Malaysiakini feed returned 404; TNGlobal's WordPress API was unreachable at 07:21 (retry also failed), so TNGlobal is unchecked today; KiniBiz remains stale (no in-window items).",
+    "Zetrix watch: no Macquarie injunction-hearing outcome reported by the 07:22 cutoff (web search found nothing newer than Friday's ESOS item and a 5 Dec Utusan Sarawak piece saying Bintulu Port operations are unaffected by the Zetrix sukuk exposure, outside stated sources and not itemised); the chain stands as itemised on 5 Dec."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa mirror page-1 check 07:22 MYT: no filings dated 5 or 6 Dec (weekend); the newest rows are 4 Dec 7:22pm WTS Capital director-interest filings already captured in yesterday's edition run.",
+    "OKA, Chin Hin, Southern Cable, Master Tec, Crest, Tuju Setia, Pesona, GDB, TCS, Inta Bina, Nestcon, Kitacon: no new filings or in-body mentions seen today.",
+    "Zetrix AI (context, not watchlist): no new filings and no Macquarie hearing outcome by cutoff."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 24,
+      "used": 3,
+      "status": "checked",
+      "note": "cloud browser listing + in-page fetch; bodies read for in-scope candidates",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 39,
+      "used": 2,
+      "status": "checked",
+      "note": "money + malaysia feeds; item bodies not extractable, RSS descriptions used",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "403 on /feed and /rss/business at 07:21",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "cms feed; nothing in scope in-window",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; nothing in scope",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; nothing in scope",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "WP API unreachable at 07:21, retry failed; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 23,
+      "used": 0,
+      "status": "checked",
+      "note": "business listing; all 5-6 Dec pieces are columns, logged",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 13,
+      "used": 0,
+      "status": "checked",
+      "note": "listing unchanged from 4 Dec; no new rows",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 30,
+      "used": 0,
+      "status": "checked",
+      "note": "page-1 mirror check; no filings dated 5-6 Dec",
+      "publishers": []
+    }
+  ]
+}
