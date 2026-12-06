@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-07",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-07T07:21:48+08:00",
+    "2026-12-07T07:21:53+08:00",
+    "2026-12-07T07:22:03+08:00",
+    "2026-12-07T07:22:55+08:00",
+    "2026-12-07T07:23:44+08:00",
+    "2026-12-07T07:25:11+08:00",
+    "2026-12-07T07:25:30+08:00"
+  ],
+  "publishedAt": "2026-12-07T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Putrajaya moves on the chip curbs: the PM tasks MITI and Finance II to assess the impact, warning tens of thousands of workers could be affected",
+      "soWhat": "The government's response to US chip export restrictions is now a ministerial workstream; the worker-impact framing signals where the political pressure will land if negotiations drag.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-07-ai-1"
+      ]
+    },
+    {
+      "headline": "The Economy Minister says investment commitments remain intact despite the chip curbs, citing Google's US$15 billion Malaysia plan",
+      "soWhat": "The official line splits cleanly: the PM acknowledges the risk while the Economy Minister holds the investment narrative; both were aimed at Johor's data-centre sector.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-07-ai-2"
+      ]
+    },
+    {
+      "headline": "Malaysia and Singapore agree the final draft of the JS-SEZ master plan, for launch by the two prime ministers early next year",
+      "soWhat": "The zone's governing document is done; the launch date is the next marker for Johor land, industrial and logistics plays.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-07-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Government response to US chip curbs: impact assessment ordered, investment narrative defended",
+      "items": [
+        {
+          "id": "2026-12-07-ai-1",
+          "headline": "PM tasks MITI minister and Finance Minister II to assess the impact of US chip export restrictions, warning tens of thousands of workers could be affected",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-06",
+          "detail": "Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Amir Hamzah Azizan have been asked to assess the impact of US chip export restrictions on Malaysia's semiconductor industry, Prime Minister Anwar Ibrahim said on Sunday. Anwar called the development a cause for concern, as the semiconductor, data-centre, chip-manufacturing and AI sectors are among Malaysia's priorities and have performed well in the region. He said the situation remains under control for now, that the two ministers will engage directly with chipmakers and manufacturers to establish the impact, as tens of thousands of workers could be affected, and that negotiations are still being held. The remarks follow the Malaysia-Singapore coordination pledge itemised in yesterday's edition.",
+          "soWhat": "This is the first concrete government workstream on the US curbs: a named two-minister assessment with an explicit employment frame. The negotiating posture suggests the restrictions' final shape for Malaysia is not settled.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828626",
+              "title": "PM: Ministers Johari, Amir Hamzah to assess impact of US chip export restrictions",
+              "date": "2026-12-06"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-07-ai-2",
+          "headline": "Investment commitments remain intact amid chip curbs, Economy Minister says, citing Google's US$15 billion Malaysia investment",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-06",
+          "detail": "Chip supply restrictions have not significantly affected investors' commitment to continue investing in Malaysia so far, Economy Minister Akmal Nasrullah Mohd Nasir told reporters in Johor Bahru on Sunday, citing Google's announced US$15 billion (about RM61.1 billion) investment for 2027 to 2028, which includes digital infrastructure expansion, data-centre development and clean-energy initiatives. He was responding to a question on whether the restrictions could affect investor confidence in Johor's data-centre sector, and acknowledged the issue is widely discussed in the US, including through hearing sessions.",
+          "soWhat": "The government's investment narrative rests on named commitments such as Google's US$15 billion; the test is whether those commitments survive the licensing scrutiny now hitting DC financing and chip shipments.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828623",
+              "title": "Akmal Nasrullah: Investment commitments remain intact amid chip curbs",
+              "date": "2026-12-06"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "JS-SEZ master plan final draft agreed",
+      "items": [
+        {
+          "id": "2026-12-07-pd-1",
+          "headline": "Malaysia and Singapore agree on the final draft of the JS-SEZ master plan, to be launched by the two prime ministers early next year",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-06",
+          "detail": "Malaysia and Singapore have agreed on the final draft of the Johor-Singapore Special Economic Zone master plan, which is scheduled to be launched by the two prime ministers in Johor early next year, Economy Minister Akmal Nasrullah Mohd Nasir said. The agreement was reached at the 13th Malaysia-Singapore Leaders' Retreat in Tambun on Saturday after Singapore completed its response to the draft, which had been submitted when Akmal Nasrullah and Singapore's National Development Minister Chee Hong Tat chaired the Johor-Singapore Cooperation Ministerial Committee meeting. The remaining step is setting the leaders' launch date.",
+          "soWhat": "With the master plan's text closed, attention shifts to the launch date and the project-level incentives it unlocks for Johor industrial, logistics and residential land.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828620",
+              "title": "Malaysia, Singapore agree on final draft of JS-SEZ master plan, says Akmal Nasrullah",
+              "date": "2026-12-06"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window construction news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "2 items: the PM's ministerial impact assessment on the chip curbs and the Economy Minister's intact-commitments line with the Google US$15 billion reference (both The Edge, bodies read). Logged, not itemised: EdgeProp's homegrown-semiconductor-startups feature (industry calls for commercialisation and patient capital; a calls-to-action feature, not a news event), the digital single pass under study for Sabah, Sarawak and Brunei (The Edge), Asia stocks tracking AI worries lower (The Edge wire), Standard Chartered's digital banking outage (banking, out of scope) and the Star's Axiata-towers StarBiz7 column (commentary).",
+    "propertyDevelopment": "1 item: the JS-SEZ master-plan final-draft agreement (The Edge). Logged: EdgeProp's 'Malay belt' growth-engine feature (analysis).",
+    "construction": "Checked: The Edge, Bursa mirror page 1 (no filings dated 5-7 Dec; newest are 4 Dec evening filings already captured), the Star, feeds. Sarawak airport land acquisition starting next year (FMT) is a state infrastructure process note; logged.",
+    "plantation": "Checked: feeds and portals. The Star's SD Guthrie beyond-plantations piece is a StarBiz7 column; logged. No verified in-window hard news.",
+    "propertyInvestment": "Checked: EdgeProp, the Star, feeds. No verified in-window retail-property news.",
+    "capitalFinancing": "Checked: feeds and portals. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds and portals. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and Bursa mirror page 1. No verified in-window cable-manufacturer news.",
+    "buildingMaterialsIbs": "Checked: portals and Bursa mirror page 1 for OKA, Chin Hin and IBS names. No verified in-window news.",
+    "hotels": "Checked: EdgeProp, the Star, feeds. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 6 Dec edition's verified cutoff (07:22:57 MYT 6 Dec) to 07:25:30 MYT 7 Dec (actual final rechecks: all five feeds re-fetched 07:25:27-07:25:30 with identical in-window counts, no new items). Monday edition covering Sunday's news; Bursa had no weekend filings (mirror page-1 check 07:23).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge returned 25 in-window nodes resolved by created epoch (bodies read for all in-scope candidates); the Star's 6-7 Dec business pieces are all columns; EdgeProp's listing added two features, both logged.",
+    "Access gaps this run: NST returned 403 on both /feed and /rss/business at 07:21 - NST coverage is a gap today; The Malaysian Reserve remains Cloudflare-terminal; Bernama's RSS returned 404; the Malaysiakini feed returned 404; TNGlobal's WordPress API was unreachable at 07:21, so TNGlobal is unchecked today; KiniBiz remains stale.",
+    "Zetrix watch: no Macquarie injunction-hearing outcome reported by the 07:25 cutoff (web search at 07:25 found only derivative coverage of Friday's ESOS raise); the chain stands as itemised on 5 Dec."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Bursa mirror page-1 check 07:23 MYT: no filings dated 5, 6 or 7 Dec; the newest rows are 4 Dec 7:22pm WTS Capital filings already in Friday's capture.",
+    "OKA, Chin Hin, Southern Cable, Master Tec, Crest, Tuju Setia, Pesona, GDB, TCS, Inta Bina, Nestcon, Kitacon: no new filings or in-body mentions seen today.",
+    "Zetrix AI (context, not watchlist): no new filings and no Macquarie hearing outcome by cutoff."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 25,
+      "used": 3,
+      "status": "checked",
+      "note": "cloud browser listing + in-page fetch; bodies read for in-scope candidates",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 23,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia feeds; nothing in scope in-window",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "403 on /feed and /rss/business at 07:21",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "cms feed; nothing in scope in-window",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; nothing in scope",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; nothing in scope",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "WP API unreachable at 07:21; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 8,
+      "used": 0,
+      "status": "checked",
+      "note": "6-7 Dec business listing; all columns, logged",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 13,
+      "used": 0,
+      "status": "checked",
+      "note": "two new feature rows vs 4 Dec; both logged",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 24,
+      "used": 0,
+      "status": "checked",
+      "note": "page-1 mirror check; no filings dated 5-7 Dec",
+      "publishers": []
+    }
+  ]
+}

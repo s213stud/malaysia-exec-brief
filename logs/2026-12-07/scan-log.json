@@ -1,0 +1,1256 @@
+[
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "PM: Ministers Johari, Amir Hamzah to assess impact of US chip export restrictions",
+    "url": "https://theedgemalaysia.com/node/828626",
+    "decision": "included",
+    "reason": "PM tasks two ministers to assess chip-curb impact; worker-impact framing; body read",
+    "itemId": "2026-12-07-ai-1",
+    "date": "2026-12-06"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Akmal Nasrullah: Investment commitments remain intact amid chip curbs",
+    "url": "https://theedgemalaysia.com/node/828623",
+    "decision": "included",
+    "reason": "Economy Minister defends commitments, cites Google US$15b plan; body read",
+    "itemId": "2026-12-07-ai-2",
+    "date": "2026-12-06"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Malaysia, Singapore agree on final draft of JS-SEZ master plan, says Akmal Nasrullah",
+    "url": "https://theedgemalaysia.com/node/828620",
+    "decision": "included",
+    "reason": "JS-SEZ master plan final draft agreed at Leaders' Retreat; body read",
+    "itemId": "2026-12-07-pd-1",
+    "date": "2026-12-06"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Asia stocks track Wall Street lower on AI worries",
+    "url": "https://theedgemalaysia.com/node/828650",
+    "decision": "excluded",
+    "reason": "wire/markets, no Malaysia corporate angle"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "StanChart resolves digital banking outage",
+    "url": "https://theedgemalaysia.com/node/828618",
+    "decision": "excluded",
+    "reason": "banking; out of scope"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Digital single pass under study for Sabah, Sarawak, Brunei",
+    "url": "https://theedgemalaysia.com/node/828643",
+    "decision": "excluded",
+    "reason": "in-scope AI/ICT process note; soft announcement, logged"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "AI spending worries drive global markets (wire)",
+    "url": "https://theedgemalaysia.com/node/828617",
+    "decision": "excluded",
+    "reason": "wire, no Malaysia angle"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "AI adoption piece (wire)",
+    "url": "https://theedgemalaysia.com/node/828616",
+    "decision": "excluded",
+    "reason": "wire, headline-level"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Signed commentary",
+    "url": "https://theedgemalaysia.com/node/828625",
+    "decision": "excluded",
+    "reason": "commentary; excluded by rule"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Bulk whisky stuck at Indian ports as UK and India try to settle tariff row before chancellor’s Delhi trip",
+    "url": "https://www.malaymail.com/news/money/2026/12/06/bulk-whisky-stuck-at-indian-ports-as-uk-and-india-try-to-settle-tariff-row-before-chancellors-delhi-trip/246201",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "US inflation stays stubbornly high, so Fed is tipped to raise rates next week",
+    "url": "https://www.malaymail.com/news/money/2026/12/06/us-inflation-stays-stubbornly-high-so-fed-is-tipped-to-raise-rates-next-week/246157",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Disney+ bids €280m a year for Ligue 1 rights, but it’s short of the asking price",
+    "url": "https://www.malaymail.com/news/money/2026/12/06/disney-bids-280m-a-year-for-ligue-1-rights-but-its-short-of-the-asking-price/246133",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Petaling Street’s old food businesses hold on as KL Chinatown gets a facelift",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/07/petaling-streets-old-food-businesses-hold-on-as-kl-chinatown-gets-a-facelift/245602",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/malaysia-brunei-eye-single-digital-pass-for-travel-between-sabah-sarawak-and-brunei/246245",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Bangsar sports complex swimming pool reopens after seven years offering free swims until year-end, RM1 from Ja",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/bangsar-sports-complex-swimming-pool-reopens-after-seven-years-offering-free-swims-until-year-end-rm1-from-january/246243",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "What’s in a name? Sarawak premier reveals how childhood illnesses led to the addition of ‘Johari’ to his name",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/whats-in-a-name-sarawak-premier-reveals-how-childhood-illnesses-led-to-the-addition-of-johari-to-his-name/246242",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "More than a decade later, the search for MH370 begins again",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/more-than-a-decade-later-the-search-for-mh370-begins-again/246241",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "High-scoring SPM candidate selected for US exchange programme found drowned in Terengganu",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/high-scoring-spm-candidate-selected-for-us-exchange-programme-found-drowned-in-terengganu/246240",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Flood update: Terengganu recovers, 305 evacuees remain in Perak and Pahang",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/flood-update-terengganu-recovers-305-evacuees-remain-in-perak-and-pahang/246237",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "SPM paper leak: Teacher, two exam supervisors to be charged under Official Secrets Act in Ipoh tomorrow",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/spm-paper-leak-teacher-two-exam-supervisors-to-be-charged-under-official-secrets-act-in-ipoh-tomorrow/246236",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Analysts: Chong Chieng Jen’s fight to reclaim Kota Sentosa is a bigger test of DAP’s future in Sarawak",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/analysts-chong-chieng-jens-fight-to-reclaim-kota-sentosa-is-a-bigger-test-of-daps-future-in-sarawak/246231",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Sepang council to tighten rules after running event at Mitsui Outlet Park sparks KLIA gridlock",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/sepang-council-to-tighten-rules-after-running-event-at-mitsui-outlet-park-sparks-klia-gridlock/246230",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Amir Hamzah: Four Langkawi island schools get RM200,000 boost to bridge education gap",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/amir-hamzah-four-langkawi-island-schools-get-rm200000-boost-to-bridge-education-gap/246228",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Selangor on flood alert ahead of Dec 24–27 high tides, councils told to step up mitigation",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/selangor-on-flood-alert-ahead-of-dec-2427-high-tides-councils-told-to-step-up-mitigation/246227",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Sarawak police receive six reports, open two investigation papers over election-related cases",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/sarawak-police-receive-six-reports-open-two-investigation-papers-over-election-related-cases/246225",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Strait of Hormuz disruptions underscore need for stronger Asean-Gulf energy ties, Zahid tells Doha Forum",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/strait-of-hormuz-disruptions-underscore-need-for-stronger-asean-gulf-energy-ties-zahid-tells-doha-forum/246224",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "KL’s public housing and Madani food court upgrades set for completion by Hari Raya Aidilfitri 2027, Nga Kor Mi",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/kls-public-housing-and-madani-food-court-upgrades-set-for-completion-by-hari-raya-aidilfitri-2027-nga-kor-ming-says/246223",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Sirim looks beyond its 50-year legacy to stay relevant in the age of AI and EVs",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/sirim-looks-beyond-its-50-year-legacy-to-stay-relevant-in-the-age-of-ai-and-evs/246222",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Did a 200kg bull shark beach itself while chasing a dog in Terengganu?",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/did-a-200kg-bull-shark-beach-itself-while-chasing-a-dog-in-terengganu/246221",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "From broken toilets to absent teachers, Anwar urges Education Ministry to act on pupils’ complaints",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/from-broken-toilets-to-absent-teachers-anwar-urges-education-ministry-to-act-on-pupils-complaints/246215",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Selangor’s last two flood relief centres close, all 129 remaining evacuees return home",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/selangors-last-two-flood-relief-centres-close-all-129-remaining-evacuees-return-home/246211",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Sarawak plans RM1b irrigation investment to turn Limbang into a paddy-growing hub",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/06/sarawak-plans-rm1b-irrigation-investment-to-turn-limbang-into-a-paddy-growing-hub/246208",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Lazio battle back in Atalanta draw as Milan edge Parma",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/lazio-battle-back-in-atalanta-draw-as-milan-edge-parma",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Carney plans to attend Modi rally in Toronto, say sources",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/carney-plans-to-attend-modi-rally-in-toronto-say-sources",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "France’s Diallo promises ‘real change’ in Fifa election bid",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/france-s-diallo-promises-real-change-in-fifa-election-bid",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "US says downed F-16 ‘incorrectly targeted’ by own side",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/07/us-says-downed-f-16-incorrectly-targeted-by-own-side",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Arteta targets end to draw cycle against Real Madrid",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/arteta-targets-end-to-draw-cycle-against-real-madrid",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Man City appeal ruling set for 2027 as Premier League releases full judgement",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/man-city-appeal-ruling-set-for-2027-as-premier-league-releases-full-judgement",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "France’s Le Pen sees alliance with Italy, Spain to reform Europe",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/france-s-le-pen-sees-alliance-with-italy-spain-to-reform-europe",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Real Madrid held at Athletic Bilbao after Tchouameni red card",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/real-madrid-held-at-athletic-bilbao-after-tchouameni-red-card",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "‘Who is boss?’ Zelensky questions Trump’s resolve on Putin",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/07/who-is-boss-zelensky-questions-trump-s-resolve-on-putin",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Dortmund sink derby rivals Schalke to return to Bundesliga summit",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/dortmund-sink-derby-rivals-schalke-to-return-to-bundesliga-summit",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "EU foreign policy chief accuses Kushner of accepting Russian narratives",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/07/eu-foreign-policy-chief-says-kushner-buys-into-russian-narratives",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Arsenal fight back in Tottenham draw as Sunderland beat Newcastle",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/07/arsenal-fight-back-in-tottenham-draw-as-sunderland-beat-newcastle",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Gambia’s Barrow clinches third presidential term",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/07/gambia-s-barrow-clinches-third-presidential-term",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/israel-s-eisenkot-announces-new-government-set-to-unseat-netanyahu",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Warga emas ganggu ceramah GPS di Kuching",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/07/warga-emas-ganggu-ceramah-gps-di-kuching",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Ketua sayap tentera Hamas, 3 komander maut dalam serangan Israel",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/07/ketua-sayap-tentera-hamas-3-komander-maut-dalam-serangan-israel",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Elderly hecklers at ceramah say too much talk of Abang Johari",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/elderly-hecklers-at-ceramah-say-too-much-talk-of-abang-johari",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "DAP akan jadi pelengkap kerajaan Sarawak, kata Yii",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/dap-akan-jadi-pelengkap-kerajaan-sarawak-kata-yii",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Indonesia raises Mount Awu alert level, warns public to keep safe distance",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/indonesia-raises-mount-awu-alert-level-warns-public-to-keep-safe-distance",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Pengambilan tanah lapangan terbang baharu Sarawak bermula 2027",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/pengambilan-tanah-lapangan-terbang-baharu-sarawak-bermula-2027",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "‘Underdog’ Yii says DAP will complement Sarawak govt",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/underdog-yii-says-dap-will-complement-sarawak-govt",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Majority of Brazil’s top court backs law to reduce ex-president Bolsonaro’s jail term",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/majority-of-brazil-s-top-court-backs-law-to-reduce-ex-president-bolsonaro-s-jail-term",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Crocodile drags away boy, 14, bathing at beach",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/crocodile-drags-away-boy-14-bathing-at-beach",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Verstappen ends season in style with victory at Abu Dhabi Grand Prix",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/06/verstappen-wins-season-ending-abu-dhabi-grand-prix-2",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Jangan politikkan isu ‘anak dara’ bakar emosi wanita, kata pemimpin PAS",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/jangan-politikkan-isu-anak-dara-bakar-emosi-wanita-kata-pemimpin-pas",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Ukraine’s Zelensky urges US to change tactics on Russia",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/ukraine-s-zelensky-urges-us-to-change-tactics-on-russia",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Remaja lelaki dibaham buaya di Lahad Datu",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/remaja-lelaki-dibaham-buaya-di-lahad-datu",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/06/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Cempuling traditional music art form listed as Selangor heritage",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/cempuling-traditional-music-art-form-listed-as-selangor-heritage",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Barcelona’s Pedri out of Man City Champions League clash",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/06/barcelona-s-pedri-out-of-man-city-champions-league-clash",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Land acquisition for new Sarawak airport to begin next year",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/land-acquisition-for-new-sarawak-airport-to-begin-next-year",
+    "decision": "excluded",
+    "reason": "Sarawak airport land acquisition from next year; state infrastructure process note, logged"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Pokok tumbang hempap 3 kereta di Setia Alam",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/pokok-tumbang-hempap-3-kereta-di-setia-alam",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Penganjur GSC Popcorn Run mohon maaf akibat kesesakan trafik",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/penganjur-gsc-popcorn-run-mohon-maaf-akibat-kesesakan-trafik",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Iran launches long-delayed motorcycle licensing scheme for women",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/iran-launches-long-delayed-motorcycle-licensing-scheme-for-women",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Bangladesh confirms 1st mpox case",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/bangladesh-confirms-1st-mpox-case",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "France says Europe has ‘no intention’ of blockading Russian exclave",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/france-says-europe-has-no-intention-of-blockading-russian-exclave",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "‘No objection’ from Selangor PAS for KJ contesting in Sg Buloh",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/no-objection-from-selangor-pas-for-kj-contesting-in-sg-buloh",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "2 wanita maut nahas 2 kereta di Johor",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/2-wanita-maut-nahas-2-kereta-di-johor",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "823 migrants arrive in UK on small boats in daily record for 2026",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/823-migrants-arrive-in-uk-on-small-boats-in-daily-record-for-2026",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Driver trapped in car after tree falls on 3 cars",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/driver-trapped-in-car-after-tree-falls-on-three-cars",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Romania’s energy minister quits weeks into new post",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/romania-s-energy-minister-quits-weeks-into-new-post",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "DAP patut jadi penyokong, bukan peneraju Anwar kekal PM",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/dap-patut-jadi-penyokong-bukan-peneraju-anwar-kekal-pm",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Hon Jian-Vin Sean stage comeback to clinch national title",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/06/hon-jian-vin-sean-stage-comeback-to-clinch-national-title",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Masalah kesihatan punca Abang Abdul Rahman dikenali Abang Johari",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/masalah-kesihatan-punca-abang-abdul-rahman-dikenali-abang-johari",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Nepal’s grieving families receive first flood victims after DNA tests",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/nepal-s-grieving-families-receive-first-flood-victims-after-dna-tests",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "MPSepang perketat SOP acara larian susulan kesesakan trafik di KLIA",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/majlis-perbandaran-sepang-perketat-sop-acara-larian-susulan-kesesakan-trafik-di-klia",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Sepang council tightens rules after running event causes jams near KLIA",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/sepang-council-tightens-rules-after-running-event-causes-jams-near-klia",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Man killed after lorry overturns and crushes car",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/man-killed-after-lorry-overturns-and-crushes-car",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "PAS Selangor tiada halangan KJ jadi calon Sungai Buloh",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/06/pas-selangor-tiada-halangan-kj-jadi-calon-sungai-buloh",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "How ill health turned Abang Abdul Rahman into Abang Johari",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/06/how-ill-health-turned-abang-abdul-rahman-into-abang-johari",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Real buat Barcelona lebih selesa",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747475/real-buat-barcelona-lebih-selesa",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pelakon AI ancam periuk nasi anak seni - Adriana Adnan",
+    "url": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1747434/pelakon-ai-ancam-periuk-nasi-anak-seni-adriana-adnan",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Arteta mahu tamat kemarau kemenangan berdepan Real Madrid",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747432/arteta-mahu-tamat-kemarau-kemenangan-berdepan-real-madrid",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Polis buru suspek pecah tabung masjid di Kuala Penyu",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747430/polis-buru-suspek-pecah-tabung-masjid-di-kuala-penyu",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Arsenal tercicir mata, perebutan gelaran semakin sengit",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747428/arsenal-tercicir-mata-perebutan-gelaran-semakin-sengit",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Barcelona hilang Yamal sehingga tahun baharu 2027",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747423/barcelona-hilang-yamal-sehingga-tahun-baharu-2027",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Sunderland terus hantui Newcastle pada aksi tetangga Tyne-Wear",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747421/sunderland-terus-hantui-newcastle-pada-aksi-tetangga-tyne-wear",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Tentera Yaman dakwa bom 17 lokasi Houthi guna roket, dron",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1747419/tentera-yaman-dakwa-bom-17-lokasi-houthi-guna-roket-dron",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Penghakiman penuh 958 muka surat dedah salah laku Manchester City",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747417/penghakiman-penuh-958-muka-surat-dedah-salah-laku-manchester-city",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Gaza: Kem penduduk hilang tempat tinggal diisytihar 'zon bencana'",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1747387/gaza-kem-penduduk-hilang-tempat-tinggal-diisytihar-zon-bencana",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Menteri Pendidikan santuni calon SPM, dengar suara pelajar",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747385/menteri-pendidikan-santuni-calon-spm-dengar-suara-pelajar",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Barcola berpotensi dapat hukuman tambahan",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747383/barcola-berpotensi-dapat-hukuman-tambahan",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Hamas sahkan ketua sayap tentera, Nafez Sbeih, terkorban bersama 3 komander dalam serangan Israel",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1747381/hamas-sahkan-ketua-sayap-tentera-nafez-sbeih-terkorban-bersama-3-komander",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Aksi Rotterdam-ADO Den Haag tangguh angkara jangkitan virus",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747364/aksi-rotterdam-ado-den-haag-tangguh-angkara-jangkitan-virus",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Indonesia naikkan tahap amaran Gunung Awu, ingatkan orang ramai jaga jarak selamat",
+    "url": "https://www.bharian.com.my/dunia/asean/2026/12/1747320/indonesia-naikkan-tahap-amaran-gunung-awu-ingatkan-orang-ramai-jaga",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Remaja 14 tahun dibaham buaya ketika mandi di Lahad Datu",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747318/remaja-14-tahun-dibaham-buaya-ketika-mandi-di-lahad-datu",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Limpahan tunai lonjak pendapatan boleh guna, kuasa beli rakyat tahun depan",
+    "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1747316/limpahan-tunai-lonjak-pendapatan-boleh-guna-kuasa-beli-rakyat-tahun",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Kebakaran kilang di Kundang: Beberapa siri letupan kedengaran berpunca tindak balas kimia - Bomba",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747314/kebakaran-kilang-di-kundang-beberapa-siri-letupan-kedengaran-berpunca",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Yoro jadi 'mangsa' persiapan tergesa-gesa Man United",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747312/yoro-jadi-mangsa-persiapan-tergesa-gesa-man-united",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Perbelanjaan pengguna dijangka rancak menjelang kemungkinan PRU16",
+    "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1747310/perbelanjaan-pengguna-dijangka-rancak-menjelang-kemungkinan-pru16",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Soalan bocor: Kes SPM 2026 dedahkan 3 kelemahan utama SOP, pakar saran 4 langkah",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747288/soalan-bocor-kes-spm-2026-dedahkan-3-kelemahan-utama-sop-pakar-saran",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Selangor FC dalam bahaya, terus dihambat JDT",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747286/selangor-fc-dalam-bahaya-terus-dihambat-jdt",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "RM8 juta peruntukan perkasa peranan NGO, rakan komuniti cegah penularan HIV",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747284/rm8-juta-peruntukan-perkasa-peranan-ngo-rakan-komuniti-cegah",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Polis siasat kes curi kabel di Bandar Baru Bangi dalam video tular",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747265/polis-siasat-kes-curi-kabel-di-bandar-baru-bangi-dalam-video-tular",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Perlumbaan F1 di Abu Dhabi diteruskan sehingga 2040",
+    "url": "https://www.bharian.com.my/sukan/litar/2026/12/1747252/perlumbaan-f1-di-abu-dhabi-diteruskan-sehingga-2040",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Protes: Presiden Lubnan gesa semua pihak tahan diri, selesai pertikaian menerusi dialog",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1747218/protes-presiden-lubnan-gesa-semua-pihak-tahan-diri-selesai-pertikaian",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Cacar monyet: Bangladesh keluar amaran kesihatan di semua pintu masuk susulan kes pertama disahkan",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1747216/cacar-monyet-bangladesh-keluar-amaran-kesihatan-di-semua-pintu-masuk",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pahang teruskan inisiatif Juadah Makmur bantu calon SPM duduki peperiksaan semula - MB",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747214/pahang-teruskan-inisiatif-juadah-makmur-bantu-calon-spm-duduki",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Penganjur GSC Popcorn Run 2026 mohon maaf kepada orang awam terjejas",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747212/penganjur-gsc-popcorn-run-2026-mohon-maaf-kepada-orang-awam-terjejas",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Bil bayaran perarakan kejuaraan RM3.68 juta, namun Arsenal hanya bayar RM316,7000",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747210/bil-bayaran-perarakan-kejuaraan-rm368-juta-namun-arsenal-hanya-bayar",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Mesyuarat R4+E4 di Berlin fokus usaha tamatkan perang AS-Iran",
+    "url": "https://www.bharian.com.my/dunia/lain-lain/2026/12/1747208/mesyuarat-r4e4-di-berlin-fokus-usaha-tamatkan-perang-iran",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "2 maut, 4 cedera nahas dua kereta di Kota Tinggi",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747197/2-maut-4-cedera-nahas-dua-kereta-di-kota-tinggi",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Dapat hidayah di Liga Arab Saudi",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747161/dapat-hidayah-di-liga-arab-saudi",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ucapan romantik Bella Astillah sempena hari jadi Syed Saddiq",
+    "url": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1747159/ucapan-romantik-bella-astillah-sempena-hari-jadi-syed-saddiq",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Glazer tak salahkan tindakan protes penyokong United",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747158/glazer-tak-salahkan-tindakan-protes-penyokong-united",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Sistem pendawaian rosak punca majoriti kes kebakaran di Kelantan",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747154/sistem-pendawaian-rosak-punca-majoriti-kes-kebakaran-di-kelantan",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pembinaan negara bangsa: Agenda nasional perlu digerakkan bersama",
+    "url": "https://www.bharian.com.my/rencana/minda-pembaca/2026/12/1747109/pembinaan-negara-bangsa-agenda-nasional-perlu-digerakkan",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Berita popular hari ini",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747107/berita-popular-hari-ini",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Lebih 40 tahun berkarya, Helen Yap terharu terima ijazah kehormat ASWARA",
+    "url": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1747106/lebih-40-tahun-berkarya-helen-yap-terharu-terima-ijazah-kehormat",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "LKIM mahu lahirkan lebih ramai graduan TVET dalam kalangan anak nelayan",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747103/lkim-mahu-lahirkan-lebih-ramai-graduan-tvet-dalam-kalangan-anak",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Wagyu Pizza antara lima menu 'signature' tarikan utama Pociato",
+    "url": "https://www.bharian.com.my/bisnes/usahawan/2026/12/1747101/wagyu-pizza-antara-lima-menu-signature-tarikan-utama-pociato",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Firdaus kekal Presiden, yakin gandingan Ridhwan, Khairul dan Aqliff mampu lonjak PBMM",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747098/firdaus-kekal-presiden-yakin-gandingan-ridhwan-khairul-dan-aqliff-mampu",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Star City FC kembali bernafas, Syed Mahadi lega raih tiga mata",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1747096/star-city-fc-kembali-bernafas-syed-mahadi-lega-raih-tiga-mata",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Lebih tiga juta ekar tanah NCR selesai disukat sejak 2010 - Awang Tengah",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747085/lebih-tiga-juta-ekar-tanah-ncr-selesai-disukat-sejak-2010-awang",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "4 kilang terbakar di Puchong",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747062/4-kilang-terbakar-di-puchong",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Polis buru 2 penjenayah berparang cuba pecah masuk rumah di Semenyih",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747060/polis-buru-2-penjenayah-berparang-cuba-pecah-masuk-rumah-di-semenyih",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Gempa bumi magnitud 6.0 gegar wilayah Irkutsk di Russia",
+    "url": "https://www.bharian.com.my/dunia/eropah/2026/12/1747058/gempa-bumi-magnitud-60-gegar-wilayah-irkutsk-di-russia",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Kilang di Rawang terbakar, asap kelihatan dari beberapa kilometer",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1747056/kilang-di-rawang-terbakar-asap-kelihatan-dari-beberapa-kilometer",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Cacat penglihatan, kehilangan kaki bukan penghalang Faiq, Raimi tamatkan Aquathlon Kuala Langat",
+    "url": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1747053/cacat-penglihatan-kehilangan-kaki-bukan-penghalang-faiq-raimi",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Malaysia hantar duta sertai sekretariat ASEAN di Jakarta - Ahmad Zahid",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1747051/malaysia-hantar-duta-sertai-sekretariat-asean-di-jakarta-ahmad-zahid",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Are we feeding or nourishing Malaysia?",
+    "url": "https://thesun.my/opinion/are-we-feeding-or-nourishing-malaysia/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Gold prices face fresh pressure as US interest rate outlook shifts",
+    "url": "https://thesun.my/business/gold-prices-face-fresh-pressure-as-us-interest-rate-outlook-shifts/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "M’sian private GP sector poised for consolidation",
+    "url": "https://thesun.my/business/local-business/msian-private-gp-sector-poised-for-consolidation/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Bangsar Sports Complex pool reopens with RM1 entry fee from Jan 1",
+    "url": "https://thesun.my/news/bangsar-sports-complex-pool-reopens-with-rm1-entry-fee-from-jan-1/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Man dies, seven injured in Lahad Datu accident involving 10-tonne lorry",
+    "url": "https://thesun.my/news/man-dies-seven-injured-in-lahad-datu-accident-involving-10-tonne-lorry/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Seorang maut, tujuh cedera kereta dinaiki dihempap lori sawit",
+    "url": "https://thesun.my/berita/seorang-maut-tujuh-cedera-kereta-dinaiki-dihempap-lori-sawit/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Death toll from attacks on central Nigeria villages rises to 64",
+    "url": "https://thesun.my/news/death-toll-from-attacks-on-central-nigeria-villages-rises-to-64/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Even GPS candidates must avoid offensive remarks, says Abdul Karim",
+    "url": "https://thesun.my/news/even-gps-candidates-must-avoid-offensive-remarks-says-abdul-karim/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Sarawak polls are about the future, not settling scores, says Awang Tengah",
+    "url": "https://thesun.my/news/sarawak-polls-are-about-the-future-not-settling-scores-says-awang-tengah/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "CGTN’s four-part series &#8220;Amazing Anhui&#8221; explores the province’s innovation and culture",
+    "url": "https://thesun.my/business/corporate-news/cgtns-four-part-series-amazing-anhui-explores-the-provinces-innovation-and-culture/",
+    "decision": "excluded",
+    "reason": "in-window feed item triaged; out of sector scope or headline-level only"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "NST / Business Times - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "403 on /feed and /rss/business at 07:21"
+  },
+  {
+    "source": "The Malaysian Reserve",
+    "publisher": "The Malaysian Reserve",
+    "title": "The Malaysian Reserve - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "Cloudflare bot-wall terminal; no bypass attempted"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "TNGlobal - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "WP API unreachable at 07:21; unchecked today"
+  },
+  {
+    "source": "Bernama",
+    "publisher": "Bernama",
+    "title": "Bernama - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "RSS 404"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Malaysiakini - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404"
+  },
+  {
+    "source": "KiniBiz",
+    "publisher": "KiniBiz",
+    "title": "KiniBiz - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "stale since Sep 2026"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "SD Guthrie goes beyond plantations",
+    "url": "https://www.thestar.com.my/business/business-news",
+    "decision": "excluded",
+    "reason": "StarBiz7 column; logged not itemised"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Axiata towers column",
+    "url": "https://www.thestar.com.my/business/business-news",
+    "decision": "excluded",
+    "reason": "StarBiz7 column; logged not itemised"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Banks margin squeeze column",
+    "url": "https://www.thestar.com.my/business/business-news",
+    "decision": "excluded",
+    "reason": "StarBiz7 column; logged not itemised"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Nestle youth CSR",
+    "url": "https://www.thestar.com.my/business/business-news",
+    "decision": "excluded",
+    "reason": "CSR note; logged"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Malaysia needs more homegrown semiconductor startups to capture AI boom",
+    "url": "https://www.edgeprop.my/content/1918667/malaysia-needs-more-homegrown-semiconductor-startups-capture-ai-boom",
+    "decision": "excluded",
+    "reason": "feature: industry calls for commercialisation and patient capital; calls-to-action feature, not a news event; logged under ai coverage"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "'Malay belt' growth engine feature",
+    "url": "https://www.edgeprop.my/",
+    "decision": "excluded",
+    "reason": "analysis feature; logged"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "WTS Capital filings 4 Dec 7:22pm",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "already captured in 5 Dec edition"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "older page-1 rows",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "before window"
+  }
+]
