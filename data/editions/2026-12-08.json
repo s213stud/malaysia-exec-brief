@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-08",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-08T07:20:44+08:00",
+    "2026-12-08T07:21:04+08:00",
+    "2026-12-08T07:21:35+08:00",
+    "2026-12-08T07:22:24+08:00",
+    "2026-12-08T07:23:16+08:00",
+    "2026-12-08T07:24:11+08:00",
+    "2026-12-08T07:24:32+08:00"
+  ],
+  "publishedAt": "2026-12-08T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Bursa Malaysia is suing Zetrix AI to force payment of RM105.2 million in unpaid dividends, after rejecting its extension bid and dismissing its appeal",
+      "soWhat": "The regulator has moved from directive to court action: an originating summons at the KL High Court names Zetrix AI and its share registrar, and the listing-rules compliance window has closed.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-08-ai-1"
+      ]
+    },
+    {
+      "headline": "MITI says 60 data centre projects worth RM368.4 billion are approved in Peninsular Malaysia, with 13 under construction and 43 in planning",
+      "soWhat": "The approved pipeline is now quantified; for contractors and building-materials names the construction-phase employment math (800-1,200 workers per 100MW) is the order-book signal.",
+      "sectorKeys": [
+        "aiTelcoIct",
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-08-ai-2"
+      ]
+    },
+    {
+      "headline": "IOI Properties is in exclusive due diligence on a S$1 billion-plus 50% stake in Singapore's Frasers Tower",
+      "soWhat": "If completed at about S$3,100 psf, this would be the group's second Singapore CBD trophy in a year after Asia Square Tower 2, funded in part by its S$200 million notes debut.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-08-pd-1"
+      ]
+    },
+    {
+      "headline": "Contract wins cluster around chips and data centres: Kelington (RM275.4m), Powerwell (RM47.8m) and ES Sunlogy (RM57.5m)",
+      "soWhat": "Monday's filings show the semiconductor and hyperscale DC buildout still feeding Malaysian M&E order books even as chip-curb headlines dominate.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-08-con-1",
+        "2026-12-08-con-2",
+        "2026-12-08-con-3"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Bursa sues Zetrix over unpaid dividends; MITI quantifies the DC pipeline; VSTECS hit by blacklist report",
+      "items": [
+        {
+          "id": "2026-12-08-ai-1",
+          "headline": "Bursa Malaysia files originating summons against Zetrix AI to compel payment of RM105.2 million in unpaid dividends",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "Bursa Malaysia filed an originating summons at the Kuala Lumpur High Court on Monday against Zetrix AI Bhd and its share registrar GAP Advisory Sdn Bhd under the Capital Markets and Services Act 2007, to compel settlement of outstanding cash dividends to all unpaid shareholders. Zetrix AI had disclosed dividends totalling RM105.2 million across 50 CDS accounts unpaid as at Nov 23. The exchange said the application follows the company's failure to pay its 2.89 sen final single-tier dividend for FY2025 within the prescribed timeframe and its failure to comply with a Nov 6 directive requiring payment to shareholders whose accounts were not subject to the Sept 14 interim injunction by Nov 23. Bursa rejected the company's extension application on Nov 20 and dismissed its appeal on Dec 4; dividends owed to accounts previously under the injunction also remain unpaid despite its withdrawal on Nov 11. Zetrix AI filed its own announcement on the directive at 7:22pm, and the suit was corroborated by FMT and the Star.",
+          "soWhat": "This is the sharpest escalation yet in the Zetrix chain tracked since the Oct 22 sukuk remediation deadline: the regulator is now a plaintiff, and the company faces court-compelled payment while its RM2 billion sukuk remains in default. The Macquarie injunction-hearing outcome is still unreported.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828753",
+              "title": "Bursa Malaysia begins legal action against Zetrix AI over unpaid dividends",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements",
+              "title": "ZETRIX AI BERHAD - Directive to Comply with Paragraph 8.26 of the Main Market Listing Requirements (7:22pm filing)",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-ai-2",
+          "headline": "MITI: 60 data centre projects worth RM368.39 billion approved in Peninsular Malaysia as of Nov 1; four operational, 13 under construction",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "Investments totalling RM368.39 billion across 60 data centre projects have been approved in Peninsular Malaysia as of Nov 1, 2026, the Ministry of Investment, Trade and Industry said in a written parliamentary reply to Radzi Jidin (PN-Putrajaya). Four projects are operational, 13 are in construction and 43 are in planning. The Data Centre Task Force records 8,435 jobs created in the industry; MITI estimated the construction phase generates 1,600 to 2,400 temporary jobs per site at any time (800 to 1,200 workers per 100MW) and the operational phase 200 to 400 permanent on-site jobs. The Star's companion report notes MIDA will monitor that data centres meet their efficiency commitments.",
+          "soWhat": "The first official quantification of the DC pipeline lands while the US chip curbs cloud the demand side; the 13 under construction and 43 in planning are the addressable order book for M&E contractors, switchboard makers and building-materials suppliers.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828817",
+              "title": "Miti: Nod given for 60 data centre projects worth RM368b in Peninsular Malaysia",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/07/dctf-approves-60-data-centre-projects-mida-to-monitor---miti",
+              "title": "DCTF approves 60 data centre projects, MIDA to monitor - Miti",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-ai-3",
+          "headline": "VSTECS falls as much as 17% to a 16-month low after a CBS News report links its major shareholder to US-blacklisted Chinese entities",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "VSTECS Bhd shares fell as much as 21 sen or 17% to RM1.05 on Monday, the lowest since August 2025, triggering an automatic intraday short-selling suspension, before closing at RM1.24 with about six million shares traded (market capitalisation RM1.3 billion). The drop followed a CBS News report that VSTECS' Hong Kong-headquartered major shareholder VSTECS Holdings Ltd, which is partly owned by the Chinese government, is one of Nvidia's self-described core strategic partners in Southeast Asia and has links to the Chinese military and four blacklisted Chinese entities, per the report. Chief executive Soong Jan Hsung told The Edge that the distributor's direct customers are authorised Malaysian channel partners and system integrators, that more than 99% of revenue is generated in Malaysia, and that the company remains committed to complying with all applicable regulations.",
+          "soWhat": "The US blacklist scrutiny is now repricing Malaysian ICT distribution names, not just DC developers; watch whether principals or customers change behaviour after the CEO's compliance response.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828667",
+              "title": "VSTECS tests 16-month low before bouncing, as report flags major shareholder's ties to US-blacklisted firms",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "IOI's Singapore push, LBS's RM400m Melaka commercial launch, MGB's Gombak JV, and Selangor's new flood-pond rule",
+      "items": [
+        {
+          "id": "2026-12-08-pd-1",
+          "headline": "IOI Properties in exclusive due diligence to buy Frasers Property's 50% stake in Singapore's Frasers Tower for over S$1 billion",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "IOI Properties Group Bhd is in talks to buy Frasers Property's 50% stake in Frasers Tower in Singapore in a deal worth over S$1 billion (about RM3.2 billion), Singapore's Business Times reported, with exclusive due diligence under way at a price of about S$3,100 per square foot. The remaining 50% is held by South Korea's National Pension Service and is not for sale. Frasers Tower is a 38-storey Grade-A office building near Tanjong Pagar MRT with about 684,600 sq ft of net lettable area and a three-storey retail podium; major tenants include Microsoft and TotalEnergies. A deal would value the whole property at about S$2.1 billion and follow IOI's roughly S$2.48 billion acquisition of Asia Square Tower 2 earlier this year. An IOI Properties spokesperson declined comment, per the report. Separately, IOI Properties made its SGD bond market debut with a S$200 million notes issuance on Monday, per EdgeProp and the Star.",
+          "soWhat": "A second Singapore CBD trophy in one year would concentrate the group's investment-property earnings further into Singapore prime office; the S$200 million notes debut shows the funding machinery already moving.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828759",
+              "title": "IOI Properties in due diligence to buy 50% stake in Singapore's Frasers Tower for S$1 bil - report",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918679/ioi-properties-issues-s200m-singapore-dollar-notes",
+              "title": "IOI Properties issues S$200m in Singapore dollar notes",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-pd-2",
+          "headline": "LBS Bina unveils KLOOP, a four-phase commercial development in Klebang, Melaka, with estimated GDV above RM400 million",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "LBS Bina Group Bhd unveiled KLOOP, a four-phase commercial development in Klebang, Melaka, with an estimated gross development value of more than RM400 million. The first phase comprises 64 double-storey shop offices priced from RM1.38 million, the company said in a statement on Monday, at the opening of the KLOOP Lifestyle Hub sales gallery in Kota Syahbandar on Dec 6.",
+          "soWhat": "LBS is extending beyond its affordable-housing core into commercial product in Melaka; phase-one pricing from RM1.38 million tests investor appetite for strata commercial in a secondary market.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918673/lbs-unveils-rm400m-plus-kloop-commercial-project-klebang",
+              "title": "LBS unveils RM400m-plus KLOOP commercial project in Klebang",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-pd-3",
+          "headline": "MGB unit inks JV with Prisma Craft to develop five Malay-reserve leasehold parcels totalling 5.42ha in Gombak",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "MGB Bhd's indirect wholly-owned subsidiary MGB Development Sdn Bhd has entered a joint venture with Prisma Craft Sdn Bhd to jointly develop five parcels of Malay-reserve leasehold land measuring 5.42ha in Gombak, Selangor, according to the company's Bursa filing (5:11pm). MGB said the JV will expand its presence in the property development value sector and strengthen its position as an integrated construction and property development group, contributing through both construction and development profits over the project's duration.",
+          "soWhat": "The IBS group's integrated model is now monetising land directly; Malay-reserve land adds approval complexity, so the JV structure with Prisma Craft is the risk-sharing detail to watch.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/07/mgb-unit-inks-jv-for-gombak-development-project",
+              "title": "MGB unit inks JV for Gombak development project",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements",
+              "title": "MGB BERHAD - General Announcement (5:11pm filing)",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-pd-4",
+          "headline": "Selangor to require flood retention ponds before any land development project begins, says state exco",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "Selangor will make construction of flood retention ponds mandatory before any land development project starts, as a proactive flood-mitigation measure, a state executive councillor said in Shah Alam, per Berita Harian's report of the announcement. The requirement follows repeated flash floods in Klang Valley districts including Bukit Raja, I-City, Batu Caves and Jalan Kuching over the weekend.",
+          "soWhat": "A pre-commencement pond requirement raises upfront infrastructure cost and sequencing for every new Selangor development; watch for the formal guidelines and any grace period for approved projects.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/berita/nasional/2026/12/1749154/selangor-wajibkan-bina-kolam-takungan-banjir-sebelum-setiap-projek",
+              "title": "Selangor wajibkan bina kolam takungan banjir sebelum setiap projek pembangunan tanah bermula - EXCO",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Semiconductor and DC order flow: Kelington, Powerwell, ES Sunlogy wins; watchlist Pesona Metro consolidates shares",
+      "items": [
+        {
+          "id": "2026-12-08-con-1",
+          "headline": "Kelington wins RM275.4 million advanced engineering contract from one of China's largest memory-chip makers",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "Kelington Group Bhd's subsidiary Kelington Engineering (Shanghai) Co Ltd has secured a RM275.4 million contract to perform advanced engineering works for one of China's largest memory-chip manufacturers, the company announced (Bursa filing 5:34pm; reported by Berita Harian and the Star).",
+          "soWhat": "Kelington's China memory-chip exposure keeps growing even as US export controls tighten around Chinese fabs; the win underpins the ultra-high-purity order book but deepens the geopolitical sensitivity of its revenue mix.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1748903/kelington-menang-kontrak-bernilai-rm2754-juta-di-china",
+              "title": "Kelington menang kontrak bernilai RM275.4 juta di China",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/07/kelington-subsidiary-undertakes-rm275mil-job-for-china-chip-manufacturer",
+              "title": "Kelington subsidiary undertakes RM275mil job for China chip manufacturer",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-con-2",
+          "headline": "Powerwell secures two purchase orders totalling RM47.8 million for switchboards for a hyperscale data centre in Port Dickson",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "Powerwell Holdings Bhd's wholly-owned Kejuruteraan Powerwell Sdn Bhd secured two purchase orders with a combined value of RM47.8 million for the supply of switchboards for a hyperscale data centre project in Port Dickson, Negeri Sembilan (Bursa filing 5:10pm; reported by Berita Harian and the Star).",
+          "soWhat": "Hyperscale DC electrical packages are still landing with local switchgear specialists; Port Dickson is emerging as a DC node beyond the Johor and Cyberjaya core.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1748895/powerwell-dapat-dua-tempahan-berjumlah-rm478-juta-untuk-projek-pusat",
+              "title": "Powerwell dapat dua tempahan berjumlah RM47.8 juta untuk projek pusat data hiperskala di Port Dickson",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/07/powerwell-unit-bags-rm4775mil-orders-for-switchboards",
+              "title": "Powerwell unit bags RM47.75mil orders for switchboards",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-con-3",
+          "headline": "ES Sunlogy wins RM57.47 million TNB contract to build power supply infrastructure for Intel in Penang",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "ES Sunlogy Bhd's wholly-owned subsidiary Savelite Engineering Sdn Bhd secured a RM57.47 million contract from Tenaga Nasional Bhd to develop electricity supply infrastructure for Intel in Penang (Bursa filing 12:47pm; reported by Berita Harian).",
+          "soWhat": "Utility-side capex for semiconductor customers is still being awarded in Penang, a counterpoint to the chip-curb gloom; TNB's Intel supply works signal the plant's expansion remains on track.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1749087/es-sunlogy-raih-kontrak-tnb-rm5747-juta",
+              "title": "ES Sunlogy raih kontrak TNB RM57.47 juta",
+              "date": "2026-12-07"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements",
+              "title": "ES SUNLOGY BERHAD - General Announcement (12:47pm filing)",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-08-con-4",
+          "headline": "Watchlist: Pesona Metro Holdings proposes consolidating every 3 shares into 1",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-07",
+          "detail": "Pesona Metro Holdings Bhd announced a proposed consolidation of every 3 existing ordinary shares into 1 share (Bursa filing 6:18pm), alongside a separate share buy-back announcement at 5:50pm. The construction company gave no further detail in the headline filing captured on the KLSE Screener mirror.",
+          "soWhat": "A 3-to-1 consolidation typically precedes a price-level reset or corporate exercise; watch the circular for the rationale and any paired fundraising.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements",
+              "title": "PESONA METRO HOLDINGS BERHAD - Proposed Share Consolidation (6:18pm filing)",
+              "date": "2026-12-07"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "pesona"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: Bursa's suit against Zetrix AI (The Edge + the company's own 7:22pm Bursa filing), MITI's RM368.39b DC pipeline answer (The Edge + The Star) and VSTECS's blacklist-report selloff (The Edge, CBS report attributed). Logged, not itemised: TNGlobal's M&E-contractors order-book-risk analysis, the BNM financial-adviser categories proposal and renewed BigPay directive (banking, out of scope), Asian and US tech-market wires, and commentary nodes.",
+    "propertyDevelopment": "4 items: IOI's Frasers Tower due diligence (The Edge, Business Times report attributed, plus its S$200m notes debut), LBS's KLOOP launch (EdgeProp), MGB's Gombak JV (The Star + Bursa filing) and Selangor's mandatory flood-pond rule (Berita Harian). Logged: EdgeProp semiconductor features, the ECER corridor feature, MK Land's 134-unit Perak launch (routine), Sime Darby Property sculpture (PR), Deloitte awards list.",
+    "construction": "4 items: Kelington's RM275.4m China memory-chip job, Powerwell's RM47.8m hyperscale DC switchboard POs, ES Sunlogy's RM57.47m TNB/Intel works (all corroborated by Bursa filings) and watchlist Pesona Metro's 3-to-1 share consolidation. Logged: the RM10b JB e-ART financial-model study targeting Q1 2027 finalisation (planning-stage; Malay Mail headline-level), TNGlobal's M&E order-book-risk analysis, Jaycorp's Kimanis waste-to-energy MOA filing.",
+    "plantation": "Checked: feeds and portals. No verified in-window hard news.",
+    "propertyInvestment": "Checked: EdgeProp, the Star, feeds. Frasers Tower carries a retail podium but the item is a developer acquisition, logged under propertyDevelopment. No verified in-window retail-property news.",
+    "capitalFinancing": "Checked: feeds and portals. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds and portals. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the full 7 Dec Bursa capture. No verified in-window cable-manufacturer news; Southern Cable and Master Tec had no filings.",
+    "buildingMaterialsIbs": "Checked: portals and the full 7 Dec Bursa capture. Chin Hin Group Bhd filed a routine share buy-back (5:58pm); no IBS-sector news.",
+    "hotels": "Checked: EdgeProp, the Star, feeds. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 7 Dec edition's verified cutoff (07:25:30 MYT 7 Dec) to 07:24:32 MYT 8 Dec (actual final rechecks: all five working feeds re-fetched 07:24:28-07:24:32 with identical in-window counts, no new items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge returned 32 homepage nodes resolved by created epoch (15 in-window; bodies read for all four in-scope candidates). The Star's 7 Dec business listing (24 stories) was read in full. EdgeProp added eight new rows; the KLOOP body was read. The full 7 Dec Bursa announcement list (340 rows via the KLSE Screener mirror, 9:30am-8:53pm) was captured and filtered.",
+    "Access gaps this run: NST returned 403 on both /feed and /rss/business at 07:20 - NST coverage is a gap today; The Malaysian Reserve remains Cloudflare-terminal; the Bernama feed was unreachable at 07:21; the Malaysiakini feed returned 404; TNGlobal's WordPress API worked at 07:21 (24 items triaged) but returned 403 on the 07:24 recheck and its article body was 403, so its M&E piece is logged headline-level only; KiniBiz remains stale.",
+    "Zetrix watch: the chain advances - Bursa rejected the extension on Nov 20, dismissed the appeal on Dec 4, and filed an originating summons on Dec 7; the Macquarie injunction-hearing outcome remained unreported by the 07:24 cutoff (web search at 07:24)."
+  ],
+  "watchlistCoverage": [
+    "Item-level watchlist flag today: Pesona Metro Holdings Bhd (pesona) - proposed 3-to-1 share consolidation, itemised under Construction from its 6:18pm Bursa filing.",
+    "Chin Hin Group Bhd filed a routine share buy-back at 5:58pm; logged, not itemised. Note Chin Hin Group Bhd is distinct from Chin Hin Group Property (CHGP).",
+    "OKA, Southern Cable, Master Tec, Crest, Tuju Setia, GDB, TCS, Inta Bina, Nestcon, Kitacon: no filings in the full 7 Dec capture and no in-body mentions today.",
+    "Zetrix AI (context, not watchlist): two filings on 7 Dec (12:20pm additional listing; 7:22pm directive-compliance announcement) plus the Bursa suit itemised above."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 32,
+      "used": 4,
+      "status": "checked",
+      "note": "cloud browser listing + created-epoch resolution; bodies read for in-scope candidates",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 340,
+      "used": 4,
+      "status": "checked",
+      "note": "full 7 Dec filtered capture via KLSE Screener mirror (9:30am-8:53pm)",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 4,
+      "status": "checked",
+      "note": "feed triaged; RSS descriptions used for corporate items; bodies JS-rendered",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 24,
+      "used": 4,
+      "status": "checked",
+      "note": "7 Dec business listing read in full; MGB body read",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 8,
+      "used": 2,
+      "status": "checked",
+      "note": "8 new rows vs 7 Dec; KLOOP body read via curl",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 31,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia feeds; e-ART study logged",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 24,
+      "used": 0,
+      "status": "checked",
+      "note": "WP API 200 at 07:21; 403 on recheck and article body; M&E analysis logged headline-level",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Zetrix suit corroboration noted",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; nothing in scope",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "403 on /feed and /rss/business at 07:20",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
