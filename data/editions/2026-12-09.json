@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-09",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-09T07:21:00+08:00",
+    "2026-12-09T07:21:29+08:00",
+    "2026-12-09T07:21:45+08:00",
+    "2026-12-09T07:22:35+08:00",
+    "2026-12-09T07:23:06+08:00",
+    "2026-12-09T07:23:48+08:00",
+    "2026-12-09T07:24:00+08:00"
+  ],
+  "publishedAt": "2026-12-09T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Zetrix AI has been served: Bursa wants a court declaration that directors breached listing rules, with case management set for Dec 10",
+      "soWhat": "The suit now seeks personal exposure for directors and officers, not just payment; tomorrow's case management is the next date that matters in the chain.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-09-ai-1"
+      ]
+    },
+    {
+      "headline": "Tech repricing continues: HLIB cuts ViTrox, Unisem and Frontken targets even as EPF rebuilds a 5% ViTrox stake",
+      "soWhat": "Local tech is down 21% from highs on AI-capex durability questions, but the EPF buying and ViTrox's tripled quarterly profit show the split between multiple compression and fundamentals.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-09-ai-2",
+        "2026-12-09-ai-3"
+      ]
+    },
+    {
+      "headline": "Hektar REIT's two biggest malls, Subang Parade and Mahkota Parade, are reportedly up for sale at a combined RM800 million",
+      "soWhat": "The pair generated 60% of the trust's 2025 net property income; a sale at the reported asks would reset Malaysian retail-REIT valuations.",
+      "sectorKeys": [
+        "propertyInvestment"
+      ],
+      "itemIds": [
+        "2026-12-09-pi-1"
+      ]
+    },
+    {
+      "headline": "AWC lands a 10-year, RM260.8 million federal buildings concession in Sarawak; Econpile and Haily add RM73.8 million in contracts",
+      "soWhat": "Facilities management and enabling works keep flowing to mid-cap contractors while the DC and semiconductor pipeline dominates the headlines.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-09-con-1",
+        "2026-12-09-con-2",
+        "2026-12-09-con-3"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Zetrix served; tech-target cuts meet EPF buying; GUH joins the DC builders",
+      "items": [
+        {
+          "id": "2026-12-09-ai-1",
+          "headline": "Zetrix AI receives Bursa's court summons; regulator seeks declaration that directors and officers breached listing rules, case management Dec 10",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "Zetrix AI Bhd said in a Tuesday-evening bourse filing that it has received court papers over Bursa Malaysia Securities' legal action on its unpaid dividends, with case management scheduled for Thursday, Dec 10. Bursa is seeking a court declaration that the company, its directors and officers breached the Main Market Listing Requirements, and an order requiring the company to determine outstanding dividend entitlements and pay them within two working days of the order. Zetrix AI said it is seeking legal advice and will defend itself. Earlier on Tuesday the company had said neither it nor share registrar GAP Advisory had been served, per Malay Mail's morning report. The company still owes RM105.2 million in unpaid dividends across 50 CDS accounts as of Nov 23; Bursa had ordered payment of the 2.89 sen final dividend by Nov 23.",
+          "soWhat": "The regulator is pursuing a breach declaration against directors and officers personally, raising the stakes beyond the RM105.2 million itself; Dec 10 case management is the next marker, and the Macquarie injunction-hearing outcome remains unreported.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828971",
+              "title": "Zetrix AI receives court summons over unpaid dividends, case management set for Dec 10",
+              "date": "2026-12-08"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements",
+              "title": "ZETRIX AI BERHAD - General Announcement (7:20pm filing)",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-ai-2",
+          "headline": "HLIB cuts target prices for ViTrox, Unisem and Frontken, aligning multiples after the tech sell-off",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "Hong Leong Investment Bank Research lowered its target prices for three semiconductor stocks in a Tuesday note: ViTrox to RM10.60 from RM12, Unisem to RM4.50 from RM4.85, and Frontken to RM5.45 from RM5.75, trimming target multiples (ViTrox to 40 times mid-2028 PE from 45, Unisem to 27 from 29, Frontken to 35 from 37). HLIB said local tech stocks have fallen 21% from recent highs and global peers 36%, as questions mount over the durability and returns of AI capital expenditure, with rising rates and policy uncertainty adding caution; share prices now appear to factor in a sharp cut to 2028 earnings even though consensus has not moved as far, per the note.",
+          "soWhat": "The derating is now formal in house numbers; whether 2028 earnings estimates follow the multiples down is the next leg to watch for the whole semis chain.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828869",
+              "title": "HLIB lowers ViTrox, Unisem, Frontken target prices as it aligns multiples after tech sell-off",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-ai-3",
+          "headline": "EPF re-emerges as a ViTrox substantial shareholder with a 5.005% stake after buying into the sell-off",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "The Employees Provident Fund Board acquired 280,300 ViTrox Corp shares on Dec 3, raising its stake to 5.005% (94.85 million shares) and re-emerging as a substantial shareholder, per the company's Tuesday bourse filing reported by The Edge. ViTrox hit a record RM11.24 in October before pulling back to as low as RM8.72 on Nov 20 in the sector-wide sell-off; it closed Tuesday at RM9.38 (market capitalisation RM17.77 billion), up over 130% year to date. The group's third-quarter net profit more than tripled to RM118.6 million as revenue surged over 110% to RM485.1 million, its best quarter since listing.",
+          "soWhat": "The EPF buying the dip in the sector's strongest fundamental story is a counterweight to the multiple compression in ai-2; watch whether other institutions follow.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828983",
+              "title": "EPF re-emerges as ViTrox substantial shareholder with 5% stake",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-ai-4",
+          "headline": "GUH Holdings enters data centres through a PJ colocation SPV with Forenode and Polaris Digital",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "GUH Holdings Bhd's wholly-owned GUH Asset Holdings Sdn Bhd has entered a shareholders' agreement with Forenode Infrastructure Sdn Bhd and Polaris Digital Sdn Bhd to develop and operate a colocation data centre in Petaling Jaya, per a Bursa filing reported by the Star. The SPV will supply facility infrastructure and support services while clients bring their own computing hardware; once share allotments complete, Forenode will hold 60%, GUHAH 30% and Polaris Digital 10% of the 1,000-share entity. GUHAH's total capital commitment is about US$3 million (roughly RM12.5 million). Forenode is owned by Foresite Digital (70%) and Altron Tech (30%).",
+          "soWhat": "A small cheque but a structural shift: electronics manufacturers keep converting balance sheets into DC infrastructure exposure, here as a minority partner in a colocation operating model.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/09/guh-to-invest-rm125mil-in-pj-data-centre-venture",
+              "title": "GUH to invest RM12.5mil in PJ data centre venture",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Land and asset moves: Perak highway tracts for sale, IOIPG's Xiamen buy endorsed, HCK exits a JV stake",
+      "items": [
+        {
+          "id": "2026-12-09-pd-1",
+          "headline": "Chong family estate puts three tracts totalling 83 acres along the Ipoh-Lumut Highway up for sale, estimated at RM60 million",
+          "verdict": "Watch",
+          "freshness": "earlier-context",
+          "publishedDate": "2026-12-08",
+          "detail": "Three land tracts - two in Seri Iskandar and one in Batu Gajah totalling about 83 acres - owned by the Chong family estate have been put on the market, The Edge reports, with a local agent estimating they could fetch about RM60 million in total. The largest, three leasehold development parcels of 44.69 acres, sits immediately southeast of Universiti Teknologi PETRONAS in Seri Iskandar with main-road frontage along the Ipoh-Lumut Highway; CBRE|WTW is handling the sale and declined to reveal asking prices. The estate's business interests span timber, sawmilling, oil palm plantations and property development. The piece first appeared in The Edge Malaysia Weekly's Nov 30-Dec 6 issue.",
+          "soWhat": "Institutional-scale development land near UTP and the highway corridor is a rare Perak offering; the buyer profile will signal where industrial-residential demand in the corridor is heading.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/828057",
+              "title": "Chong family estate puts up for sale 83 acres along Ipoh-Lumut Highway",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-pd-2",
+          "headline": "IOIPG's 4.81-acre Lujiang Bay site in Xiamen wins HLIB endorsement, with a RM5.20 target price maintained",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "IOI Properties Group Bhd's newly secured 4.81-acre site in Lujiang Bay, Xiamen offers a strategic location with strong tourism potential and an attractive acquisition price, Hong Leong Investment Bank Research said in a note to clients on Dec 8, maintaining a buy call and a RM5.20 target price. HLIB said the project's construction phase is likely to require minimal funding support from the group's Malaysian or Singapore operations, as its positive cash position in China, proceeds from monetising completed units and cash flow from its Jimei assets should service borrowings for the project. The stock trades at 0.61 times book value and offers a FY2027 dividend yield of 7.1%, per the note; IOIPG secured the parcel last week.",
+          "soWhat": "Coming a day after the Frasers Tower due-diligence news, the China land buy rounds out a two-front expansion funded largely by recycled capital; HLIB's 0.61-times-book framing is the valuation argument to test.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/09/attractive-xiamen-land-buy-a-win-for-ioipg",
+              "title": "Attractive Xiamen land buy a win for IOIPG",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-pd-3",
+          "headline": "HCK Capital proposes to sell its 50% stake in Privilege Consortium to Oakfine Development for RM60 million cash",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "HCK Capital Group Bhd's wholly-owned Light Odyssey Sdn Bhd entered a conditional share sale agreement on Dec 8 to sell 21,000,001 ordinary shares - a 50% stake - in Privilege Consortium Sdn Bhd to Oakfine Development Sdn Bhd for RM60 million in cash, per its Bursa filing reported by the Star. PCSB is involved in investment holdings and real estate, and recorded a net loss of RM261,119 for FY2025; the consideration is a 1.43-times return on HCK's RM42 million investment and forms part of a portfolio realignment.",
+          "soWhat": "HCK is banking a 43% gain on a loss-making real-estate JV stake; the buyer's plans for the PCSB assets are the detail to watch.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/08/hck-capital-to-sell-50-privilege-consortium-stake-for-rm60mil",
+              "title": "HCK Capital to sell 50% privilege consortium stake for RM60mil",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "Hektar REIT's flagship malls reportedly on the block",
+      "items": [
+        {
+          "id": "2026-12-09-pi-1",
+          "headline": "Subang Parade and Mahkota Parade reportedly up for sale at RM450 million and RM350 million asks; the pair is 60% of Hektar REIT's income",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "Subang Parade in Subang Jaya and Mahkota Parade in Melaka generated RM34.4 million in net property income for Hektar REIT in 2025, about 60% of the trust's RM57.1 million total, per its annual report figures cited by EdgeProp. The two malls have reportedly been put up for sale with asking prices of about RM450 million and RM350 million respectively, according to a New Straits Times report on Dec 6; Hektar REIT's Bursa filings reviewed through Dec 3 contained no announcement of a sale agreement, EdgeProp noted.",
+          "soWhat": "A combined RM800 million exit from the trust's two flagship malls would be the largest Malaysian retail-asset transaction in years and a benchmark for post-pandemic mall valuations; until a filing lands, treat the asks as reported, not confirmed.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918684/two-malls-reportedly-sale-generated-60-hektar-reits-net-property-income",
+              "title": "Two malls, reportedly up for sale, generated 60% of Hektar Reit's net property income",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "AWC's 10-year Sarawak concession leads a mid-cap contract cluster",
+      "items": [
+        {
+          "id": "2026-12-09-con-1",
+          "headline": "AWC's JV secures a 10-year concession to manage and maintain federal government buildings in Sarawak, worth about RM260.8 million",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "AWC Bhd's subsidiary Ambang Wira Sdn Bhd has entered a joint venture to undertake a 10-year concession for the management and maintenance of federal government buildings in Sarawak, expected to generate fees of approximately RM260.8 million, the Star reported. The concession, awarded by the government through the Works Ministry, runs from Jan 1, 2027 to Dec 31, 2036, subject to conditions precedent; the subsidiary executed the agreement on Dec 7.",
+          "soWhat": "A decade-long government facilities concession is recurring, bond-like revenue for AWC; watch the conditions precedent and the JV partner split.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/09/awc-bags-rm2608mil-sarawak-job",
+              "title": "AWC bags RM260.8mil Sarawak job",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-con-2",
+          "headline": "Econpile wins RM45 million earthworks and substructure contract for a Kampung Baru development",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "Econpile Holdings Bhd's wholly-owned Econpile (M) Sdn Bhd secured a RM45 million contract for earthworks and substructure works for a development project in Kampung Baru, Kuala Lumpur, from KL City Gateway Sdn Bhd (Bursa filing 6:58pm; reported by Berita Harian and the Star).",
+          "soWhat": "Enabling-works awards are the leading edge of a Kampung Baru redevelopment pipeline; piling names feel it first.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1750895/econpile-dapat-kontrak-kerja-pembangunan-di-kampung-baru-bernilai",
+              "title": "Econpile dapat kontrak kerja pembangunan di Kampung Baru bernilai RM45 juta",
+              "date": "2026-12-08"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/09/econpile-lands-rm45mil-job-for-residential-project",
+              "title": "Econpile lands RM45mil job for residential project",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-09-con-3",
+          "headline": "Haily Group's unit bags a RM28.8 million residential construction job in Kulai from Genting Property",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Haily Group Bhd's wholly-owned Haily Construction Sdn Bhd accepted a letter of award in December for a RM28.8 million residential construction contract in Kulai, Johor, from Genting Property Sdn Bhd, per its Bursa filing reported by the Star.",
+          "soWhat": "Johor housing construction keeps generating small-cap awards on the JS-SEZ demand narrative; Haily's Genting Property relationship is doing the heavy lifting.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/09/haily-group-unit-bags-rm288mil-kulai-housing-job",
+              "title": "Haily Group unit bags RM28.8mil Kulai housing job",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "Impiana KLCC to become the Kuala Lumpur Marriott",
+      "items": [
+        {
+          "id": "2026-12-09-hot-1",
+          "headline": "Marriott International and Valiram sign to rebrand Impiana Hotel KLCC as the Kuala Lumpur Marriott Hotel next year",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-08",
+          "detail": "Marriott International has signed an agreement with Valiram, the Malaysian luxury retail group, to rebrand Impiana Hotel KLCC as the Kuala Lumpur Marriott Hotel next year, Berita Harian reported.",
+          "soWhat": "A flag change to Marriott plugs the KLCC asset into the largest global distribution system in hospitality; for Valiram it converts retail luxury adjacency into hotel economics.",
+          "sources": [
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1750942/impiana-hotel-klcc-dijenamakan-semula-sebagai-kuala-lumpur-marriott",
+              "title": "Impiana Hotel KLCC dijenamakan semula sebagai Kuala Lumpur Marriott Hotel tahun depan",
+              "date": "2026-12-08"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: Zetrix served (The Edge + its own 7:20pm filing), HLIB's semis target cuts (The Edge, attributed), EPF's 5.005% ViTrox re-emergence (The Edge) and GUH's PJ colocation SPV (The Star). Logged: EdgeProp's '43 of 60 DC projects still in planning' (re-report of yesterday's MITI item), Bank of China's 120-billion-yuan financing support for Malaysia (macro), Microsoft's AI-risk warning (foreign), pawnbrokers' steady earnings (pawnbroking is outside licensed-moneylending scope).",
+    "propertyDevelopment": "3 items: the Chong estate's 83 acres along the Ipoh-Lumut Highway (The Edge, weekly piece), IOIPG's Xiamen site endorsed by HLIB (The Star, attributed note) and HCK's RM60m PCSB stake sale (The Star + Bursa filing). Logged: IWG's 60,000 sq ft Menara Merdeka Maybank flex workspace, LBS chairman's Sabah infrastructure call, Putra Heights rebuild passing 90%, KPKT's RM50m crime-hotspot initiative, 3Q low-cost home transactions.",
+    "propertyInvestment": "1 item: Hektar REIT's Subang Parade and Mahkota Parade reportedly up for sale (EdgeProp, NST report attributed; no Bursa filing through Dec 3).",
+    "construction": "3 items: AWC's 10-year RM260.8m Sarawak federal-buildings concession, Econpile's RM45m Kampung Baru enabling works and Haily's RM28.8m Kulai residential job (all with Bursa filings or corroboration). Logged: the RM8.5b Sumitomo-backed Sarawak hydrogen project axed (energy, out of scope), Vantris Energy's RM1.78b Brazil contract (O&G), Ni Hsin's RM200m Turkiye deal, EPCC/LSS6 solar outlook.",
+    "hotels": "1 item: Impiana Hotel KLCC to rebrand as the Kuala Lumpur Marriott Hotel under a Marriott-Valiram agreement (Berita Harian).",
+    "plantation": "Checked: feeds and portals. Palm-oil customer-stepback story (The Star) is a consumer-goods angle; logged. No verified in-window hard news in scope.",
+    "capitalFinancing": "Checked: feeds and portals. The pawnbrokers-earnings piece is outside licensed-moneylending scope; logged. No verified in-window news.",
+    "consumerFinancing": "Checked: feeds and portals. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the full 8 Dec Bursa capture. No verified in-window cable-manufacturer news; Southern Cable and Master Tec had no filings.",
+    "buildingMaterialsIbs": "Checked: portals and the full 8 Dec Bursa capture. OKA filed a routine shareholding change (5:15pm); Chin Hin Group Bhd a routine buy-back. No IBS-sector news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 8 Dec edition's verified cutoff (07:24:32 MYT 8 Dec) to 07:24:00 MYT 9 Dec (actual final rechecks: all six working feeds re-fetched 07:23:58-07:24:00 with identical in-window counts, no new items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge returned 15 in-window homepage nodes resolved by created epoch (bodies read for all four in-scope candidates). The Star's listing (30 stories) was read in full with five bodies read. EdgeProp added seven new rows; the Hektar body was read. The full 8 Dec Bursa announcement list (about 600 rows via the KLSE Screener mirror, 9:08am-7:28pm) was captured and filtered. NST's feed is back up after several days of 403s and was fully triaged.",
+    "Access gaps this run: TNGlobal's WordPress API returned 403 at 07:21, so TNGlobal is unchecked today; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Zetrix watch: the chain advances - the summons was served on Dec 8 with case management set for Dec 10; the Macquarie injunction-hearing outcome remained unreported by the 07:24 cutoff (web search at 07:23)."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Pesona Metro filed a routine share buy-back (6:09pm); Chin Hin Group Bhd filed a routine buy-back (5:59pm); OKA filed a routine shareholding change (5:15pm). All logged, none itemised.",
+    "Southern Cable, Master Tec, Crest, Tuju Setia, GDB, TCS, Inta Bina, Nestcon, Kitacon: no filings in the full 8 Dec capture and no in-body mentions today.",
+    "Zetrix AI (context, not watchlist): 7:20pm filing acknowledging receipt of Bursa's summons, itemised above."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 32,
+      "used": 4,
+      "status": "checked",
+      "note": "cloud browser listing + created-epoch resolution; bodies read for in-scope candidates",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 603,
+      "used": 1,
+      "status": "checked",
+      "note": "full 8 Dec filtered capture via KLSE Screener mirror (9:08am-7:28pm)",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 30,
+      "used": 6,
+      "status": "checked",
+      "note": "listing read in full; GUH, AWC, IOIPG, HCK, Haily bodies read",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 2,
+      "status": "checked",
+      "note": "feed triaged; RSS descriptions used for Econpile and Marriott items",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 7,
+      "used": 1,
+      "status": "checked",
+      "note": "7 new rows vs 8 Dec; Hektar body read via curl",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 30,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia feeds; Zetrix not-served morning report noted in item chronology",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed back up after 403s; fully triaged, nothing additional in scope",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Zetrix corroboration noted",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; blockchain-adoption expert piece logged",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "WP API 403 at 07:21; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
