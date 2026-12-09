@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-10",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-10T07:21:22+08:00",
+    "2026-12-10T07:22:40+08:00",
+    "2026-12-10T07:24:00+08:00",
+    "2026-12-10T07:25:00+08:00",
+    "2026-12-10T07:25:50+08:00",
+    "2026-12-10T07:26:38+08:00"
+  ],
+  "publishedAt": "2026-12-10T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Malaysia is preparing two sovereign AI systems - one on US technology, one on Chinese - after Washington pressed for a role in its RM2 billion project, Bloomberg reports",
+      "soWhat": "A dual-stack sovereign AI build is the geopolitical hedge made concrete; it shapes procurement, data governance and export-control exposure for every local AI and data-centre player.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-10-ai-1"
+      ]
+    },
+    {
+      "headline": "The US has charged a Megaspeed-linked figure over diverted Nvidia chips as ministers push back, while MITI counts RM98.9 billion of semiconductor investment under the NSS",
+      "soWhat": "Enforcement and investment momentum are arriving together: the Megaspeed case raises compliance risk for Malaysian AI infrastructure even as the NSS pipeline and possible state-level data-centre water tariffs show policy support deepening.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-10-ai-2",
+        "2026-12-10-ai-3",
+        "2026-12-10-ai-4"
+      ]
+    },
+    {
+      "headline": "Zelan will be delisted on Jan 13 after its regularisation plan was rejected, while BIMB sees Econpile's FY27 wins reaching RM224.5 million",
+      "soWhat": "The construction board keeps splitting two ways: PN17 exits on one side, enabling-works momentum and a RM1.5 billion tender book on the other.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-10-con-1",
+        "2026-12-10-con-2"
+      ]
+    },
+    {
+      "headline": "EcoWorld posted record FY2026 sales of RM5.55 billion, 39% above target, with profit at a record high",
+      "soWhat": "Industrial land sales and site progress are carrying the big developers; Chin Hin Group Property's third extension on its RM478 million JB project shows the smaller-cap end still working through conditions.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-10-pd-1",
+        "2026-12-10-pd-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Dual sovereign AI systems; Megaspeed charges meet ministerial pushback; RM98.9b NSS tally; states may price DC water",
+      "items": [
+        {
+          "id": "2026-12-10-ai-1",
+          "headline": "Malaysia is preparing two sovereign AI systems, one built on US technology and one on Chinese technology, Bloomberg reports",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Malaysia is preparing two sovereign artificial intelligence systems, one using US technology and another using Chinese technology, Bloomberg reported, citing people familiar with the matter. US Secretary of State Marco Rubio called Prime Minister Anwar Ibrahim in late October to press for a US role in Malaysia's RM2 billion (US$480 million) sovereign AI project, and the US is set to provide US$50 million for a second sovereign AI initiative, per the report. Anwar was not pleased with the pressure but is accommodating the US request, Bloomberg said.",
+          "soWhat": "Running parallel US and Chinese sovereign stacks is the non-alignment strategy applied to compute; watch procurement awards, data-governance rules and any US export-control conditions attached to the US$50 million.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829051",
+              "title": "Malaysia said to grant US request on AI project to counter China - Bloomberg",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-10-ai-2",
+          "headline": "US charges Megaspeed-linked Shuwei Shao over diverted Nvidia technology; Megaspeed denies authorising him, Zafrul says blocked-inspector claim is news to MITI",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "The US Department of Justice has charged Shuwei Shao with diverting Nvidia technology to China; Shao chairs Jiangsu Lettall and was described as a Megaspeed CFO. Megaspeed said it never authorised Shao, is running an internal probe, has not itself been charged, and that Alice Huang left the company in August 2025 (The Edge). Separately, Investment, Trade and Industry Minister Tengku Zafrul said he and MIDA were unaware of the claim - drawn from US official Bruce Teter's 183-page congressional transcript - that US inspectors were blocked from checking Nvidia chips in Malaysia, stressing that Malaysia follows its own laws. Zafrul also said US licensing rules on advanced chips are unlikely to affect Malaysia in the short term (theSun). Malay Mail headlined the case as the 'Megaspeed spy scandal'.",
+          "soWhat": "The enforcement perimeter is closing around Malaysian AI-infrastructure names even without charges against the companies themselves; ministerial pushback signals Kuala Lumpur will contest the narrative rather than accept US inspection demands.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829118",
+              "title": "Megaspeed says it never authorised Shuwei Shao, charged by US over Nvidia diversion",
+              "date": "2026-12-09"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829040",
+              "title": "Zafrul, MIDA unaware of claim US inspectors were blocked from Nvidia chip checks",
+              "date": "2026-12-09"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/09/megaspeed-spy-scandal-us-charges-cfo-over-illegal-nvidia-shipments-to-chinese-military/246520",
+              "title": "Megaspeed spy scandal: US charges 'CFO' over illegal Nvidia shipments to Chinese military",
+              "date": "2026-12-09"
+            },
+            {
+              "publisher": "The Sun",
+              "url": "https://thesun.my/business/us-licensing-rules-on-advanced-chips-unlikely-to-affect-malaysia-in-short-term-tengku-zafrul/",
+              "title": "US licensing rules on advanced chips unlikely to affect Malaysia in short term: Tengku Zafrul",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-10-ai-3",
+          "headline": "Semiconductor investments reach RM98.9 billion under the National Semiconductor Strategy as of June 2026, MITI says",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Malaysia has attracted RM98.9 billion in semiconductor investments under the National Semiconductor Strategy as of June 2026, the Investment, Trade and Industry Ministry said (NST, FMT and Berita Harian reporting the ministry's figures; headline-level, ministry attribution).",
+          "soWhat": "The NSS tally is the government's scorecard number for the semis push; pair it with the DC power and water constraints in ai-4 for the real capacity picture.",
+          "sources": [
+            {
+              "publisher": "NST",
+              "url": "https://www.nst.com.my/news/nation/2026/12/1595888/semiconductor-investments-reach-rm989bil-under-nss-june-2026-%E2%80%93-miti",
+              "title": "Semiconductor investments reach RM98.9bil under NSS as of June 2026 - Miti",
+              "date": "2026-12-09"
+            },
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/semiconductor-investment-reaches-rm98-9bil-as-of-june-this-year",
+              "title": "Semiconductor investments reach RM98.9bil as of June",
+              "date": "2026-12-09"
+            },
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1752589/pelaburan-dalam-industri-semikonduktor-malaysia-cecah-rm989-bilion",
+              "title": "Pelaburan dalam industri semikonduktor Malaysia cecah RM98.9 bilion sehingga Jun",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-10-ai-4",
+          "headline": "States could get full authority to set policies and tariffs for alternative water supplies to data centres, deputy minister tells Parliament",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "The Energy Transition and Water Transformation Ministry is examining a proposal to give state governments full authority to set policies and tariffs for alternative water supplies to data centres, Deputy Minister Datuk Seri Abdul Rahman Mohamad said in Dewan Rakyat question time, replying to Datuk Seri Hasni Mohammad (BN-Simpang Renggam), who noted Johor has the country's highest concentration of data centres. The plan would open a fresh revenue stream for states and push data centres to use tube wells, recycled water or nearby retention ponds instead of treated drinking water, since the water is used for cooling only, he said.",
+          "soWhat": "Water is becoming the second utility constraint on the DC pipeline after power; state-level tariff authority would change project economics, especially in Johor.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/09/states-may-get-to-set-tariffs-for-data-centres",
+              "title": "States may get to set tariffs for data centres",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "EcoWorld's record FY2026 vs CHGP's third extension on the RM478m JB project",
+      "items": [
+        {
+          "id": "2026-12-10-pd-1",
+          "headline": "EcoWorld posts record RM5.55 billion FY2026 sales, 39% above target, with record RM569.8 million profit",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Eco World Development Group Bhd recorded sales of RM5.55 billion for the financial year ended Oct 31, 2026, exceeding its RM4 billion target by 39% and rising 22% from the previous record of RM4.55 billion in FY2025. Unaudited profit after tax rose 28% to a record RM569.84 million, revenue climbed 47% to RM4.30 billion and gross profit rose 21% to RM1.12 billion, the developer said. It attributed the performance to several large industrial land sales and higher site progress; operating cash flow increased 61% to RM2.12 billion, with net gearing at 0.26 times backed by RM2.22 billion in cash and funds; the board declared a final dividend.",
+          "soWhat": "Industrial land monetisation is now the earnings engine for the large-cap developers; EcoWorld's 0.26-times net gearing leaves room to keep buying into the DC and industrial cycle.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918701/ecoworld-sales-reach-record-rm555b-fy2026",
+              "title": "EcoWorld sales reach record RM5.55b in FY2026",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-10-pd-2",
+          "headline": "Chin Hin Group Property gets a third extension, to June 2027, to meet conditions on its RM478 million Johor Bahru joint development",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Chin Hin Group Property Bhd (CHGP) said the deadline to meet the conditions of its joint development agreement for a proposed Johor Bahru project has been extended by six months to June 9, 2027, per its Wednesday Bursa filing; unit Chin Hin Property (Stulang) Sdn Bhd and Kelana Megah Sdn Bhd agreed to extend the conditional period, which was due to expire Dec 9, 2026, with no reason given. The September 2024 agreement covers a 17,342 sq m leasehold parcel in Bandar Johor Bahru planned for two blocks with 1,260 serviced apartments and 10 retail lots, with an estimated gross development value of RM478.42 million; Kelana Megah, a wholly-owned subsidiary of Duty Free International Ltd, is entitled to 18% of total net saleable area. This is the third extension, following earlier ones in June and December. CHGP is a distinct listed entity from Chin Hin Group Bhd.",
+          "soWhat": "Three extensions in two years says conditions on the JB waterfront parcel are proving hard to close; the JS-SEZ narrative keeps the project valuable, but watch whether the June 2027 date holds.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918706/chin-hin-gets-six-more-months-meet-conditions-rm478m-johor-bahru-deal",
+              "title": "Chin Hin gets six more months to meet conditions for RM478m Johor Bahru deal",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Zelan heads for delisting; Econpile's FY27 pipeline builds",
+      "items": [
+        {
+          "id": "2026-12-10-con-1",
+          "headline": "Zelan to be suspended Dec 17 and delisted Jan 13 after Bursa rejects its regularisation plan; appeal window closes Jan 8",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Trading in Zelan Bhd shares will be suspended from Dec 17, 2026 and the engineering outfit delisted on Jan 13, 2027 after Bursa Securities rejected its proposed regularisation plan, the company said in a stock exchange filing (Listing Circulars, 5:21pm Dec 9). Zelan must submit any appeal by Jan 8, 2027; an appeal would defer the delisting pending its outcome, but the Dec 17 trading suspension proceeds regardless, the filing said.",
+          "soWhat": "Another PN17 exit sharpens the split between listed contractors with order books and those without; Zelan's fate now rests on an appeal Bursa is under no obligation to grant.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/10/zelan-set-for-jan-13-delisting",
+              "title": "Zelan set for Jan 13 delisting",
+              "date": "2026-12-09"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements",
+              "title": "ZELAN BERHAD - Listing Circulars: Suspension and de-listing of the securities of Zelan Berhad (5:21pm filing)",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-10-con-2",
+          "headline": "Econpile's FY27 contract wins seen reaching RM224.5 million - half of management's RM450 million target - with a RM1.5 billion tender book, BIMB Research says",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-09",
+          "detail": "Econpile Holdings Bhd's new contract wins are expected to rise to about RM224.5 million for the financial year ending June 30, 2027, following its latest RM45 million contract from KL City Gateway Sdn Bhd, BIMB Research said in a note to clients. The FY27 wins represent 50% of management's RM450 million target, with about RM225.5 million slated to be secured over the remaining seven months against a tender book of roughly RM1.5 billion, the note said. The RM45 million job - earthworks and substructure works on Jalan Sungai Baru, Kampung Baru, covering bored piling, retaining basement walls and basement substructures for a 44-storey, 580-unit apartment block - is equivalent to about 11% of Econpile's FY26 revenue, per the note.",
+          "soWhat": "Analyst attribution intact: the piling specialist is halfway to target with seven months left, and the Kampung Baru redevelopment pipeline is the visible driver; the RM1.5 billion tender book is the number to track.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/10/econpiles-fy27-contract-wins-set-to-hit-rm2245mil",
+              "title": "Econpile's FY27 contract wins set to hit RM224.5mil",
+              "date": "2026-12-09"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: Bloomberg's dual sovereign-AI report (The Edge, attributed), the Megaspeed charge cluster (The Edge x2, Malay Mail, theSun), MITI's RM98.9b NSS tally (NST, FMT, BH; headline-level, ministry-attributed) and the state DC water-tariff proposal (The Star, Parliament). Logged: TNGlobal's 'Malaysia data center contracts to slow as power, US curbs tighten' (analysis) and 'ADB warns AI slowdown, US chip licensing could hit Southeast Asia data center expansion'; Fed-decision wires; Jensen Huang's US$1 salary (foreign); Anthropic crypto-attack prohibition (foreign).",
+    "propertyDevelopment": "2 items: EcoWorld's record FY2026 (EdgeProp) and CHGP's third JDA extension (EdgeProp). Logged: Beshom extending the deadline on its RM85.8m Kapar land sale; two Tanco directors retiring (audit-committee vacancy); EdgeProp's northern-Malaysia industrial-readiness feature.",
+    "propertyInvestment": "Checked: EdgeProp, Star and Bursa capture. No verified in-window retail-property news. Beshom's Kapar land-sale extension is industrial land, logged under development.",
+    "construction": "2 items: Zelan's delisting (The Star + Bursa filing) and Econpile's FY27 outlook (The Star, BIMB Research note attributed). AWC's RM260.8m Sarawak federal-buildings concession (EdgeProp today) is the same award itemised yesterday from the Star; logged as a duplicate, not re-itemised.",
+    "plantation": "Checked: feeds and portals. Logged: Sabah has collected RM24.5b in palm-oil sales tax since 1999 (Malay Mail, state assembly answer); agro-commodity sector's RM65.94b GDP contribution (The Edge, yesterday's batch). No company-level plantation news in scope.",
+    "capitalFinancing": "Checked: feeds and portals. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds and portals. Logged: SJKP has approved RM31.83b in housing financing since 2008 (Berita Harian) - adjacent housing-credit guarantee, not civil-servant financing.",
+    "cablesManufacturing": "Checked: portals and the full 9 Dec Bursa capture. Southern Cable filed a routine shareholding change (5:22pm); Master Tec had no filings. No sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full 9 Dec Bursa capture. OKA filed a routine shareholding change (5:15pm); Chin Hin Group Bhd routine buy-backs (5:28pm, 5:59pm). CHGP's JDA extension (itemised under propertyDevelopment) is Chin Hin Group Property, a distinct entity from watchlist Chin Hin Group Bhd. No IBS-sector news.",
+    "hotels": "Checked: feeds and portals. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 9 Dec edition's verified cutoff (07:24:00 MYT 9 Dec) to 07:26:38 MYT 10 Dec (actual final recheck: all working feeds re-fetched 07:26:32-07:26:38; mm and mm_my surfaced additional 9 Dec afternoon items, all triaged, none itemised beyond what is listed).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge's homepage listing was resolved by created epoch via an in-page background fetch (foreground execution timed out at 30s); bodies were read for all three itemised nodes. The Star's listing (30 stories) was read with three bodies. EdgeProp's listing added eight new rows; three bodies read (AWC excluded as a duplicate of yesterday's item). The full 9 Dec Bursa announcement list (about 600 rows via the KLSE Screener mirror, 8:15am-7:28pm) was captured and filtered.",
+    "Access gaps this run: TNGlobal returned 200 at the 07:21 first pass (28 items triaged) but 403 at the 07:26 recheck - flaky, coverage preserved from the first pass; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Cabinet: Finance Minister II Amir Hamzah Azizan leaves office on Friday (The Edge); logged prominently as a general government change.",
+    "ECRL: 111,000 tickets sold ahead of Saturday's commercial launch (The Edge, NST, BH); Transport Minister Loke back focusing on ECRL and RTS; logged.",
+    "Zetrix watch: case management in the Bursa originating summons is scheduled for today, Dec 10; no outcome was reported by the 07:26 cutoff (web search 07:25). The company's 9 Dec filings were a routine additional-listing announcement (12:15pm); the 7:20pm 'legal action' filing was on Dec 8. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story.",
+    "Nestcon Bhd filed a material-litigation update (6:02pm, GA1-09122026-00044): civil suit WA-22C-78-12/2026 (referenced from its 2 Dec announcement) has been internally transferred to another court division; procedural only, logged, not itemised.",
+    "Routine filings, logged: Kumpulan Kitacon share buy-back (5:57pm); Pesona Metro buy-back (5:52pm); Chin Hin Group Bhd buy-backs (5:28pm, 5:59pm); Southern Cable shareholding change (5:22pm); OKA shareholding change (5:15pm).",
+    "CHGP's 5:07pm JDA-extension filing is itemised under propertyDevelopment but is NOT a watchlist flag: CHGP (Chin Hin Group Property Bhd) is distinct from watchlist Chin Hin Group Bhd.",
+    "Master Tec, Crest, Tuju Setia, GDB, TCS, Inta Bina: no filings in the full 9 Dec capture and no in-body mentions today.",
+    "Zetrix AI (context, not watchlist): case management today; see general coverage."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 45,
+      "used": 2,
+      "status": "checked",
+      "note": "listing resolved by created epoch via in-page background fetch; bodies read for all 3 cited nodes across 2 items",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 600,
+      "used": 1,
+      "status": "checked",
+      "note": "full 9 Dec filtered capture via KLSE Screener mirror (8:15am-7:28pm); Zelan delisting filing itemised",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 30,
+      "used": 3,
+      "status": "checked",
+      "note": "listing read in full; Zelan, Econpile-outlook and DC-water-tariff bodies read",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 12,
+      "used": 2,
+      "status": "checked",
+      "note": "8 new rows vs 9 Dec; EcoWorld, CHGP and AWC bodies read; AWC excluded as duplicate",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 42,
+      "used": 1,
+      "status": "checked",
+      "note": "money + malaysia feeds; Megaspeed charges itemised; Sabah palm-oil tax stat logged",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "The Sun",
+      "scanned": 9,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; Zafrul licensing-rules piece itemised",
+      "publishers": [
+        "The Sun"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed 200; RM98.9b NSS itemised; ECRL and Zetrix corroborations logged",
+      "publishers": [
+        "NST"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged (301 resolved with -L at recheck); RM98.9b corroboration",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; RM98.9b corroboration; SJKP and Bermaz logged",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 28,
+      "used": 0,
+      "status": "checked",
+      "note": "200 at 07:21 (28 items triaged, DC-slowdown and ADB analyses logged); 403 at 07:26 recheck",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}

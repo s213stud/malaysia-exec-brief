@@ -1,0 +1,556 @@
+[
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Malaysia said to grant US request on AI project to counter China - Bloomberg",
+    "url": "https://theedgemalaysia.com/node/829051",
+    "decision": "included",
+    "reason": "dual sovereign AI systems, US$50m for second initiative; Bloomberg attributed; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-1"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Megaspeed says it never authorised Shuwei Shao, charged by US over Nvidia diversion",
+    "url": "https://theedgemalaysia.com/node/829118",
+    "decision": "included",
+    "reason": "DOJ charges; internal probe; not charged; Alice Huang left Aug 2025; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-2"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Zafrul, MIDA unaware of claim US inspectors were blocked from Nvidia chip checks",
+    "url": "https://theedgemalaysia.com/node/829040",
+    "decision": "included",
+    "reason": "from Teter congressional transcript; Malaysia follows own laws; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-2"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Megaspeed spy scandal: US charges 'CFO' over illegal Nvidia shipments to Chinese military",
+    "url": "https://www.malaymail.com/news/money/2026/12/09/megaspeed-spy-scandal-us-charges-cfo-over-illegal-nvidia-shipments-to-chinese-military/246520",
+    "decision": "included",
+    "reason": "corroborates ai-2; feed + description",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-2"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "US licensing rules on advanced chips unlikely to affect Malaysia in short term: Tengku Zafrul",
+    "url": "https://thesun.my/business/us-licensing-rules-on-advanced-chips-unlikely-to-affect-malaysia-in-short-term-tengku-zafrul/",
+    "decision": "included",
+    "reason": "corroborates ai-2 ministerial pushback",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-2"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Semiconductor investments reach RM98.9bil under NSS as of June 2026 - Miti",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1595888/semiconductor-investments-reach-rm989bil-under-nss-june-2026-%E2%80%93-miti",
+    "decision": "included",
+    "reason": "headline-level, ministry attribution",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-3"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Semiconductor investments reach RM98.9bil as of June",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/semiconductor-investment-reaches-rm98-9bil-as-of-june-this-year",
+    "decision": "included",
+    "reason": "corroborates ai-3",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-3"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pelaburan dalam industri semikonduktor Malaysia cecah RM98.9 bilion sehingga Jun",
+    "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1752589/pelaburan-dalam-industri-semikonduktor-malaysia-cecah-rm989-bilion",
+    "decision": "included",
+    "reason": "corroborates ai-3",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-3"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "States may get to set tariffs for data centres",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/09/states-may-get-to-set-tariffs-for-data-centres",
+    "decision": "included",
+    "reason": "deputy minister at Dewan Rakyat question time; alternative water supplies; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-ai-4"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "EcoWorld sales reach record RM5.55b in FY2026",
+    "url": "https://www.edgeprop.my/content/1918701/ecoworld-sales-reach-record-rm555b-fy2026",
+    "decision": "included",
+    "reason": "sales +39% above target; PAT +28%; revenue +47%; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-pd-1"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Chin Hin gets six more months to meet conditions for RM478m Johor Bahru deal",
+    "url": "https://www.edgeprop.my/content/1918706/chin-hin-gets-six-more-months-meet-conditions-rm478m-johor-bahru-deal",
+    "decision": "included",
+    "reason": "third extension to 9 Jun 2027; CHGP, not watchlist Chin Hin Group Bhd; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-pd-2"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Zelan set for Jan 13 delisting",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/10/zelan-set-for-jan-13-delisting",
+    "decision": "included",
+    "reason": "suspension Dec 17; regularisation plan rejected; appeal by Jan 8; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-con-1"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "ZELAN BERHAD - Listing Circulars: Suspension and de-listing of the securities of Zelan Berhad (5:21pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "included",
+    "reason": "the delisting filing itself",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-con-1"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Econpile's FY27 contract wins set to hit RM224.5mil",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/10/econpiles-fy27-contract-wins-set-to-hit-rm2245mil",
+    "decision": "included",
+    "reason": "BIMB Research note attributed; 50% of RM450m target; RM1.5b tender book; body read",
+    "date": "2026-12-09",
+    "itemId": "2026-12-10-con-2"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Fed raises rates, signals more to come (and related Fed wires)",
+    "url": "https://theedgemalaysia.com/node/829140",
+    "decision": "excluded",
+    "reason": "wire/macro; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Fed decision: instant reaction wire",
+    "url": "https://theedgemalaysia.com/node/829139",
+    "decision": "excluded",
+    "reason": "wire/macro; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Fed lifts benchmark rate (second wire)",
+    "url": "https://theedgemalaysia.com/node/829121",
+    "decision": "excluded",
+    "reason": "wire/macro; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "US Fed preview wire",
+    "url": "https://theedgemalaysia.com/node/829063",
+    "decision": "excluded",
+    "reason": "wire/macro; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Markets await Fed (earlier wire)",
+    "url": "https://theedgemalaysia.com/node/828088",
+    "decision": "excluded",
+    "reason": "wire/macro; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Amir Hamzah to leave office on Friday",
+    "url": "https://theedgemalaysia.com/node/829070",
+    "decision": "excluded",
+    "reason": "cabinet change; logged prominently in general coverage",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "ECRL sells 111,000 tickets ahead of Saturday commercial launch",
+    "url": "https://theedgemalaysia.com/node/829136",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Agro-commodity sector contributes RM65.94b to GDP",
+    "url": "https://theedgemalaysia.com/node/829133",
+    "decision": "excluded",
+    "reason": "plantation-sector macro; logged in plantation coverage",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "AWC associate signs RM260.8m Sarawak federal buildings deal (1918699)",
+    "url": "https://www.edgeprop.my/news",
+    "decision": "excluded",
+    "reason": "same award itemised 9 Dec from the Star; duplicate, not re-itemised",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Beshom extends deadline for RM85.8m Kapar land sale (1918705)",
+    "url": "https://www.edgeprop.my/news",
+    "decision": "excluded",
+    "reason": "industrial land-sale extension; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Two Tanco directors retire, leaving audit committee vacancy (1918704)",
+    "url": "https://www.edgeprop.my/news",
+    "decision": "excluded",
+    "reason": "board change; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Northern Malaysia's industrial growth shifts to development readiness (1918703)",
+    "url": "https://www.edgeprop.my/news",
+    "decision": "excluded",
+    "reason": "feature/analysis; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Core Realty, EdgeProp partner on Sabah digital reach (1918700)",
+    "url": "https://www.edgeprop.my/news",
+    "decision": "excluded",
+    "reason": "self-referential partnership; skipped",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "At the doorstep of the world's longest Quartz Ridge (1918670)",
+    "url": "https://www.edgeprop.my/news",
+    "decision": "excluded",
+    "reason": "branded content; excluded",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "Malaysia data center contracts to slow as power, US curbs tighten",
+    "url": "https://technode.global/feed/",
+    "decision": "excluded",
+    "reason": "analysis; logged in aiTelcoIct coverage",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "ADB warns AI slowdown, US chip licensing could hit Southeast Asia data center expansion",
+    "url": "https://technode.global/feed/",
+    "decision": "excluded",
+    "reason": "analysis; logged in aiTelcoIct coverage",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "Enterprise AI expansion faces infrastructure, security hurdles (Equinix study)",
+    "url": "https://technode.global/feed/",
+    "decision": "excluded",
+    "reason": "study; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "China's AI chip growth yet to close US gap",
+    "url": "https://technode.global/feed/",
+    "decision": "excluded",
+    "reason": "foreign; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "Samsung to acquire Modexus for $14.5B in AI cooling push",
+    "url": "https://technode.global/feed/",
+    "decision": "excluded",
+    "reason": "foreign; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "[UPDATED] Nvidia boss Jensen Huang agrees to US$1 salary",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "foreign corporate; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "foreign poll; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Zetrix AI receives summons in Bursa Securities dividend suit",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "corroboration of the 8 Dec item; chain continued in Zetrix watch",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "ECRL 111,000 tickets sold",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "SJKP lulus pembiayaan perumahan bernilai RM31.83 bilion sejak 2008",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "housing-credit guarantee; adjacent to consumerFinancing, logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Keuntungan sebelum cukai suku kedua Bermaz Auto melonjak kepada RM52.9 juta",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "auto; out of scope, logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Polis klasifikasikan wanita warga emas maut disamun sebagai kes bunuh",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "crime; out of scope",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Sabah collected RM24.5b in palm oil sales tax since 1999",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "plantation revenue stat; logged in plantation coverage",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Govt mulls age limits for online gaming platforms",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "policy; out of scope",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Digital platforms have 12 hours to block financial scams, CSAM",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "regulatory; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "High Court green-lights landmark deforestation case",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "environment/legal; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Claude AI code breaking: Anthropic prohibits cryptographic attacks",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "foreign; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "KUMPULAN KITACON BERHAD - Shares Buy Back (5:57pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "watchlist (kitacon): routine buy-back; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "NESTCON BERHAD - General Announcement (6:02pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "watchlist (nestcon): material-litigation update, suit internally transferred; procedural, logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "PESONA METRO - Shares Buy Back (5:52pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "watchlist (pesona): routine; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "CHIN HIN GROUP BERHAD - Shares Buy Back (5:28pm, 5:59pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "watchlist (chinhin): routine; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "SOUTHERN CABLE GROUP BERHAD - Changes in Shareholdings (5:22pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "watchlist (southerncable): routine; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "OKA - Changes in Shareholdings (5:15pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "watchlist (oka): routine; logged",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "CHIN HIN GROUP PROPERTY BERHAD - General Announcement (5:07pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "CHGP JDA extension; itemised as pd-2; distinct from watchlist Chin Hin Group Bhd",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "ZETRIX AI - Additional Listing (12:15pm)",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "routine, subdivision-related; logged in Zetrix watch",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "ZELAN BERHAD - Listing Circulars 5:21pm + General Announcements 6:29pm, 7:28pm",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "itemised as con-1",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "~590 other 9 Dec rows",
+    "url": "https://www.klsescreener.com/v2/announcements",
+    "decision": "excluded",
+    "reason": "ETF NAVs, shareholding changes, buy-backs, meetings; filtered, nothing else in scope",
+    "date": "2026-12-09"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "TNGlobal - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "403 at 07:26 recheck after 200 at 07:21; coverage from first pass",
+    "date": "2026-12-10"
+  },
+  {
+    "source": "The Malaysian Reserve",
+    "publisher": "The Malaysian Reserve",
+    "title": "The Malaysian Reserve - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "Cloudflare bot-wall terminal; no bypass attempted",
+    "date": "2026-12-10"
+  },
+  {
+    "source": "Bernama",
+    "publisher": "Bernama",
+    "title": "Bernama - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404 at 07:21 and 07:26",
+    "date": "2026-12-10"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Malaysiakini - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404 at 07:21 and 07:26",
+    "date": "2026-12-10"
+  },
+  {
+    "source": "KiniBiz",
+    "publisher": "KiniBiz",
+    "title": "KiniBiz - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "stale since Sep 2026",
+    "date": "2026-12-10"
+  }
+]
