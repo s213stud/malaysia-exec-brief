@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-11",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-11T07:21:06+08:00",
+    "2026-12-11T07:21:15+08:00",
+    "2026-12-11T07:22:07+08:00",
+    "2026-12-11T07:22:40+08:00",
+    "2026-12-11T07:24:14+08:00",
+    "2026-12-11T07:24:36+08:00"
+  ],
+  "publishedAt": "2026-12-11T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "The High Court will hear Bursa's suit against Zetrix AI over RM105.2 million in unpaid dividends on Dec 22, with Judge Elaine Yap presiding",
+      "soWhat": "Case management on Dec 10 fixed the next hard date in the chain; the RM49.76 million across 25 accounts outside the original injunction is where an early resolution is most plausible.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-11-ai-1"
+      ]
+    },
+    {
+      "headline": "Malaysia will reclaim power allocations from data-centre developers without confirmed customers as 'phantom demand' strains the grid, MIDA's Zafrul says",
+      "soWhat": "Only 58.5% of contracted capacity was actually being drawn in August; reallocation risk now sits on every unlet DC project, while the PM floats a regional sovereign cloud and the Economy Minister pushes for Malaysian-designed chips.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-11-ai-2",
+        "2026-12-11-ai-3",
+        "2026-12-11-ai-4"
+      ]
+    },
+    {
+      "headline": "Palm oil stocks hit a record 3.70 million tonnes in November, yet MARC sees CPO at RM4,350-4,750 a tonne in 2027 on El Nino lag and Indonesia's B50 mandate",
+      "soWhat": "Record inventories are capping prices now; the 2027 call rests on supply, not demand, which is the setup planters should plan capacity and hedging around.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-11-pl-1",
+        "2026-12-11-pl-2"
+      ]
+    },
+    {
+      "headline": "Chin Hin Group's subsidiary is claiming RM102.7 million from Exyte over the Intel Pelican subcontract in Penang, while Jati Tinggi loses a RM69.49 million TNB contract",
+      "soWhat": "Two large contract disputes in one evening show the cash-flow pressure running through the construction chain even as order books hold up; Econpile closed its own dispute for RM4.08 million.",
+      "sectorKeys": [
+        "buildingMaterialsIbs",
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-11-bm-1",
+        "2026-12-11-con-1",
+        "2026-12-11-con-2"
+      ]
+    },
+    {
+      "headline": "The government will use federal, state, Malay Reserve and wakaf land to cut land costs for rural affordable housing, as Napic shows non-citizens bought RM3.91 billion of KL homes in 2025",
+      "soWhat": "Cheaper land is the lever on rural housing supply; the concentration of foreign buying in KL and Johor (84% of national non-citizen purchases) is the demand signal developers will price against.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-11-pd-1",
+        "2026-12-11-pd-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Zetrix gets a Dec 22 hearing; phantom DC demand meets a power-allocation crackdown; PM floats a regional sovereign cloud; chip strategy turns to own designs",
+      "items": [
+        {
+          "id": "2026-12-11-ai-1",
+          "headline": "High Court sets Dec 22 to hear Bursa's suit against Zetrix AI over unpaid dividends; Judge Elaine Yap to preside",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "The High Court will hear Bursa Malaysia Securities' suit against Zetrix AI Bhd over its unpaid dividends on Dec 22, the date fixed at case management before senior assistant registrar Wan Nurul Azimah Arifin on Thursday (Dec 10); Judge Elaine Yap Chin Gaik is scheduled to preside, lawyer Verene Tan of Messrs Cheang & Ariff told The Edge. Bursa is suing the company and share registrar GAP Advisory Sdn Bhd; it did not specify the sum, but Zetrix AI had disclosed that RM105.2 million across 50 central depository system accounts remained unpaid as at Nov 23, the regulator's deadline. The FY2025 final dividend of 2.89 sen was due Sept 18 and was postponed several times after an interim injunction obtained by a then substantial shareholder, later identified as managing director Wong Thean Soon, who alleged nominees did not follow his instructions to take new shares under the dividend reinvestment plan instead of cash. Zetrix disclosed on Nov 24 that RM49.76 million across 25 accounts was not covered by that injunction but was still subject to Wong's legal proceedings.",
+          "soWhat": "Dec 22 is the next hard date; the RM49.76 million outside the injunction is the part that could be ordered paid quickly if the court sides with Bursa.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829199",
+              "title": "Dec 22 hearing for Bursa's dividend suit against Zetrix AI",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-11-ai-2",
+          "headline": "Malaysia to tighten data-centre scrutiny and reclaim power allocations from developers with no confirmed customers, Zafrul tells Reuters",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Malaysia will tighten scrutiny of data centres and reclaim electricity allocations from developers that do not have confirmed customers, MIDA chairman and Prime Minister's adviser Tengku Datuk Seri Zafrul Abdul Aziz told Reuters in a recent interview, describing developers that bid for power without tenants as creating 'phantom demand'. Developers will have to show secured customers or risk losing their allocations, he said: 'We're becoming more selective in allocating who gets the power.' As of August, data centres were drawing 1,374MW of the 2,346MW they had contracted, or 58.5% of reserved capacity, according to Deputy Prime Minister Datuk Seri Fadillah Yusof. Zafrul said current data centres were unlikely to be affected but future projects 'may have to relook at who their tenants and clients will be', adding: 'What will happen if they just have to leave? Who's going to pay for it?'",
+          "soWhat": "Power allocation is now the binding constraint on the DC pipeline: unlet projects carry reallocation risk, and operators with signed tenants gain a structural advantage.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829204",
+              "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid - Zafrul",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-11-ai-3",
+          "headline": "Anwar proposes a sovereign cloud with Asean countries, China and India to protect data, citing tens of thousands of monthly cyberattacks",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Prime Minister Datuk Seri Anwar Ibrahim said Malaysia faces tens of thousands of cyberattacks from domestic and foreign sources every month, though the country has fended them off so far, and proposed building a 'sovereign cloud' with Asean countries, China and India to protect data, NST and Berita Harian reported from Arau. The reports did not set out funding, hosting arrangements or a timeline.",
+          "soWhat": "Sovereignty is moving from rhetoric to infrastructure planning; a multi-country cloud that includes China and India would put data-residency and export-control questions at the centre of Malaysian cloud procurement.",
+          "sources": [
+            {
+              "publisher": "NST",
+              "url": "https://www.nst.com.my/news/nation/2026/12/1596580/anwar-moots-sovereign-cloud-asean-nations-china-india-protect-data",
+              "title": "Anwar moots sovereign cloud with Asean nations, China, India to protect data",
+              "date": "2026-12-10"
+            },
+            {
+              "publisher": "Berita Harian",
+              "url": "https://www.bharian.com.my/berita/nasional/2026/12/1754113/malaysia-bersama-negara-asean-china-india-berhasrat-bangunkan",
+              "title": "Malaysia bersama negara ASEAN, China, India berhasrat bangunkan 'sovereign cloud' - Perdana Menteri",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-11-ai-4",
+          "headline": "Economy Minister Akmal Nasrullah: Malaysia must move up the chip chain and incentivise local firms to design their own chips",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Malaysia cannot afford to be complacent in semiconductors and must strengthen its position in the supply chain, including by developing its own chips, Economy Minister Akmal Nasrullah Mohd Nasir said, noting the country is currently concentrated in packaging and testing. He said incentives should go to local players to produce their own chips rather than only attracting foreign investment, speaking to reporters after the ministry's monthly assembly and the launch of the Circular Economy Framework 2026-2040 in Putrajaya, in response to India's approval of a plan worth over US$13 billion (RM54 billion) under its Semicon 2.0 initiative.",
+          "soWhat": "The policy emphasis is shifting from attracting FDI to building domestic design capability; that changes which incentives and skills pipelines matter to Malaysian semis players.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829172",
+              "title": "Malaysia must shed complacency to stay competitive in global chip industry - Akmal Nasrullah",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Record November stocks against a constructive 2027 price call",
+      "items": [
+        {
+          "id": "2026-12-11-pl-1",
+          "headline": "Palm oil stocks rise 2.17% to a record 3.70 million tonnes in November as exports fall 16.4% and output slips 12.7%",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Malaysian palm oil inventories rose 2.17%, or 78,491 tonnes, to a record 3.70 million tonnes in November from 3.62 million tonnes in October, the eighth consecutive monthly increase, Malaysian Palm Oil Board data showed. Crude palm oil stocks rose 4.22% to 2.42 million tonnes while processed palm oil stocks slipped 1.51% to 1.27 million tonnes. CPO production fell 12.73%, or 274,134 tonnes, to 1.87 million tonnes from October's record 2.15 million tonnes, and exports tumbled 16.4% to 1.43 million tonnes. Inventories came in slightly above a Reuters survey estimate of 3.67 million tonnes; Pelindung Bestari director Paramalingam Supramaniam said the concern now is December exports, expected lower than November, which would pressure end-stocks further. Benchmark palm oil futures hit a nine-month low on Dec 8.",
+          "soWhat": "Supply did not fall far enough to offset weak demand; with December exports expected softer, the stock overhang is a first-quarter pricing problem for upstream margins.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/11/november-palm-oil-stocks-rise-to-37-million-tonnes",
+              "title": "November palm oil stocks rise to 3.7 million tonnes",
+              "date": "2026-12-10"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829178",
+              "title": "Malaysia's November palm oil stocks hit another record as weak exports outweigh output drop",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-11-pl-2",
+          "headline": "MARC sees CPO at RM4,350-4,750 a tonne in 2027 on lagged El Nino and Indonesia's B50 mandate, with a RM4,360 average for 2026",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Crude palm oil prices are expected to rise to between RM4,350 and RM4,750 per tonne in 2027, supported by supply constraints from the lingering effects of El Nino and stronger biodiesel demand in Indonesia, MARC Ratings said. The rating agency said elevated inventories, particularly in Malaysia, are likely to cap prices in early 2027, but the seasonal output decline and stronger festive demand in the first quarter should gradually draw stocks down; prices should strengthen from 2Q27 as lagged El Nino effects cut yields while Indonesia's B50 biodiesel mandate absorbs more domestic supply. MARC estimates CPO averaged RM4,360 per tonne in 2026, 1.9% above RM4,280 in 2025 and above its previous RM3,850-4,250 forecast range.",
+          "soWhat": "A supply-led 2027 upcycle call with a soft first quarter: hedging and capex decisions should be timed to the 2Q27 inflection, not to today's record stocks.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/11/uptrend-forecast-for-cpo-prices-next-year",
+              "title": "Uptrend forecast for CPO prices next year",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "A terminated TNB contract and a settled hospital dispute",
+      "items": [
+        {
+          "id": "2026-12-11-con-1",
+          "headline": "TNB terminates Jati Tinggi JV's RM69.49 million substation and transmission contract for Tumpat, effective Dec 9",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Tenaga Nasional Bhd has terminated Jati Tinggi Group Bhd's RM69.49 million electricity infrastructure contract, following discussions over circumstances affecting the joint venture's ability to continue the project. In a Bursa Malaysia filing (7:01pm), Jati Tinggi said the contract awarded in August was undertaken by wholly-owned Jati Tinggi Holding Sdn Bhd with Idiqa Holding Sdn Bhd through a JV, which received a notice of termination from TNB dated Nov 25 taking effect on Dec 9. The job covered a 132/33kV main intake substation in Tumpat, Kelantan with two 90MVA transformers and a 132kV overhead transmission line from the substation to Point A.",
+          "soWhat": "A utility cancelling rather than extending a JV contract signals execution problems on the JV side; watch for the order-book restatement and any claim for costs.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/11/jati-tinggis-tnb-contract-terminated",
+              "title": "Jati Tinggi's TNB contract terminated",
+              "date": "2026-12-10"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717291",
+              "title": "JATI TINGGI GROUP BERHAD - Notice of termination of contracts issued by Tenaga Nasional Berhad (7:01pm filing)",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-11-con-2",
+          "headline": "Econpile settles Kota Bharu hospital substructure dispute; KBMC to pay RM4.08 million in full and final settlement",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Econpile (M) Sdn Bhd, a wholly-owned subsidiary of Econpile Holdings Bhd, and Kota Bharu Medical Centre Sdn Bhd have reached a mutually agreed commercial resolution of disputes over substructure works for a private hospital in Kelantan, signing a settlement agreement on Dec 9. KBMC agreed to pay and EMSB agreed to accept RM4.08 million as full and final settlement of all disputes and claims, including the adjudication, arbitration and related court proceedings referred to in the company's announcements of July 3, Oct 28 and Nov 10, 2026 (filing dated Dec 10, 6:25pm).",
+          "soWhat": "A clean close at a modest sum removes legal overhang from a piling name that is otherwise building its order book; the cash is small but the uncertainty was not.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717260",
+              "title": "ECONPILE HOLDINGS BERHAD - Mutual settlement of adjudication, arbitration and related court proceedings (6:25pm filing)",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "Chin Hin's subsidiary files a RM102.7 million CIPAA claim over the Intel Pelican subcontract",
+      "items": [
+        {
+          "id": "2026-12-11-bm-1",
+          "headline": "Chin Hin Group's Kayangan Kemas files a RM102.7 million adjudication claim against Exyte over the Intel Pelican shell-and-core subcontract in Penang",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Kayangan Kemas Sdn Bhd, a subsidiary of Chin Hin Group Berhad, commenced statutory adjudication proceedings against Exyte Malaysia Sdn Bhd under the Construction Industry Payment and Adjudication Act 2012 and filed and served its Adjudication Claim (Form 7) on Dec 8, 2026, per the company's 5:15pm filing on Dec 10. Exyte had appointed KKSB by letter of award dated June 14, 2022 as subcontractor for shell and core works on the 'Intel Pelican Project - Kawasan Perindustrian Bayan Lepas, Pulau Pinang Package C04D', with a contract agreement dated June 15, 2022 for site substructure works. KKSB claims RM102,736,020.48 for works done but under-certified, variation claims under-certified, and back charges it says were wrongfully deducted, plus interest and costs. The adjudicator is expected to decide within the statutory 45 working days from service of the response.",
+          "soWhat": "A nine-figure receivable dispute against a global fab contractor is material for Chin Hin: the outcome sets both cash recovery and how much of the Intel-linked order book is really bankable.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717028",
+              "title": "CHIN HIN GROUP BERHAD - Material litigation: adjudication proceedings against Exyte Malaysia Sdn Bhd (5:15pm filing)",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "chinhin"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Cheaper land for rural affordable housing; non-citizen demand concentrates in KL and Johor",
+      "items": [
+        {
+          "id": "2026-12-11-pd-1",
+          "headline": "Government to tap federal, state, Malay Reserve and wakaf land to cut land costs for rural affordable housing, Nga says",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "The government plans to make greater use of federal and state land to lower land acquisition costs and expand affordable housing supply in rural areas, Housing and Local Government Minister Nga Kor Ming said in a statement on Thursday (Dec 10); the plan includes Malay Reserve land and wakaf land. Nga said more than 88,000 Rumah Mesra Rakyat homes have been built since the programme began, benefiting over 300,000 people.",
+          "soWhat": "Land cost is the swing factor in rural affordable housing economics; using reserve and wakaf land widens the pipeline but raises execution questions over title and religious-authority consent.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918721/govt-tap-public-land-rural-affordable-housing",
+              "title": "Govt to tap public land for rural affordable housing",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-11-pd-2",
+          "headline": "Non-citizens bought RM3.91 billion of Kuala Lumpur residential property in 2025, two-thirds of their RM5.87 billion national total",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-10",
+          "detail": "Non-citizens bought RM3.91 billion of residential property in Kuala Lumpur in 2025, about two-thirds of the RM5.87 billion they spent nationwide, according to National Property Information Centre data cited by EdgeProp. Their 1,480 purchases in the capital were about 10% of KL's residential transactions and 26% of their value. In Johor, non-citizens made 764 purchases worth RM1.21 billion, or 1.8% of the state's residential transactions and 5.8% of value; together KL and Johor accounted for about 84% of the 2,676 residential purchases by non-citizens nationwide.",
+          "soWhat": "Foreign demand is narrow but high-value and concentrated in two markets; any change to minimum price thresholds or state approval practice would hit KL and Johor developers disproportionately.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918711/non-citizens-bought-rm391b-kl-residential-property-2025",
+              "title": "Non-citizens bought RM3.91b of KL residential property in 2025",
+              "date": "2026-12-10"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: the Zetrix Dec 22 hearing (The Edge), Zafrul's 'phantom demand' power crackdown (The Edge, Reuters interview), the PM's proposed Asean-China-India sovereign cloud (NST, Berita Harian) and Economy Minister Akmal Nasrullah on homegrown chip design (The Edge). Logged: Datasonic's proposed sale of its 51% MyNasional EKYC stake back to Revenue IF for RM37.28m (The Star + Revenue IF's 1:03pm filing); PIKOM's forecast that digital job pay averages RM16,743 in 2027; TNG eWallet's 0.5% merchant fee from Jan 1; DNB cover story (analysis); iFast's payment-services launch; Nvidia/Jensen Huang and OpenAI/Anthropic items (foreign); TNGlobal's ADB data-centre warning and DC-slowdown analysis.",
+    "propertyDevelopment": "2 items: public land for rural affordable housing (EdgeProp, Nga Kor Ming) and Napic's non-citizen purchase data (EdgeProp). Logged: KL gazetting 13 more open-space lots (total 595); Penang studying a walking and cycling path on the Mutiara Line bridge; the government studying more land around Alor Setar for housing and industry; the first Residensi Rakyat project in Tambun; homeownership rate of 78% (Nga).",
+    "propertyInvestment": "Checked: EdgeProp, Star, The Edge and the full 10 Dec Bursa capture. No verified in-window retail-property news. The City Parade Commercial Complex litigation (EdgeProp) concerns a single RM9,300 shop-lot buyout offer and a proposed RM68.6m refurbishment; logged as an asset-specific dispute, not itemised. Axis REIT's proposed Port Klang warehouse acquisition is industrial and outside the retail-only scope; logged.",
+    "construction": "2 items: TNB's termination of Jati Tinggi's RM69.49m substation contract (The Star + Bursa filing) and Econpile's RM4.08m settlement with Kota Bharu Medical Centre (Bursa filing). Logged: AWC's 5:26pm filing on the Sarawak federal-buildings JVA/PPP and disposal of 70% of Gerbang Borneo Sepadu (yesterday's item, expanded); Handal Energy's delisting reprieve with a Jan 31, 2027 deadline (The Star); PRG Holdings' judicial management update; Symphonie Life and Privasia litigation filings; Hextar Global's diversification and JV proposals.",
+    "plantation": "2 items: MPOB's record 3.70m-tonne November stocks (The Star + The Edge) and MARC's 2027 CPO forecast (The Star, attributed). Logged: Sarawak Plantation's production recovery per a Phillip Capital note; Sabah's RM24.5b palm-oil sales-tax collection since 1999 (Malay Mail, yesterday's feed); FireWatch data on 3.5m hectares burned.",
+    "capitalFinancing": "Checked: feeds, portals and the full 10 Dec Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the full 10 Dec Bursa capture. No verified in-window civil-servant financing news. Logged: NST's feature on Malaysians looking beyond EPF for retirement income; social-security cover extended to Malaysians working abroad (The Sun).",
+    "cablesManufacturing": "Checked: portals and the full 10 Dec Bursa capture. No material filings from Southern Cable or Master Tec. No sector news.",
+    "buildingMaterialsIbs": "1 item: Chin Hin Group's Kayangan Kemas RM102.7m CIPAA claim against Exyte over the Intel Pelican subcontract (Bursa filing). Logged: The Star's CIMB Securities piece on building-materials restructuring (cement and steel: Malayan Cement top pick, Ann Joo's upstream exit, Masteel's 51% Anpec stake) is cement/steel and outside the IBS/wall-panel scope; Chin Hin's routine buy-backs (5:56pm) and a director/shareholder interest change (5:13pm).",
+    "hotels": "Checked: feeds, portals and the full 10 Dec Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 10 Dec edition's verified cutoff (07:26:38 MYT 10 Dec) to 07:24:36 MYT 11 Dec (final recheck: all seven working feeds re-fetched 07:24:34-07:24:36 with zero new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and five section listings were resolved by created epoch through in-page background fetches (44 nodes, all resolved); bodies were read for every itemised node. The Star's business-news listing (30 stories) was read in the browser with seven bodies read via curl. EdgeProp's listing yielded six new rows with two bodies read. The full 10 Dec Bursa announcement list (540 rows via the KLSE Screener mirror, spanning 9 Dec 5:49pm to 10 Dec 7:22pm) was captured by loading the list to exhaustion and filtering.",
+    "Access gaps this run: TNGlobal returned 403 at both the 07:21 fetch and the 07:24 recheck, so TNGlobal is unchecked today; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Cabinet: Amir Hamzah Azizan left office as Finance Minister II on Friday; FMT reported analysts favouring a non-politician successor and named Johan, Nurhisham and Kamil as candidates. Logged as a government change, not itemised.",
+    "Zetrix watch: case management on Dec 10 fixed the hearing for Dec 22 before Judge Elaine Yap Chin Gaik; the Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Chin Hin Group Berhad (chinhin) - subsidiary Kayangan Kemas filed a RM102.7m CIPAA adjudication claim against Exyte Malaysia on 8 Dec over the Intel Pelican subcontract in Bayan Lepas (bm-1). Confirmed as Chin Hin Group Berhad (ticker 5273), distinct from Chin Hin Group Property (CHGP).",
+    "Routine watchlist filings, logged: Chin Hin Group Berhad share buy-back (5:56pm) and a substantial shareholder interest change for Datuk Seri Chiau Beng Teik (5:13pm); Kumpulan Kitacon share buy-back (6:00pm).",
+    "No filings from OKA, Southern Cable, Master Tec, Crest Builder, Tuju Setia, Pesona Metro, GDB, TCS, Inta Bina or Nestcon in the full 10 Dec capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): hearing date fixed for Dec 22; itemised as ai-1."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 44,
+      "used": 4,
+      "status": "checked",
+      "note": "homepage plus five section listings resolved by created epoch via in-page fetch; bodies read for all four cited nodes",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 540,
+      "used": 3,
+      "status": "checked",
+      "note": "full 10 Dec list loaded to exhaustion via KLSE Screener mirror (9 Dec 5:49pm-10 Dec 7:22pm); Jati Tinggi, Econpile and Chin Hin filings itemised",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 30,
+      "used": 3,
+      "status": "checked",
+      "note": "business-news listing read in browser; seven bodies read (MPOB, MARC, Sarawak Plantation, Jati Tinggi, Datasonic, Handal, building materials)",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 6,
+      "used": 2,
+      "status": "checked",
+      "note": "six new rows vs 10 Dec; public-land and Napic bodies read",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; sovereign-cloud report itemised",
+      "publishers": [
+        "NST"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; sovereign-cloud corroboration itemised",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 49,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia feeds triaged; Megaspeed denial, ADB 5.2% growth call and TNG merchant fee logged",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; finance minister II succession analysis logged",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Nestle RM1b investment cycle and social-security extension logged",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:21 and again at 07:24; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
