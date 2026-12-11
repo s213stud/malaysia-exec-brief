@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-12",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-12T07:20:43+08:00",
+    "2026-12-12T07:21:01+08:00",
+    "2026-12-12T07:21:21+08:00",
+    "2026-12-12T07:21:50+08:00",
+    "2026-12-12T07:22:09+08:00",
+    "2026-12-12T07:22:39+08:00"
+  ],
+  "publishedAt": "2026-12-12T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Telekom Malaysia is buying back Menara TM for RM365 million to build an AI-enabled digital hub, days after MITI said US-blacklisted MSFusion has no approval to run its Kota Tinggi data centre",
+      "soWhat": "Capital is still moving into Malaysian AI infrastructure faster than approvals can be verified: TM is committing RM365 million of its own balance sheet while an unapproved, partly built campus sits on land bought for RM263.21 million.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-12-ai-1",
+        "2026-12-12-ai-2"
+      ]
+    },
+    {
+      "headline": "Chin Hin Group will pay RM21.81 million for 3.92% more of Fiamma, triggering a RM1.05-a-share mandatory offer worth up to RM386.93 million, all bank-funded",
+      "soWhat": "A building-materials group taking on up to RM386.93 million of borrowings to consolidate a 34.4% stake is a gearing decision as much as a control one; the 2.94% premium and the 50% acceptance condition decide whether it closes.",
+      "sectorKeys": [
+        "buildingMaterialsIbs"
+      ],
+      "itemIds": [
+        "2026-12-12-bm-1"
+      ]
+    },
+    {
+      "headline": "Aneka Jaringan wins RM53.9 million of piling work for a Shah Alam warehouse redevelopment, while EcoWorld pushes its Macquarie asset sale into 2027",
+      "soWhat": "Industrial and logistics conversions are still generating foundation contracts, but the property capital cycle is stretching: EcoWorld's Australian disposal now has a February 2027 sunset date.",
+      "sectorKeys": [
+        "construction",
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-12-con-1",
+        "2026-12-12-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "TM buys back Menara TM for an AI hub; MITI disowns a US-blacklisted data-centre operator; Pertama Digital clears its PN17 plan",
+      "items": [
+        {
+          "id": "2026-12-12-ai-1",
+          "headline": "Telekom Malaysia to buy back Menara TM for RM365 million, 1.4% below its RM370 million valuation, and turn it into an AI-enabled digital hub",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-11",
+          "detail": "Telekom Malaysia Bhd's wholly-owned Rebung Tower Sdn Bhd has agreed to buy back Menara TM on Jalan Pantai Baharu in Kuala Lumpur for RM365 million, nearly 19 years after TM sold the landmark in a sale-and-leaseback, with completion expected by Dec 31, 2026. The price was agreed on a willing-buyer, willing-seller basis against an independent valuation of RM370 million by Raine & Horne International Zaki & Partners Sdn Bhd dated May 11, 2026, or about RM5 million (1.4%) below valuation, and will be funded from internally generated funds and external borrowings. Menara ABS Bhd bought the asset from TM on Jan 2, 2008 under a sukuk ijarah portfolio sale, with a 15-year master lease. The freehold property sits on 30,708 sq m (7.59 acres) with about 212,194 sq m (2.28 million sq ft) of gross floor area in a 55-storey tower completed in 2001 and designed by Hijjas Kasturi. TM plans to convert it into an AI-enabled digital hub (Bursa filing, 5:06pm Dec 11, related party transaction).",
+          "soWhat": "Reversing a 2008 monetisation at a small discount to valuation puts TM's balance sheet behind a KL CBD conversion; the return on the refurbishment, not the purchase price, is what will show up in returns on capital.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/11/tm-to-buy-back-menara-tm-turn-landmark-into-ai-enabled-hub",
+              "title": "Telekom Malaysia to buy back Menara TM for RM365mil",
+              "date": "2026-12-11"
+            },
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918739/tm-unit-buy-back-menara-tm-rm365m",
+              "title": "TM unit to buy back Menara TM for RM365m",
+              "date": "2026-12-11"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717400",
+              "title": "TELEKOM MALAYSIA BERHAD - Acquisition of Menara TM (5:06pm filing)",
+              "date": "2026-12-11"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-12-ai-2",
+          "headline": "MITI says US-blacklisted MSFusion has no approval to operate data centres; Johor says no stop-work order was issued for its Kota Tinggi campus",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-11",
+          "detail": "MSFusion Sdn Bhd has no approval to operate data centres in Malaysia as far as the Ministry of Investment, Trade and Industry is concerned, minister Datuk Seri Johari Abdul Ghani told Reuters in a text message reported on Friday (Dec 11); he did not say whether an approval had been revoked or whether the company had applied for one, and referred construction questions to the Johor authorities. Lee Ting Han, deputy chair of Johor's data centre development coordination committee, told Reuters that local authorities had issued no stop-work order for the company's campus in Kota Tinggi; Reuters saw partially completed structures during a visit this week and observed no construction activity, and MSFusion did not respond to a request for comment. Malay Mail reported the company as US-blacklisted. Crescendo Corp Bhd's wholly-owned Crescendo Development Sdn Bhd signed a conditional agreement on Aug 29, 2025 to sell MSFusion 52.544 acres (21.26 hectares) of freehold industrial land in Bandar Cemerlang Industrial Park, Kota Tinggi, for RM263.21 million.",
+          "soWhat": "The first visible test of the tighter data-centre approval regime: an unapproved, partly built campus also puts Crescendo's RM263.21 million land sale and the Johor pipeline's paperwork under scrutiny.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918736/msfusion-has-no-miti-approval-operate-data-centres-says-johari",
+              "title": "MSFusion has no MITI approval to operate data centres, says Johari",
+              "date": "2026-12-11"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/11/johari-us-blacklisted-msfusion-has-no-approval-to-run-data-centres-in-malaysia/246825",
+              "title": "Johari: US-blacklisted MSFusion has no approval to run data centres in Malaysia",
+              "date": "2026-12-11"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-12-ai-3",
+          "headline": "Pertama Digital wins Securities Commission approval for its regularisation plan, the last regulatory gate before it can exit PN17",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-11",
+          "detail": "Pertama Digital Bhd has received approval from the Securities Commission Malaysia for its proposed regularisation plan, a step towards exiting Practice Note 17 status. The plan comprises a share consolidation, share capital reduction, private placement and a rights issue with warrants, plus proposed acquisitions of 80% equity interests in D-Ron Singapore Pte Ltd and D-Ron Malaysia Sdn Bhd. The company said the D-Ron acquisitions are intended to strengthen its earnings base, expand its regional footprint and build capabilities in advanced security technologies, intelligent surveillance and digital infrastructure; chairman Tun Zaki Azmi called the approval a defining milestone.",
+          "soWhat": "Regulatory clearance shifts the risk to execution: the placement pricing, the rights issue take-up and completion of the D-Ron deals determine whether the PN17 exit creates a real security-technology operator.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/11/pertama-digital-gets-sc-nod-for-regularisation-plan",
+              "title": "Pertama Digital gets SC nod for regularisation plan",
+              "date": "2026-12-11"
+            },
+            {
+              "publisher": "NST",
+              "url": "https://www.nst.com.my/business/corporate/2026/12/1597177/pertama-digital-clears-key-hurdle-bid-exit-pn17",
+              "title": "Pertama Digital clears key hurdle in bid to exit PN17",
+              "date": "2026-12-11"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "Chin Hin moves to 34.4% of Fiamma with a bank-funded mandatory offer",
+      "items": [
+        {
+          "id": "2026-12-12-bm-1",
+          "headline": "Chin Hin Group to buy 3.92% more of Fiamma for RM21.81 million, triggering a RM1.05-a-share mandatory offer worth up to RM365.11 million",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-11",
+          "detail": "Chin Hin Group Bhd has proposed to acquire 20.77 million Fiamma Holdings Bhd shares, a 3.92% stake, for RM21.81 million under three conditional share sale agreements with Desiran Realiti Sdn Bhd, Khor Ken Yeon and Lim Soo Goo, lifting Chin Hin and its persons acting in concert to 34.44% from 30.52% and triggering a conditional mandatory general offer for the rest at RM1.05 a share. The offer covers up to 347.73 million shares for up to RM365.11 million in cash, taking the combined acquisition and offer consideration to up to RM386.93 million, funded entirely through bank borrowings. The RM1.05 offer is a 2.94% premium to Fiamma's RM1.02 close on Dec 10, and is conditional on valid acceptances taking Chin Hin and its PACs above 50% of Fiamma's voting shares (Bursa filing, 6:43pm Dec 11: proposed acquisition, proposed offer and proposed diversification).",
+          "soWhat": "Up to RM386.93 million of bank debt to consolidate a stake in a company whose shares last traded 2.94% below the offer is a real gearing and capital-allocation decision; watch the acceptance level and the diversification the filing flags.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/11/chin-hin-to-acquire-additional-fiamma-stake-trigger-mandatory-general-offer",
+              "title": "Chin Hin to acquire additional Fiamma stake, trigger mandatory general offer",
+              "date": "2026-12-11"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717580",
+              "title": "CHIN HIN GROUP BERHAD - Proposed acquisition, proposed offer and proposed diversification (6:43pm filing)",
+              "date": "2026-12-11"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "chinhin"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "A RM53.9 million piling award for a Shah Alam warehouse conversion",
+      "items": [
+        {
+          "id": "2026-12-12-con-1",
+          "headline": "Aneka Jaringan wins a RM53.9 million bored pile and RC pile sub-contract for a Shah Alam warehouse redevelopment",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-11",
+          "detail": "Aneka Jaringan Holdings Bhd's wholly-owned Aneka Jaringan Sdn Bhd accepted a letter of award dated Dec 10, 2026 from main contractor Grand Dynamic Builders Sdn Bhd for bored pile and reinforced concrete pile sub-contract works on the demolition of an existing factory and construction of a warehouse complex at PT 845, Jalan 15/23, Section 15, Shah Alam, Selangor. The development comprises two five-storey warehouse blocks with mezzanine offices, a three-storey cafeteria with surau and toilets, a main switch station, a refuse chamber, three guard huts and a utility building. The sub-contract sum is RM53.9 million, commencing Dec 10, 2026 with completion scheduled for July 15, 2027 (filing, 1:08pm Dec 11).",
+          "soWhat": "Piling awards are the earliest visible order-book signal, and this one is an industrial conversion rather than a residential job; a 14-month duration also gives Aneka revenue visibility into 2027.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717347",
+              "title": "ANEKA JARINGAN HOLDINGS BERHAD - Letter of award for bored pile and RC pile work (1:08pm filing)",
+              "date": "2026-12-11"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "EcoWorld's Macquarie asset sale slips again",
+      "items": [
+        {
+          "id": "2026-12-12-pd-1",
+          "headline": "EcoWorld and its Macquarie SPA counterparties extend the sunset date again, to Feb 28, 2027",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-11",
+          "detail": "Eco World Development Group Bhd said the parties to the Macquarie sale and purchase agreement have mutually agreed to further extend the sunset date to Feb 28, 2027, referring to its announcements of March 13 and Sept 11, 2026. The proposals cover subscription and shareholders' agreements between Ascension Synergy Sdn Bhd, a wholly-owned subsidiary of EcoWorld, and companies related to JLG Investment Holdings Sdn Bhd, and the proposed acquisition by Versione Node Sdn Bhd, a jointly-owned entity with a JLG-related company, of 100% equity interest in Eco World (Macquarie) Pty Ltd, together with proposed financial assistance (filing dated Dec 11, 2026).",
+          "soWhat": "A second sunset extension pushes the Australian disposal into 2027, so the proceeds that sit behind EcoWorld's capital plans should be treated as delayed rather than banked.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717545",
+              "title": "ECO WORLD DEVELOPMENT GROUP BERHAD - Extension of Macquarie SPA sunset date (6:03pm filing)",
+              "date": "2026-12-11"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: TM's RM365m buy-back of Menara TM as an AI-enabled hub (The Star, EdgeProp, TM's 5:06pm filing), MITI's statement that MSFusion has no data-centre approval in Malaysia (EdgeProp, Malay Mail) and Pertama Digital's SC approval for its regularisation plan (The Star, NST). Logged: TNG Digital said to have picked banks for an IPO (The Edge, Bloomberg-attributed, body not opened); chip curbs putting Malaysian stocks on their longest losing run since 2020 (The Star, The Edge); the government ruling out a blanket Waze ban while a secure national navigation system is developed (Malay Mail, The Edge); KPDN exploring AI to detect fuel-subsidy abuse (Malay Mail); Fortinet on cybersecurity spending (The Sun, vendor-attributed); NST's leader on sovereign-cloud safeguards (leader, excluded).",
+    "propertyDevelopment": "1 item: EcoWorld's further extension of the Macquarie SPA sunset date to Feb 28, 2027 (Bursa filing). Logged: The Star's insight column 'The apartment market is hurting'; EWI Capital's RM65m sales; Milolo's RM7.5m Puchong industrial disposal (Star and 6:48pm filing); Greentronics' RM6m PJ office purchase; EdgeProp's ECRL station-area plans; nuclear siting feature.",
+    "propertyInvestment": "Checked: EdgeProp, The Star, The Edge and the full 11 Dec Bursa capture. No verified in-window retail-property news. Axis-REIT's completed RM80m Telok Gong warehouse purchase (EdgeProp, 10 Dec filing) is industrial and outside the retail-only scope; logged.",
+    "construction": "1 item: Aneka Jaringan's RM53.9m piling sub-contract for a Shah Alam warehouse redevelopment (Bursa filing). Logged: Mudajaya's proposed disposal completing on 11 Dec (5:31pm filing); Lim Kang Hoo and Ekovest's mandatory takeover offer at 20 sen; Jentayu and its MD being sued by an Australian broker (The Edge, company denies); AWC's Sarawak JVA/PPP filing (itemised 11 Dec).",
+    "plantation": "Checked: feeds, portals and the full 11 Dec Bursa capture. No verified in-window company or policy news in scope; the MPOB November data and MARC's 2027 price forecast were covered in the 11 Dec edition.",
+    "capitalFinancing": "Checked: feeds, portals and the full 11 Dec Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the full 11 Dec Bursa capture. Logged: Malaysian banks warning customers against giving banking credentials to AI tools (Malay Mail); Amir Hamzah's departure as Finance Minister II and Anwar saying the finance portfolio stays with him.",
+    "cablesManufacturing": "Checked: portals and the full 11 Dec Bursa capture. Southern Cable's only filing was the final settlement of its structured warrant (SCGBHD-CW); Master Tec had none. No sector news.",
+    "buildingMaterialsIbs": "1 item: Chin Hin Group's proposed 3.92% Fiamma acquisition and RM1.05 mandatory offer (The Star + 6:43pm filing). Logged: Chin Hin share buy-backs (5:12pm, 5:43pm).",
+    "hotels": "Checked: feeds, portals and the full 11 Dec Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 11 Dec edition's verified cutoff (07:24:36 MYT 11 Dec) to 07:22:39 MYT 12 Dec (final recheck: all seven working feeds re-fetched 07:22:38-07:22:39; one new item, an Ebola report from Berita Harian, out of scope).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and section listings were resolved by created epoch (44 nodes, 26 in window) with the roundup and markets items triaged; The Star's business-news listing was read in the browser with four bodies read via curl; EdgeProp's listing yielded seven new rows with three bodies read; the full 11 Dec Bursa announcement list (630 rows via the KLSE Screener mirror, spanning 10 Dec 5:02pm to 11 Dec 7:48pm) was captured by loading the list to exhaustion and filtered, with three filings opened in full.",
+    "Access gaps this run: TNGlobal returned 403 at both the 07:20 fetch and the 07:22 recheck, so TNGlobal is unchecked today; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Saturday edition: the weekend flow is thin on company news and heavy on features and analysis, so the edition carries six verified items rather than padding empty sectors. Cabinet: Amir Hamzah Azizan left as Finance Minister II on Friday and Anwar said there is no need to worry about the vacancy as he holds the finance portfolio; logged.",
+    "Zetrix watch: the hearing before Judge Elaine Yap Chin Gaik is set for Dec 22; no new Zetrix filing or report in the 11 Dec capture beyond routine items. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Chin Hin Group Berhad (chinhin) - proposed 3.92% Fiamma acquisition for RM21.81m triggering a conditional MGO at RM1.05, up to RM386.93m combined, bank-funded (bm-1). Confirmed as Chin Hin Group Berhad (5273), not Chin Hin Group Property (CHGP).",
+    "Routine watchlist filings, logged: Chin Hin share buy-backs (5:12pm, 5:43pm); Pesona Metro share buy-back (5:35pm); Southern Cable's SCGBHD-CW structured warrant final settlement.",
+    "No material filings from OKA, Master Tec, Crest Builder, Tuju Setia, GDB, TCS, Inta Bina, Nestcon or Kumpulan Kitacon in the full 11 Dec capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): hearing date Dec 22; no new development today."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Star",
+      "scanned": 30,
+      "used": 3,
+      "status": "checked",
+      "note": "business-news listing read in browser; TM, Chin Hin and Pertama Digital bodies read via curl",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 630,
+      "used": 4,
+      "status": "checked",
+      "note": "full 11 Dec list loaded to exhaustion via KLSE Screener mirror (10 Dec 5:02pm-11 Dec 7:48pm); TM, Chin Hin, Aneka Jaringan and EcoWorld filings itemised",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 7,
+      "used": 2,
+      "status": "checked",
+      "note": "seven new rows vs 11 Dec; TM and MSFusion bodies read",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 44,
+      "used": 0,
+      "status": "checked",
+      "note": "homepage listing resolved by created epoch (44 nodes, 26 in window); triaged, nothing itemised on an unread body",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "money + malaysia feeds triaged; MSFusion itemised; Waze, KPDN AI and bank-warning items logged",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; Pertama Digital corroboration itemised",
+      "publishers": [
+        "NST"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; TM Menara buy-back corroboration and KPJ leadership note logged",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; MISC-Ocean Fortune JV, NIS 2026 and Amir Hamzah items logged",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Fortinet cybersecurity-spending piece logged (vendor-attributed)",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:20 and 07:22; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
