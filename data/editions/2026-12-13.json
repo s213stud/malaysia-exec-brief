@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-13",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-13T07:20:43+08:00",
+    "2026-12-13T07:21:10+08:00",
+    "2026-12-13T07:21:31+08:00",
+    "2026-12-13T07:21:35+08:00",
+    "2026-12-13T07:21:56+08:00",
+    "2026-12-13T07:22:42+08:00"
+  ],
+  "publishedAt": "2026-12-13T07:38:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "ECRL services opened with RM25.45 billion of the project's contract value allocated to local companies and Bumiputera contractors, against a revised cost of RM74.96 billion",
+      "soWhat": "The renegotiated cost is RM11.01 billion below the original RM85.97 billion, and the local-content condition puts the construction value where Malaysian contractors can see it; the operating question now is whether ridership sustains it.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-13-con-1"
+      ]
+    },
+    {
+      "headline": "Reuters reports Alice Huang stayed involved in Megaspeed's business for months after leaving her executive role, running a Shanghai affiliate until she was ousted in May",
+      "soWhat": "The governance story around the Nvidia-linked cloud operator keeps widening; for Malaysian data-centre and AI players it is a reminder that counterparty ownership and control need documenting, not assuming.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-13-ai-1"
+      ]
+    },
+    {
+      "headline": "Guan Eng wants Putrajaya to scrap the 6% SST on commercial and industrial rentals to relieve struggling retailers",
+      "soWhat": "A tax change on rentals goes straight to retail landlords' net property income and tenants' occupancy costs; it is a proposal, not policy, so treat it as a watch item for retail-asset valuations.",
+      "sectorKeys": [
+        "propertyInvestment"
+      ],
+      "itemIds": [
+        "2026-12-13-pi-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "construction",
+      "theme": "ECRL opens with RM25.45 billion of local and Bumiputera contract value",
+      "items": [
+        {
+          "id": "2026-12-13-con-1",
+          "headline": "ECRL begins operations with RM25.45 billion of contract value allocated to local and Bumiputera contractors, on a revised project cost of RM74.96 billion",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-12",
+          "detail": "About RM25.45 billion of the East Coast Rail Link's total contract value has been allocated to local companies and Bumiputera contractors following renegotiations with the Chinese government and project parent China Communications Construction Company, Prime Minister Datuk Seri Anwar Ibrahim said at the launch of operations at the Gombak Integrated Terminal on Saturday (Dec 12). Of that, RM21.1 billion went to local companies and RM4.35 billion was set aside for Bumiputera contractors and subcontractors; Anwar said local participation was a key condition he set in discussions with Chinese President Xi Jinping. He said the project's revised cost, after renegotiations that included rail alignment adjustments, stood at RM74.96 billion, down from the initial RM85.97 billion, and that the project involves 1,800 engineering and technical personnel excluding contractors, 80% of them Malaysian. The first phase covers the Gombak-Kota Bharu and Kota Bharu-Gombak routes, and the operator had sold 120,000 tickets in the first seven days of sales.",
+          "soWhat": "Local-content conditions are now a stated term of a Chinese-built megaproject, which is a template for future deals; the RM11.01 billion cost reduction and the 80% Malaysian technical workforce are the numbers contractors and the East Coast supply chain can plan against.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829466",
+              "title": "ECRL: RM25.45 bil in contract value allocated to local companies, Bumiputera contractors, says Anwar",
+              "date": "2026-12-12"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/12/ecrl-sells-120000-tickets-in-first-seven-days-more-bookings-expected-ahead-of-festive-seasons/246957",
+              "title": "ECRL sells 120,000 tickets in first seven days, more bookings expected ahead of festive season",
+              "date": "2026-12-12"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Megaspeed's former executive stayed involved via a Shanghai affiliate, Reuters reports",
+      "items": [
+        {
+          "id": "2026-12-13-ai-1",
+          "headline": "Reuters: Alice Huang remained involved in Megaspeed's business for months after leaving in August 2025, running a Shanghai affiliate until she was ousted in May",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-12",
+          "detail": "Alice Huang, the Chinese businesswoman at the centre of the Nvidia-linked case involving cloud-computing firm Megaspeed, left her executive job at Megaspeed in August 2025 but remained involved in its business for months afterwards while running an affiliated company in Shanghai, Reuters reported. She effectively controlled Shanghai Longteng Zhisuan Data Group until May, when she was ousted by a rival in a power struggle, according to people familiar with the dispute. Megaspeed has said it never authorised Shuwei Shao, who was charged by the US Department of Justice over diverting Nvidia technology to China, that it is running an internal probe and that it has not itself been charged.",
+          "soWhat": "Control and influence questions now extend past who signed what: for Malaysian operators dealing with Chinese-linked AI and data-centre counterparties, documented ownership and decision rights are becoming a compliance requirement, not a formality.",
+          "sources": [
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/12/alice-huang-ran-megaspeed-linked-chinese-firm-for-months-after-official-departure",
+              "title": "Huang ran Megaspeed-linked Chinese firm for months after official departure",
+              "date": "2026-12-12"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "A call to scrap SST on commercial rentals",
+      "items": [
+        {
+          "id": "2026-12-13-pi-1",
+          "headline": "Guan Eng urges Putrajaya to abolish the 6% SST on commercial and industrial rentals to rescue struggling retailers",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-12",
+          "detail": "Lim Guan Eng has urged the government to abolish the 6% Sales and Service Tax on commercial and industrial rentals, arguing it is squeezing retailers who are already struggling, Malay Mail reported from Kuala Lumpur on Saturday (Dec 12). The report frames the call as relief for retail tenants; it is a proposal by an opposition MP, not government policy.",
+          "soWhat": "Rental SST sits directly on retail occupancy costs and landlord net income; if it moves, retail-asset valuations and tenancy negotiations move with it, so watch for any Ministry of Finance response.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/12/abolish-6pc-sst-on-commercial-rentals-to-rescue-struggling-retailers-guan-eng-tells-putrajaya/246932",
+              "title": "Abolish 6pc SST on commercial rentals to rescue struggling retailers, Guan Eng tells Putrajaya",
+              "date": "2026-12-12"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property-development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "1 item: Reuters on Alice Huang's continued involvement with Megaspeed and Shanghai Longteng Zhisuan (FMT). Logged: Xi putting AI job risks on China's economic agenda (The Edge, foreign); Amazon saying UAE data centres are on track despite attacks (FMT, foreign).",
+    "propertyDevelopment": "Checked: feeds, portals, EdgeProp and the full Bursa capture. No verified in-window news itemised. Logged: The Star's bylined pieces 'Why did affordable home sales surge?' (Napic 3Q26 KL data: transactions up 14.1% to 4,323 deals worth RM4.55b, homes at RM200,000 or less up more than 10%, 691 purchases worth RM97.6m) and 'Giving old malls a new spark' (mall refurbishment and TNB connection-load charges at RM45 per kW of declared maximum demand) are bylined StarBiz pieces, logged not itemised; the Johor-Singapore SEZ investment report (Malay Mail) was headline-level only.",
+    "propertyInvestment": "1 item: Lim Guan Eng's call to abolish the 6% SST on commercial and industrial rentals (Malay Mail). The bylined StarBiz mall-refurbishment piece on electricity capacity and TNB charges is logged as context.",
+    "construction": "1 item: the ECRL launch, with RM25.45b of contract value to local and Bumiputera contractors on a revised RM74.96b project cost (The Edge/Bernama, Malay Mail on ticket sales). Logged: ECRL's proposed Rantau Panjang link to Thailand's rail network (Malay Mail); the NST leader on ECRL as a first step for East Coast growth (leader, excluded).",
+    "plantation": "Checked: feeds, portals and the full Bursa capture. Logged: enforcement against oil palm planted without permission in four permanent forest reserves (Berita Harian, NST); no company-level or policy news in scope.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. Logged: NST's report on unlicensed moneylending and mule accounts (385 loan-shark cases involving RM32.9m handled by MCA's public complaints bureau this year; 381 raids and 486 arrests under Op Vulture) - unlicensed lending is outside the licensed-moneylending scope.",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. No filings from Southern Cable or Master Tec and no in-body mentions. No sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. No watchlist filings on 12 Dec. Logged: The Star's bylined piece on Malaysia's steel industry passing into foreign hands (Lion Industries' US$95m Banting DRI plant sale to Esteel Enterprise Sabah, Green Esteel's consolidation, Alliance Steel and Eastern Steel) - steel is outside the IBS/wall-panel scope.",
+    "hotels": "Checked: feeds, portals and the full Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 12 Dec edition's verified cutoff (07:22:39 MYT 12 Dec) to 07:22:42 MYT 13 Dec (final recheck: all seven working feeds re-fetched 07:22:41-07:22:42 with zero new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and section listings were resolved by created epoch (44 nodes, 21 in window), all of them politics, markets or features apart from the ECRL launch; The Star's business-news listing was read in the browser and both new Sunday pieces were opened and found to be bylined, so logged; EdgeProp's listing carried no new rows since 11 Dec; the KLSE Screener announcement mirror was loaded to exhaustion (570 rows) and its newest entry is 11 Dec 7:48pm, confirming no Bursa filings on Saturday 12 Dec.",
+    "Access gaps this run: TNGlobal returned 403 at both the 07:20 fetch and the 07:22 recheck, so TNGlobal is unchecked today; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Sunday edition: the news flow is dominated by the Sarawak election result (GPS 76 seats) and ECRL launch coverage, both largely political or transport, so the edition carries three verified sector items rather than padding. Sarawak items logged: GPS's two-thirds majority, Abang Johari's pledge to pursue gas distribution rights, and DPM Fadillah on MA63 rights being restored rather than newly claimed.",
+    "Zetrix watch: the hearing before Judge Elaine Yap Chin Gaik remains set for Dec 22; no Zetrix filing in the 570-row Bursa capture covering 10-11 Dec. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story, and there were no Bursa filings on Saturday 12 Dec.",
+    "Chin Hin Group Berhad's Fiamma mandatory offer (itemised 12 Dec) remains the live watchlist event; the offer is conditional on acceptances taking Chin Hin and its PACs above 50% of Fiamma.",
+    "No filings from OKA, Southern Cable, Master Tec, Crest Builder, Tuju Setia, Pesona Metro, GDB, TCS, Inta Bina, Nestcon or Kumpulan Kitacon in the 570-row capture.",
+    "Zetrix AI (context, not watchlist): hearing set for Dec 22; no new development today."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 44,
+      "used": 1,
+      "status": "checked",
+      "note": "homepage plus section listings resolved by created epoch (44 nodes, 21 in window); ECRL body read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 40,
+      "used": 0,
+      "status": "checked",
+      "note": "business-news listing read in browser; the two new Sunday pieces opened and are bylined, so logged not itemised",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 52,
+      "used": 2,
+      "status": "checked",
+      "note": "money + malaysia feeds triaged; ECRL ticket sales and SST-on-rentals items itemised",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; Reuters Megaspeed piece itemised",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; unlicensed-moneylending report and Invest Labuan logged",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 570,
+      "used": 0,
+      "status": "checked",
+      "note": "KLSE Screener mirror loaded to exhaustion; newest entry 11 Dec 7:48pm, so no Saturday filings",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "listing checked; no new rows since 11 Dec",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Sarawak results, ECRL passenger coverage and forest-reserve enforcement logged",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Tropicana Alam and Paramount Sejati developer features excluded as marketing copy",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:20 and 07:22; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
