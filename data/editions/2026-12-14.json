@@ -30,16 +30,6 @@
       "itemIds": [
         "2026-12-14-con-1"
       ]
-    },
-    {
-      "headline": "Anwar pledged RM18.7 billion to fast-track the Pan Borneo Highway and Sabah amenities",
-      "soWhat": "Sabah infrastructure spending of this size is a multi-year order-book signal for East Malaysian contractors; the breakdown and disbursement schedule are not yet verified, so treat the headline number as a pledge rather than committed work.",
-      "sectorKeys": [
-        "construction"
-      ],
-      "itemIds": [
-        "2026-12-14-con-2"
-      ]
     }
   ],
   "sectors": [
@@ -69,7 +59,7 @@
     },
     {
       "sectorKey": "construction",
-      "theme": "Semiconductor work returns to contractor order books as Sabah gets a RM18.7 billion infrastructure pledge",
+      "theme": "Semiconductor work returns to contractor order books",
       "items": [
         {
           "id": "2026-12-14-con-1",
@@ -91,24 +81,6 @@
               "url": "https://www.nst.com.my/business/corporate/2026/12/1598786/five-companies-focus-semiconductor-investments-gather-pace",
               "title": "Five companies in focus as semiconductor investments gather pace",
               "date": "2026-12-14"
-            }
-          ],
-          "watchlistCompanyKeys": []
-        },
-        {
-          "id": "2026-12-14-con-2",
-          "headline": "Anwar pledges RM18.7 billion to fast-track the Pan Borneo Highway and Sabah amenities",
-          "verdict": "Watch",
-          "freshness": "current",
-          "publishedDate": "2026-12-13",
-          "detail": "Prime Minister Datuk Seri Anwar Ibrahim pledged RM18.7 billion to fast-track the Pan Borneo Highway and amenities in Sabah, Malay Mail reported, speaking at the Sabah-level Yakin MADANI 2026 programme at Dewan Masyarakat Papar in Papar, Sabah on Dec 13. The report's headline figure is the pledge; the split between highway packages and other amenities, and the disbursement schedule, were not verified in this run because the article body did not render for reading.",
-          "soWhat": "A pledge of this size matters for East Malaysian contractors and for the Pan Borneo package holders, but until the breakdown is published it is a signal of intent rather than committed work.",
-          "sources": [
-            {
-              "publisher": "Malay Mail",
-              "url": "https://www.malaymail.com/news/malaysia/2026/12/13/no-more-waiting-anwar-pledges-rm187b-to-fast-track-pan-borneo-highway-and-sabah-amenities/247080",
-              "title": "'No more waiting': Anwar pledges RM18.7b to fast-track Pan Borneo Highway and Sabah amenities",
-              "date": "2026-12-13"
             }
           ],
           "watchlistCompanyKeys": []
@@ -158,7 +130,7 @@
   ],
   "sectorCoverage": {
     "aiTelcoIct": "1 item: water costs and Johor's RM5.33 per cubic metre data-centre tariff (NST/Business Times). Logged: Bank Negara saying physical notes must stay as QR payments surge (Malay Mail); ANSA Digital's telematics expansion (The Sun, company-sourced); Fed's Kashkari saying he sees no AI bubble (The Star, foreign); Samsung's mooted US$226m stake in Rebellions (The Edge, foreign).",
-    "construction": "2 items: the semiconductor contractor upcycle with HLIB's coverage initiations (NST/Business Times, two pieces) and Anwar's RM18.7b Pan Borneo and Sabah pledge (Malay Mail, headline-level with attribution). Logged: The Star's bylined Monday pieces 'Kimlun lowers its appetite' and 'The clouds lift for IJM'; Terengganu's feeder-bus plans for ECRL stations; the Sarawak gas-distribution push.",
+    "construction": "1 item: the semiconductor contractor upcycle with HLIB's coverage initiations (NST/Business Times, two pieces). Withdrawn after verification: Anwar's RM18.7b Sabah pledge as reported by Malay Mail - the article body did not render in the browser, and checking further showed RM18.7b is Sabah's development allocation for 2027 (up 43.8% from RM13b in 2022, per the report text carried by an aggregator mirror and consistent with Budget 2027 coverage), not a Pan Borneo-specific pledge, so the item was removed from the edition and is logged here only. Also logged: The Star's bylined Monday pieces 'Kimlun lowers its appetite' and 'The clouds lift for IJM'; Terengganu's feeder-bus plans for ECRL stations; the Sarawak gas-distribution push.",
     "propertyDevelopment": "Checked: feeds, portals, EdgeProp and the full Bursa capture. No verified in-window news itemised. Logged: The Edge's Matrix Concepts 30th-anniversary feature (company-supplied anniversary content); Merdeka 118 hosting 40 children for an observation-deck preview.",
     "propertyInvestment": "Checked: feeds, portals, EdgeProp and the full Bursa capture. No verified in-window retail-property news.",
     "plantation": "Checked: feeds, portals and the full Bursa capture. No verified in-window plantation news; Negri Sembilan closing forest eco-parks and state park forests until Jan 17 is recreational, not commercial.",
@@ -172,8 +144,8 @@
     "Edition window: from the 13 Dec edition's verified cutoff (07:22:42 MYT 13 Dec) to 07:22:11 MYT 14 Dec (final recheck: all seven working feeds re-fetched 07:22:09-07:22:11 with zero new in-window items).",
     "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and section listings were resolved by created epoch (42 nodes, 14 in window) and triaged; The Star's business listing was read in the browser with the new Monday pieces checked for bylines; EdgeProp's listing carried no new rows since 11 Dec; the KLSE Screener announcement mirror was loaded to exhaustion (570 rows) and contains no filings after 11 Dec 7:48pm, so there were no Bursa filings over the weekend and none dated 14 Dec at the 07:21 check.",
     "Access gaps this run: TNGlobal returned 403 at both the 07:20 fetch and the 07:22 recheck, so TNGlobal is unchecked today; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
-    "Malay Mail's Pan Borneo article body did not render in the browser, so that item is recorded at headline level with explicit attribution and the limitation is stated in the item itself.",
-    "Zetrix watch: the hearing before Judge Elaine Yap Chin Gaik is set for Dec 22; no Zetrix filing in the 570-row Bursa capture covering 10-11 Dec. The Macquarie injunction-hearing outcome remains unreported."
+    "Zetrix watch: the hearing before Judge Elaine Yap Chin Gaik is set for Dec 22; no Zetrix filing in the 570-row Bursa capture covering 10-11 Dec. The Macquarie injunction-hearing outcome remains unreported.",
+    "Correction made before close: the Malay Mail Pan Borneo item was withdrawn from the edition after the body failed to render and further checking showed the RM18.7b figure is Sabah's 2027 development allocation rather than a Pan Borneo-specific pledge. The edition was rebuilt, republished and re-verified; the item survives only in these coverage notes."
   ],
   "watchlistCoverage": [
     "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story, and there were no Bursa filings in the window.",
@@ -195,12 +167,10 @@
     {
       "source": "Malay Mail",
       "scanned": 43,
-      "used": 1,
+      "used": 0,
       "status": "checked",
-      "note": "money + malaysia feeds triaged; Pan Borneo pledge itemised at headline level (body did not render)",
-      "publishers": [
-        "Malay Mail"
-      ]
+      "note": "money + malaysia feeds triaged; Pan Borneo item withdrawn after the claim could not be verified against a readable body",
+      "publishers": []
     },
     {
       "source": "The Edge",

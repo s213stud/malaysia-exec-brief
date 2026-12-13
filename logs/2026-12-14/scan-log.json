@@ -34,10 +34,9 @@
     "publisher": "Malay Mail",
     "title": "'No more waiting': Anwar pledges RM18.7b to fast-track Pan Borneo Highway and Sabah amenities",
     "url": "https://www.malaymail.com/news/malaysia/2026/12/13/no-more-waiting-anwar-pledges-rm187b-to-fast-track-pan-borneo-highway-and-sabah-amenities/247080",
-    "decision": "included",
-    "reason": "headline-level pledge; body did not render; Papar, Sabah, 13 Dec",
-    "date": "2026-12-14",
-    "itemId": "2026-12-14-con-2"
+    "decision": "excluded",
+    "reason": "withdrawn before close: Malay Mail body did not render, and further checking showed RM18.7b is Sabah's 2027 development allocation (up 43.8% from RM13b in 2022), not a Pan Borneo-specific pledge; kept in coverage notes only",
+    "date": "2026-12-14"
   },
   {
     "source": "The Edge",
