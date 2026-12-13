@@ -1,0 +1,519 @@
+[
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Water costs reshape economics of Malaysia's data centre boom",
+    "url": "https://www.nst.com.my/business/economy/2026/12/1598779/water-costs-reshape-economics-malaysias-data-centre-boom",
+    "decision": "included",
+    "reason": "RM5.33/cu m Johor DC tariff; five-year reclamation payback; Bridge DC Ulu Tiram; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-14-ai-1"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Semiconductor investment resurgence to lift local contractors",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1598784/semiconductor-investment-resurgence-lift-local-contractors",
+    "decision": "included",
+    "reason": "MIDA E&E approvals +85.3% to RM40.8b in 9M2026; HLIB thematic note; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-14-con-1"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Five companies in focus as semiconductor investments gather pace",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1598786/five-companies-focus-semiconductor-investments-gather-pace",
+    "decision": "included",
+    "reason": "HLIB initiates Buy on Kelington, Kerjaya Prospek, HE Group, Powerwell; IJM frontrunner; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-14-con-1"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "'No more waiting': Anwar pledges RM18.7b to fast-track Pan Borneo Highway and Sabah amenities",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/13/no-more-waiting-anwar-pledges-rm187b-to-fast-track-pan-borneo-highway-and-sabah-amenities/247080",
+    "decision": "included",
+    "reason": "headline-level pledge; body did not render; Papar, Sabah, 13 Dec",
+    "date": "2026-12-14",
+    "itemId": "2026-12-14-con-2"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Netflix's reported World Cup deal latest test of sport's love affair with streaming",
+    "url": "https://theedgemalaysia.com/node/829502",
+    "decision": "excluded",
+    "reason": "foreign media; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "'Era of globalism is over', Vance tells CEOs ahead of G20",
+    "url": "https://theedgemalaysia.com/node/829505",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Pain + possibility",
+    "url": "https://theedgemalaysia.com/node/829343",
+    "decision": "excluded",
+    "reason": "opinion piece; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Matrix Concepts celebrates 30 years, charts next phase of growth",
+    "url": "https://theedgemalaysia.com/node/829469",
+    "decision": "excluded",
+    "reason": "company-supplied anniversary feature; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "ECB, BOE, BOJ rate hikes to complete G7 sweep",
+    "url": "https://theedgemalaysia.com/node/829506",
+    "decision": "excluded",
+    "reason": "foreign macro; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Abang Johari sworn in as Sarawak premier for third term",
+    "url": "https://theedgemalaysia.com/node/829508",
+    "decision": "excluded",
+    "reason": "politics; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Samsung mulls investing US$226 mil in AI chip designer Rebellions",
+    "url": "https://theedgemalaysia.com/node/829516",
+    "decision": "excluded",
+    "reason": "foreign; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "US judge indefinitely blocks closure of park in Trump golf course project",
+    "url": "https://theedgemalaysia.com/node/829518",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Saudi billionaire offers to buy wealth fund stake in Riyad Bank",
+    "url": "https://theedgemalaysia.com/node/829520",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "PH proves commitment to fulfill MA63 promises, special grant to Sabah increased to RM1.5 bil - Anwar",
+    "url": "https://theedgemalaysia.com/node/829522",
+    "decision": "excluded",
+    "reason": "fiscal/politics; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Sarawak's religious harmony a precious legacy - Uggah",
+    "url": "https://theedgemalaysia.com/node/829523",
+    "decision": "excluded",
+    "reason": "politics; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Russia now has Sarmat missile system on combat duty",
+    "url": "https://theedgemalaysia.com/node/829524",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Wage issues on Economy Ministry's top agenda next year",
+    "url": "https://theedgemalaysia.com/node/829525",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Mara continues to strengthen role of education - Ahmad Zahid",
+    "url": "https://theedgemalaysia.com/node/829526",
+    "decision": "excluded",
+    "reason": "politics; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Kimlun lowers its appetite",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/kimlun-lowers-its-appetite",
+    "decision": "excluded",
+    "reason": "bylined analysis piece; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "The clouds lift for IJM",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/the-clouds-lift-for-ijm",
+    "decision": "excluded",
+    "reason": "bylined analysis piece; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Training tomorrow's chip rival?",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/training-tomorrows-chip-rival",
+    "decision": "excluded",
+    "reason": "bylined feature; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "A measured approach",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/a-measured-approach",
+    "decision": "excluded",
+    "reason": "column; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Sin in the bin?",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/sin-in-the-bin",
+    "decision": "excluded",
+    "reason": "column; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Ringgit expected to trade softer against US dollar next week",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/13/ringgit-expected-to-trade-softer-against-us-dollar-next-week",
+    "decision": "excluded",
+    "reason": "FX outlook; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Six charities in Malaysia, Singapore receive more than RM1mil in grants",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/13/six-charities-in-malaysia-singapore-receive-more-than-rm1mil-in-grants",
+    "decision": "excluded",
+    "reason": "charity; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/fed039s-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble",
+    "decision": "excluded",
+    "reason": "foreign; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Five companies in focus (duplicate)",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "itemised as con-1",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "The world needs chip factories, and Malaysia knows how to build them",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "feature/analysis; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Banks earnings to remain under pressure in Q4",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "banking; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "ECRL wins over passengers with faster, hassle-free journeys",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Only 200 Malaysian cross-border taxis serve Singapore despite 500 quota",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Terengganu plans feeder buses to link ECRL stations with towns",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Wage issues to top Economy Ministry's 2027 agenda",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Merdeka 118 hosts 40 children for observation deck preview",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "corporate/CSR; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "NST Leader: 'Turun padang' must mean more than showing up",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "leader; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "All Negri Sembilan forest eco-parks, state park forests to close until Jan 17",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "recreational closures; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Going cashless? Bank Negara says notes must stay so no one is left out",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "payments policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Putrajaya extends subsidised diesel to places of worship and NGOs",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "subsidy policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Malaysia's cross-border taxi quota to Singapore sits half empty",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Putrajaya to study students' wage proposals",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Anwar raises monthly incentive to RM300 for 11,500 enforcement officers",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "public service; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Penang's halal push pays off as Bumiputera participation nearly triples",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "halal economy; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "DOE shuts KL chicken plant in Batu Caves",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "enforcement; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "No travel ban, no extra screening: Health minister on new Covid-19",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "health; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "SMEs call for clear guidelines ahead of new Socso maternity leave",
+    "url": "https://www.freemalaysiatoday.com/feed/",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Terengganu to beef up bus services for ECRL passengers",
+    "url": "https://www.freemalaysiatoday.com/feed/",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Press association calls on new Israel PM to reopen Gaza",
+    "url": "https://www.freemalaysiatoday.com/feed/",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Isu gaji antara fokus Kementerian Ekonomi 2027",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Kerajaan Terengganu rancang sedia bas pengantara hubungkan stesen ECRL",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ekonomi kitaran buka peluang perniagaan kepada PMKS",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "circular economy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "ANSA Digital eyes wider adoption of its telematics solutions among commercial vehicles",
+    "url": "https://thesun.my/feed/",
+    "decision": "excluded",
+    "reason": "company-sourced; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Amir Hamzah - the man who built the foundation for a resilient Malaysia",
+    "url": "https://thesun.my/feed/",
+    "decision": "excluded",
+    "reason": "tribute piece; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "TNGlobal - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 403 at 07:20 and 07:22; unchecked today",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Malaysian Reserve",
+    "publisher": "The Malaysian Reserve",
+    "title": "The Malaysian Reserve - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "Cloudflare bot-wall terminal; no bypass attempted",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Bernama",
+    "publisher": "Bernama",
+    "title": "Bernama - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Malaysiakini - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "KiniBiz",
+    "publisher": "KiniBiz",
+    "title": "KiniBiz - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "stale since Sep 2026",
+    "date": "2026-12-14"
+  }
+]

@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-14",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-14T07:20:33+08:00",
+    "2026-12-14T07:21:02+08:00",
+    "2026-12-14T07:21:28+08:00",
+    "2026-12-14T07:21:59+08:00",
+    "2026-12-14T07:22:11+08:00"
+  ],
+  "publishedAt": "2026-12-14T07:36:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Water, not just power, is now a line item in data-centre economics: Johor operators pay a special RM5.33 per cubic metre tariff and reclamation plants pay back in about five years",
+      "soWhat": "A single tariff number changes the financial model: on-site water reclamation moves from a sustainability gesture to a return calculation, and it favours operators who can fund treatment plants and pipelines alongside the campus.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-14-ai-1"
+      ]
+    },
+    {
+      "headline": "Approved E&E investments jumped 85.3% to RM40.8 billion in the first nine months of 2026, and HLIB has initiated Buy calls on four Malaysian contractors with implied upside of 29.1% to 98.5%",
+      "soWhat": "The semiconductor order-book rotation is now a house view, not a hunch: Kelington's record RM5.1 billion of new orders this year is the clearest evidence that fab-related work is back after the 2024-2025 lull.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-14-con-1"
+      ]
+    },
+    {
+      "headline": "Anwar pledged RM18.7 billion to fast-track the Pan Borneo Highway and Sabah amenities",
+      "soWhat": "Sabah infrastructure spending of this size is a multi-year order-book signal for East Malaysian contractors; the breakdown and disbursement schedule are not yet verified, so treat the headline number as a pledge rather than committed work.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-14-con-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Water costs move to the centre of the data-centre model in Johor",
+      "items": [
+        {
+          "id": "2026-12-14-ai-1",
+          "headline": "Johor's special RM5.33 per cubic metre water tariff for data centres makes on-site reclamation pay back in about five years, Suntar executive says",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Water is becoming a bigger factor in the economics of Malaysian data-centre investment, influencing operating costs, margins and site selection, with tighter water allocations and a special tariff for data centres in Johor strengthening the commercial case for alternative supplies, particularly reclaimed wastewater. Suntar International Group executive director Dr Lan Yihong said reclamation investments could typically pay for themselves in about five years, depending on project costs and access to alternative sources, and that with operators paying a special Johor water tariff of RM5.33 per cubic metre, reclamation is now a commercial rather than environmental decision: 'It is not a corporate social responsibility exercise. It changes the financial model with one number.' He said operators must fund two components, the treatment facility and the pipeline infrastructure to move water to site; Suntar, a membrane-technology water-treatment provider, supplied the system for Bridge Data Centres' reclamation facility in Ulu Tiram, Johor.",
+          "soWhat": "Water now has a price per cubic metre and a payback period, which is how boards make decisions: expect reclamation capex to be bundled into new Johor campuses and water security to become a lease and tenant question.",
+          "sources": [
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/business/economy/2026/12/1598779/water-costs-reshape-economics-malaysias-data-centre-boom",
+              "title": "Water costs reshape economics of Malaysia's data centre boom",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Semiconductor work returns to contractor order books as Sabah gets a RM18.7 billion infrastructure pledge",
+      "items": [
+        {
+          "id": "2026-12-14-con-1",
+          "headline": "E&E approved investments rise 85.3% to RM40.8 billion in 9M2026; HLIB initiates Buy on Kelington, Kerjaya Prospek, HE Group and Powerwell, with IJM its fab-pipeline frontrunner",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Approved investments in Malaysia's electrical and electronics sector surged 85.3% year on year to RM40.8 billion in the first nine months of 2026, according to the Malaysian Investment Development Authority, and Hong Leong Investment Bank said the resurgence could accelerate order-book replenishment and lift margins for local engineering contractors after a 2024-2025 lull caused by deferred projects, the analogue chip downturn and US tariff uncertainty. HLIB initiated coverage on Kelington Group, Kerjaya Prospek Group, HE Group and Powerwell Holdings with Buy ratings, naming Kelington its preferred play on global wafer-fab construction (record RM5.1 billion of new orders this year, an all-time-high order book and a projected three-year earnings compound annual growth rate of about 35%), and identified IJM Corp as the frontrunner among contractors it already covers. Based on latest closing prices, its target prices imply upside of 29.1% to 98.5%. Malaysia has kept a base of about RM25 billion to RM30 billion in approved E&E investments a year excluding mega-projects from Intel, Infineon and Risen Solar.",
+          "soWhat": "The rotation from data-centre work back to fab-related work is a margin question as much as a volume one: ultra-high-purity mechanical and electrical scopes carry better pricing than general building, so watch order-book mix in the next two quarters.",
+          "sources": [
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/business/corporate/2026/12/1598784/semiconductor-investment-resurgence-lift-local-contractors",
+              "title": "Semiconductor investment resurgence to lift local contractors",
+              "date": "2026-12-14"
+            },
+            {
+              "publisher": "NST / Business Times",
+              "url": "https://www.nst.com.my/business/corporate/2026/12/1598786/five-companies-focus-semiconductor-investments-gather-pace",
+              "title": "Five companies in focus as semiconductor investments gather pace",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-14-con-2",
+          "headline": "Anwar pledges RM18.7 billion to fast-track the Pan Borneo Highway and Sabah amenities",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-13",
+          "detail": "Prime Minister Datuk Seri Anwar Ibrahim pledged RM18.7 billion to fast-track the Pan Borneo Highway and amenities in Sabah, Malay Mail reported, speaking at the Sabah-level Yakin MADANI 2026 programme at Dewan Masyarakat Papar in Papar, Sabah on Dec 13. The report's headline figure is the pledge; the split between highway packages and other amenities, and the disbursement schedule, were not verified in this run because the article body did not render for reading.",
+          "soWhat": "A pledge of this size matters for East Malaysian contractors and for the Pan Borneo package holders, but until the breakdown is published it is a signal of intent rather than committed work.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/13/no-more-waiting-anwar-pledges-rm187b-to-fast-track-pan-borneo-highway-and-sabah-amenities/247080",
+              "title": "'No more waiting': Anwar pledges RM18.7b to fast-track Pan Borneo Highway and Sabah amenities",
+              "date": "2026-12-13"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property-development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "1 item: water costs and Johor's RM5.33 per cubic metre data-centre tariff (NST/Business Times). Logged: Bank Negara saying physical notes must stay as QR payments surge (Malay Mail); ANSA Digital's telematics expansion (The Sun, company-sourced); Fed's Kashkari saying he sees no AI bubble (The Star, foreign); Samsung's mooted US$226m stake in Rebellions (The Edge, foreign).",
+    "construction": "2 items: the semiconductor contractor upcycle with HLIB's coverage initiations (NST/Business Times, two pieces) and Anwar's RM18.7b Pan Borneo and Sabah pledge (Malay Mail, headline-level with attribution). Logged: The Star's bylined Monday pieces 'Kimlun lowers its appetite' and 'The clouds lift for IJM'; Terengganu's feeder-bus plans for ECRL stations; the Sarawak gas-distribution push.",
+    "propertyDevelopment": "Checked: feeds, portals, EdgeProp and the full Bursa capture. No verified in-window news itemised. Logged: The Edge's Matrix Concepts 30th-anniversary feature (company-supplied anniversary content); Merdeka 118 hosting 40 children for an observation-deck preview.",
+    "propertyInvestment": "Checked: feeds, portals, EdgeProp and the full Bursa capture. No verified in-window retail-property news.",
+    "plantation": "Checked: feeds, portals and the full Bursa capture. No verified in-window plantation news; Negri Sembilan closing forest eco-parks and state park forests until Jan 17 is recreational, not commercial.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. Logged: wage issues topping the Economy Ministry's 2027 agenda and Putrajaya studying student wage proposals (NST, Malay Mail); SMEs seeking guidance on the new Socso maternity leave (FMT).",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. No filings from Southern Cable or Master Tec since 11 Dec and no in-body mentions. No sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. No watchlist filings in the window. No sector news.",
+    "hotels": "Checked: feeds, portals and the full Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 13 Dec edition's verified cutoff (07:22:42 MYT 13 Dec) to 07:22:11 MYT 14 Dec (final recheck: all seven working feeds re-fetched 07:22:09-07:22:11 with zero new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and section listings were resolved by created epoch (42 nodes, 14 in window) and triaged; The Star's business listing was read in the browser with the new Monday pieces checked for bylines; EdgeProp's listing carried no new rows since 11 Dec; the KLSE Screener announcement mirror was loaded to exhaustion (570 rows) and contains no filings after 11 Dec 7:48pm, so there were no Bursa filings over the weekend and none dated 14 Dec at the 07:21 check.",
+    "Access gaps this run: TNGlobal returned 403 at both the 07:20 fetch and the 07:22 recheck, so TNGlobal is unchecked today; the Bernama feed returned 404; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Malay Mail's Pan Borneo article body did not render in the browser, so that item is recorded at headline level with explicit attribution and the limitation is stated in the item itself.",
+    "Zetrix watch: the hearing before Judge Elaine Yap Chin Gaik is set for Dec 22; no Zetrix filing in the 570-row Bursa capture covering 10-11 Dec. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flags today: no watchlist company was named as a party in any in-window itemised story, and there were no Bursa filings in the window.",
+    "Chin Hin Group Berhad's Fiamma mandatory offer (itemised 12 Dec) remains the live watchlist event; the offer is conditional on acceptances taking Chin Hin and its PACs above 50% of Fiamma.",
+    "No filings from OKA, Southern Cable, Master Tec, Crest Builder, Tuju Setia, Pesona Metro, GDB, TCS, Inta Bina, Nestcon or Kumpulan Kitacon in the 570-row capture.",
+    "Zetrix AI (context, not watchlist): hearing set for Dec 22; no new development today."
+  ],
+  "sourceTally": [
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 2,
+      "status": "checked",
+      "note": "feed triaged; three Monday business pieces read in full, two itemised",
+      "publishers": [
+        "NST / Business Times"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 43,
+      "used": 1,
+      "status": "checked",
+      "note": "money + malaysia feeds triaged; Pan Borneo pledge itemised at headline level (body did not render)",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 42,
+      "used": 0,
+      "status": "checked",
+      "note": "homepage and section listings resolved by created epoch (42 nodes, 14 in window); nothing itemised on an unread body",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 38,
+      "used": 0,
+      "status": "checked",
+      "note": "business listing read in browser; new Monday pieces checked and bylined, so logged not itemised",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 570,
+      "used": 0,
+      "status": "checked",
+      "note": "KLSE Screener mirror loaded to exhaustion; no filings after 11 Dec 7:48pm and none dated 14 Dec at the 07:21 check",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "listing checked; no new rows since 11 Dec",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Socso maternity-leave guidance and ECRL feeder-bus items logged",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; wage agenda and Terengganu ECRL feeder-bus items logged",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; ANSA Digital telematics piece logged as company-sourced",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:20 and 07:22; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
