@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-15",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-15T07:20:38+08:00",
+    "2026-12-15T07:21:34+08:00",
+    "2026-12-15T07:21:58+08:00",
+    "2026-12-15T07:22:13+08:00",
+    "2026-12-15T07:22:50+08:00"
+  ],
+  "publishedAt": "2026-12-15T07:36:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Kenanga cut its 2027 data-centre capacity forecast to 500MW and sees construction awards falling to RM180 billion, even as Kitacon and Geohan booked RM156 million of new work in a single day",
+      "soWhat": "The order flow has not stopped, it has changed shape: US restrictions on remote access to advanced AI chips are cooling hyperscale data-centre awards, so contractors' 2027 growth depends on industrial, logistics and public-sector jobs rather than server halls.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-15-con-1",
+        "2026-12-15-con-2",
+        "2026-12-15-con-3"
+      ]
+    },
+    {
+      "headline": "Infomina won a RM240.45 million, 51-month contract to upgrade the government's MyGovCloud across three public-sector data centre sites",
+      "soWhat": "Government cloud is now a multi-year capital programme with cybersecurity and disaster recovery attached; it is the most concrete local demand signal that survives a hyperscaler pause.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-15-ai-1"
+      ]
+    },
+    {
+      "headline": "Magma Group is selling Impiana Hotel Ipoh to YTL Corp for RM42 million, with RM32.26 million going to repay bank borrowings",
+      "soWhat": "A 200-room Perak hotel changing hands at a modest ticket shows the market for secondary hotel assets is open, and the use of proceeds says the seller's priority is deleveraging, not reinvestment.",
+      "sectorKeys": [
+        "hotels"
+      ],
+      "itemIds": [
+        "2026-12-15-hot-1"
+      ]
+    },
+    {
+      "headline": "IOI Properties could raise S$900 million (RM2.89 billion) from a Singapore private fund, while residential loan approvals fell 16% to RM15.16 billion in October",
+      "soWhat": "Developers with institutional-grade assets are recycling capital through funds while the mass-market buyer pulls back; that split favours large-cap balance sheets over volume-dependent developers.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-15-pd-1",
+        "2026-12-15-pd-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Government cloud: Infomina's RM240 million MyGovCloud upgrade",
+      "items": [
+        {
+          "id": "2026-12-15-ai-1",
+          "headline": "Infomina secures a RM240.45 million, 51-month contract from the Digital Ministry to upgrade MyGovCloud across three public-sector data centre sites",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Infomina Bhd has secured a RM240.45 million contract from the Digital Ministry to upgrade the government's MyGovCloud system. The 51-month contract runs from Jan 1, 2027 to March 31, 2031 and covers expanding cloud computing capacity across three public sector data centre sites, improving cybersecurity and strengthening disaster recovery capabilities. It also includes training at least 97 participants under the Akademi Dalam Industri PROTG programme plus technical training and knowledge transfer to government personnel. MyGovCloud is a hybrid cloud service that hosts and manages digital infrastructure and applications for government agencies. Infomina said in a bourse filing that it expects the contract to contribute positively to earnings over the contract period; chief executive officer and managing director Yee Chee Meng said a stronger digital ecosystem needs both reliable infrastructure and skilled people.",
+          "soWhat": "A 51-month government cloud contract with training obligations attached is sticky revenue with a capability-building condition; watch execution milestones and whether the three-site scope expands.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829597",
+              "title": "Infomina bags RM240m job from Digital Ministry to upgrade MyGovCloud system",
+              "date": "2026-12-14"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717722",
+              "title": "INFOMINA BERHAD - Acceptance of letter of acceptance from the Digital Ministry (12:48pm filing)",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Kenanga trims the 2027 outlook while mid-cap contractors keep winning work",
+      "items": [
+        {
+          "id": "2026-12-15-con-1",
+          "headline": "Kenanga sees 2027 construction awards at RM180 billion and cuts its data-centre capacity forecast to 500MW from 700MW as US chip rules bite",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Malaysia's construction sector could see a slowdown in data centre contract awards in 2027 as US hyperscalers become more selective on overseas capital expenditure, according to Kenanga Research. In a sector note, the research house projected total contract awards in 2027 could reach only RM180 billion, below the record RM244.1 billion in 2025 and its own RM200 billion estimate for 2026. It flagged that US Bureau of Industry and Security rules restricting remote access to advanced AI chips and servers through overseas data centres would moderate data centre contract roll-outs and weigh on the local construction sector, and trimmed its 2027 new data centre capacity projection to 500MW from 700MW, representing about RM15 billion in construction contracts.",
+          "soWhat": "This is the clearest sell-side statement yet that the data-centre construction cycle has a 2027 ceiling; contractors with data-centre-heavy order books need to show replacement work in industrial, logistics and public infrastructure.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829592",
+              "title": "Malaysian construction may face fewer data centre jobs in 2027 as US hyperscalers get pickier on capex",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-15-con-2",
+          "headline": "Kitacon wins a RM82 million contract to build 64 factories and associated infrastructure in Sepang",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Kumpulan Kitacon Bhd's wholly-owned Kitacon Sdn Bhd has received a letter of award from Mitraland Wawasan Development Sdn Bhd for main building works including ancillary and infrastructure works totalling RM82 million in Sepang, Selangor. The scope covers 32 semi-detached factories, 32 cluster factories, a public main switch station, two public double-chamber electrical substations, a public compact electrical substation and a public sewage treatment plant. The contract starts Dec 15 and must be completed within 16 months, and Kitacon expects it to contribute positively to earnings and net assets per share for the financial years ending Dec 31, 2027 onwards (Bursa filing, 1:06pm Dec 14).",
+          "soWhat": "Industrial factory clusters rather than data centres: the award is exactly the kind of replacement work the Kenanga note says contractors need, and a 16-month build carries it into FY2028.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/14/kitacon-to-undertake-rm82mil-construction-job-in-sepang",
+              "title": "Kitacon to undertake RM82mil construction job in Sepang",
+              "date": "2026-12-14"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717732",
+              "title": "KUMPULAN KITACON BERHAD - Letter of award for main building works in Sepang (1:06pm filing)",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "kitacon"
+          ]
+        },
+        {
+          "id": "2026-12-15-con-3",
+          "headline": "Geohan unit wins RM74.3 million of substructure and piling work, lifting its order book to about RM542 million",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Geohan Corp Bhd secured two contracts through wholly-owned Geohan Sdn Bhd worth a combined RM74.3 million. The first, worth RM60.3 million, is from a subsidiary of ParkCity Holdings for substructure works at a two-block high-rise apartment development in Desa ParkCity, Kuala Lumpur; the second, worth RM14 million and running six months to June 2027, is from a subsidiary of Kimlun Corp Bhd for piling and diaphragm wall works at a small office and home office tower in Johor Bahru. With the wins, Geohan's year-to-date contracts exceed RM473 million and its outstanding order book stands at about RM542 million, which it says provides earnings visibility to financial year 2028 (Bursa filing, 12:42pm Dec 14).",
+          "soWhat": "An order book of RM542 million against RM473 million won this year alone shows how fast the piling specialists are replenishing; the Kimlun award also ties two contractors' pipelines together.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/14/geohan-unit-bags-two-new-contracts-valued-at-rm743mil",
+              "title": "Geohan unit bags two new contracts valued at RM74.3mil",
+              "date": "2026-12-14"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717720",
+              "title": "GEOHAN CORPORATION BERHAD - Acceptance of two letters of award (12:42pm filing)",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-15-con-4",
+          "headline": "SCIB's JV adds RM11.5 million to its Terengganu state roads contract, taking the revised total to about RM150 million",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Sarawak Consolidated Industries Bhd's joint venture, SCIB Sasoakai JV Sdn Bhd, has secured a five-month extension of its state roads maintenance contract from the Terengganu state government. The supplemental agreement carries an additional contract value of RM11.5 million and extends the original five-year contract for maintenance of state roads in the southern zone of Terengganu under Package 2 (South Zone) - covering Kemaman, Dungun, Kuala Terengganu and Kuala Nerus, plus the Pulau Redang state road - from Aug 1, 2026 to Dec 31, 2026, raising the revised total contract value from RM138.5 million to about RM150 million (Bursa filing, 12:48pm Dec 14).",
+          "soWhat": "A short extension on an existing maintenance concession is modest revenue but high-margin continuity for SCIB; the state-road maintenance model is the kind of recurring work that cushions a data-centre slowdown.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/14/scib-jv-secures-five-month-extension-of-terengganu-state-roads-maintenance-contract",
+              "title": "SCIB JV secures five-month extension of Terengganu state roads maintenance contract",
+              "date": "2026-12-14"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717721",
+              "title": "SARAWAK CONSOLIDATED INDUSTRIES BERHAD - Supplemental agreement for Terengganu state roads maintenance (12:48pm filing)",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "YTL Corp buys Impiana Hotel Ipoh from Magma for RM42 million",
+      "items": [
+        {
+          "id": "2026-12-15-hot-1",
+          "headline": "Magma Group to sell the 200-room Impiana Hotel Ipoh to YTL Corp for RM42 million, with RM32.26 million of proceeds going to repay bank borrowings",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "Magma Group Bhd is proposing to dispose of its Impiana Hotel Ipoh in Perak to YTL Corp Bhd for RM42 million. The hotel comprises 200 rooms with a gross floor area of approximately 23,380 sq metres together with car park bays, plant, equipment, fixtures and fittings, on 99-year leasehold land expiring on March 13, 2106. Magma said the disposal is part of its strategy of constantly evaluating and streamlining its investment portfolio, and that it will allocate RM32.26 million of the proceeds to repay bank borrowings and RM8.44 million to working capital, reducing outstanding borrowings and interest obligations (Bursa filing, 5:37pm Dec 14).",
+          "soWhat": "The buyer is a conglomerate with hotel interests and the seller is deleveraging, which sets a reference price for regional secondary hotel assets; watch whether the RM42 million ticket is a floor or a ceiling for Perak hospitality.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/14/magma-group-to-sell-impiana-hotel-ipoh-to-ytl-corp-for-rm42mil",
+              "title": "Magma Group to sell Impiana Hotel Ipoh to YTL Corp for RM42mil",
+              "date": "2026-12-14"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11717923",
+              "title": "MAGMA GROUP BERHAD - Proposed disposal of Impiana Hotel Ipoh (5:37pm filing)",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "IOI Properties' Singapore fund plan against a 16% fall in residential loan approvals",
+      "items": [
+        {
+          "id": "2026-12-15-pd-1",
+          "headline": "IOI Properties could raise about S$900 million (RM2.89 billion) from a Singapore private fund holding a 40% interest in two office assets, MARC says",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "IOI Properties Group Bhd could raise an estimated S$900 million (RM2.89 billion) from the sale of units representing a 40% interest in a proposed Singapore private real estate fund, according to MARC Ratings. The exercise involves IOI Central Boulevard Towers and the South Beach office, is targeted for the first half of 2027, and part of the proceeds is intended for debt repayment, the rating agency said.",
+          "soWhat": "A capital-recycling fund structure moves two Singapore offices off the balance sheet without a fire sale; if it lands in 1H2027 it becomes the template other Malaysian developers with overseas assets will copy.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918755/ioi-properties-could-raise-s900m-proposed-singapore-fund-says-marc",
+              "title": "IOI Properties could raise S$900m from proposed Singapore fund, says MARC",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-15-pd-2",
+          "headline": "Residential property loan approvals fall 16% to RM15.16 billion in October even as applications edge up 0.6%",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-14",
+          "detail": "The value of loans approved for residential property purchases fell 16% year on year to RM15.16 billion in October, despite a marginal increase in applications, according to Bank Negara Malaysia statistics cited by EdgeProp. Applications for residential property financing edged up 0.6% year on year to RM42.4 billion, with approvals equivalent to 35.8% of applications by value. For non-residential properties, loan approvals declined 14% to RM7.94 billion.",
+          "soWhat": "Applications holding up while approvals fall points to stricter credit assessment rather than weaker appetite; that gap is the number developers should watch into the first quarter.",
+          "sources": [
+            {
+              "publisher": "EdgeProp",
+              "url": "https://www.edgeprop.my/content/1918753/residential-property-loan-approvals-fall-16-despite-rise-applications",
+              "title": "Residential property loan approvals fall 16% despite rise in applications",
+              "date": "2026-12-14"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or watchlist building-materials news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "1 item: Infomina's RM240.45m MyGovCloud contract (The Edge + Bursa filing). Logged: the NST cyber package (public-sector breach transparency, SME exposure, post-quantum cryptography); public hospitals to be fully digitalised by 2030 and the Health Ministry's digital clinics by 2028; ITMAX's variation order and contract extension (1:07pm filing); Digital talent demand extending beyond tech (The Sun); Google/Meta/TikTok commitments on underage users; the Akira ransomware takedown.",
+    "construction": "4 items: Kenanga's 2027 downgrade (The Edge), Kitacon's RM82m Sepang factories (The Star + filing), Geohan's RM74.3m in two awards (The Star + filing) and SCIB's RM11.5m Terengganu extension (The Star + filing). Logged: Jati Tinggi's further termination filing (7:08pm); Astro's related-party transaction (6:30pm); Kuching's hydrogen ART on-alignment testing.",
+    "propertyDevelopment": "2 items: IOI Properties' proposed S$900m Singapore fund (EdgeProp/MARC) and October's 16% fall in residential loan approvals (EdgeProp/BNM). Logged: Landmarks' extension to June 3, 2027 to submit its PN17 regularisation plan, with suspension and delisting if it misses (The Star + filing); MARC's affirmation of the AAIS rating on IOI Properties' RM3bil sukuk programme; Nga's interest in China cooperation on urban planning and transit-oriented development (EdgeProp).",
+    "propertyInvestment": "Checked: EdgeProp, The Star, The Edge and the full Bursa capture. No verified in-window retail-property news. Nga's TOD and urban-planning remarks are planning cooperation, not retail assets; logged under development.",
+    "plantation": "Checked: feeds, portals and the full Bursa capture. No verified in-window plantation news. Logged: The Star's El Nino piece on 2027 agriculture and food-price risk.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window licensed-moneylending news. Logged: the interbank rate hitting a decade high as liquidity tightens (The Star).",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. Logged: the government's plan to audit gig-platform algorithms and set minimum pay rates, and the gig workers' action council (NST, FMT, BH); Affin Bank's RM269.93m private placement (banking, out of scope).",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. Southern Cable filed a routine additional listing (2:36pm); Master Tec had none. No sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. OKA filed a routine director's interest change (12:57pm); Chin Hin filed a routine buy-back (5:36pm) and shareholding changes at Signature International (5:21pm, 5:23pm). SCIB's road-maintenance extension is itemised under construction because it is a maintenance contract, not an IBS product story.",
+    "hotels": "1 item: Magma Group's RM42m sale of Impiana Hotel Ipoh to YTL Corp (The Star + filing)."
+  },
+  "generalCoverage": [
+    "Edition window: from the 14 Dec edition's verified cutoff (07:22:11 MYT 14 Dec) to 07:22:50 MYT 15 Dec (final recheck: all seven working feeds re-fetched 07:22:49-07:22:50; one new item, an Italian football result, out of scope).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and section listings were resolved by created epoch (44 nodes, 29 in window) with bodies read for both cited nodes; The Star's business listing was read in the browser with five bodies read via curl; EdgeProp's listing yielded eight new rows with three bodies read; the full 14 Dec Bursa announcement list (630 rows via the KLSE Screener mirror, spanning 11 Dec to 14 Dec 7:16pm) was loaded to exhaustion and filtered, with the five itemised filings identified. There were no 15 Dec filings at the 07:22 check.",
+    "Access gaps this run: TNGlobal returned 403 at both the 07:20 fetch and the 07:22 recheck, so TNGlobal is unchecked today; the Bernama feed returned 404 (one earlier attempt returned no connection at all); the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Zetrix watch: the hearing before Judge Elaine Yap Chin Gaik is set for Dec 22; no Zetrix filing in the 630-row capture covering 11-14 Dec. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Kumpulan Kitacon Berhad (kitacon) - RM82m Sepang main building works award from Mitraland Wawasan Development, 16 months from Dec 15 (con-2).",
+    "Routine watchlist filings, logged: Chin Hin Group Berhad buy-back (5:36pm) and its shareholding changes in Signature International together with PP Chin Hin Realty (5:21pm, 5:23pm); Pesona Metro buy-back (5:57pm); Southern Cable additional listing (2:36pm); OKA director's interest change (12:57pm).",
+    "No filings from Master Tec, Crest Builder, Tuju Setia, GDB, TCS, Inta Bina or Nestcon in the 630-row capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): hearing set for Dec 22; no new development today."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Star",
+      "scanned": 40,
+      "used": 4,
+      "status": "checked",
+      "note": "business listing read in browser; five bodies read (Kitacon, Geohan, Magma, Landmarks, SCIB)",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 630,
+      "used": 5,
+      "status": "checked",
+      "note": "full 14 Dec list loaded to exhaustion via KLSE Screener mirror; Infomina, Kitacon, Geohan, SCIB and Magma filings itemised; no 15 Dec filings at 07:22",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 44,
+      "used": 2,
+      "status": "checked",
+      "note": "listing resolved by created epoch (44 nodes, 29 in window); Infomina and Kenanga bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 8,
+      "used": 2,
+      "status": "checked",
+      "note": "eight new rows vs 14 Dec; IOI Properties fund and BNM loan-approval bodies read",
+      "publishers": [
+        "EdgeProp"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; cyber package, health digitalisation and gig-platform rules logged",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 56,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia feeds triaged; water-management red tape and SME outlook logged",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Khee San's PN17 exit and Landmarks' extension logged",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; gig-platform pay-floor report and Terengganu ECRL bus service logged",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; digital-talent demand and VentureTECH-Teraju collaboration logged",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:20 and 07:22; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+[
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Infomina bags RM240m job from Digital Ministry to upgrade MyGovCloud system",
+    "url": "https://theedgemalaysia.com/node/829597",
+    "decision": "included",
+    "reason": "RM240.45m; 51 months from Jan 2027; three public sector DC sites; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-ai-1"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "INFOMINA BERHAD - Acceptance of letter of acceptance from the Digital Ministry (12:48pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11717722",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-ai-1"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Malaysian construction may face fewer data centre jobs in 2027 as US hyperscalers get pickier on capex",
+    "url": "https://theedgemalaysia.com/node/829592",
+    "decision": "included",
+    "reason": "Kenanga note: RM180b 2027 awards, DC capacity 700MW to 500MW; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-1"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Kitacon to undertake RM82mil construction job in Sepang",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/kitacon-to-undertake-rm82mil-construction-job-in-sepang",
+    "decision": "included",
+    "reason": "RM82m; 64 factories plus infrastructure; 16 months; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-2"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "KUMPULAN KITACON BERHAD - Letter of award for main building works in Sepang (1:06pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11717732",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-2"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Geohan unit bags two new contracts valued at RM74.3mil",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/geohan-unit-bags-two-new-contracts-valued-at-rm743mil",
+    "decision": "included",
+    "reason": "RM60.3m ParkCity + RM14m Kimlun; order book RM542m; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-3"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "GEOHAN CORPORATION BERHAD - Acceptance of two letters of award (12:42pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11717720",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-3"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "SCIB JV secures five-month extension of Terengganu state roads maintenance contract",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/scib-jv-secures-five-month-extension-of-terengganu-state-roads-maintenance-contract",
+    "decision": "included",
+    "reason": "+RM11.5m; revised total about RM150m; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-4"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "SARAWAK CONSOLIDATED INDUSTRIES BERHAD - Supplemental agreement for Terengganu state roads maintenance (12:48pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11717721",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-con-4"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Magma Group to sell Impiana Hotel Ipoh to YTL Corp for RM42mil",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/magma-group-to-sell-impiana-hotel-ipoh-to-ytl-corp-for-rm42mil",
+    "decision": "included",
+    "reason": "200 rooms; RM32.26m to repay borrowings; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-hot-1"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "MAGMA GROUP BERHAD - Proposed disposal of Impiana Hotel Ipoh (5:37pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11717923",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-hot-1"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "IOI Properties could raise S$900m from proposed Singapore fund, says MARC",
+    "url": "https://www.edgeprop.my/content/1918755/ioi-properties-could-raise-s900m-proposed-singapore-fund-says-marc",
+    "decision": "included",
+    "reason": "S$900m for 40% of two Singapore offices; 1H2027; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-pd-1"
+  },
+  {
+    "source": "EdgeProp",
+    "publisher": "EdgeProp",
+    "title": "Residential property loan approvals fall 16% despite rise in applications",
+    "url": "https://www.edgeprop.my/content/1918753/residential-property-loan-approvals-fall-16-despite-rise-applications",
+    "decision": "included",
+    "reason": "RM15.16b approvals in October; applications +0.6%; body read",
+    "date": "2026-12-14",
+    "itemId": "2026-12-15-pd-2"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Earthquake in northwest China kills at least 62",
+    "url": "https://theedgemalaysia.com/node/829543",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Loke pledges salary and allowance to TAR UMT student loan fund",
+    "url": "https://theedgemalaysia.com/node/829584",
+    "decision": "excluded",
+    "reason": "education funding; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Akmal: Malaysia's energy supply to remain stable through 2027",
+    "url": "https://theedgemalaysia.com/node/829586",
+    "decision": "excluded",
+    "reason": "energy policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Meta's Instagram, Facebook, WhatsApp recover after outage",
+    "url": "https://theedgemalaysia.com/node/829587",
+    "decision": "excluded",
+    "reason": "foreign; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Court of Appeal sets aside RM366,062 damages awarded to former BNM manager",
+    "url": "https://theedgemalaysia.com/node/829610",
+    "decision": "excluded",
+    "reason": "legal; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Thai Airways appoints first woman CEO",
+    "url": "https://theedgemalaysia.com/node/829615",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "PETRONAS faces commercial test to revive Vietnam project after Exxon exit",
+    "url": "https://theedgemalaysia.com/node/829619",
+    "decision": "excluded",
+    "reason": "O&G; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Sarawak Energy's Sharbini likely to be Petros chairman",
+    "url": "https://theedgemalaysia.com/node/828853",
+    "decision": "excluded",
+    "reason": "energy appointments; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Higher Singapore VEP fees kick in Jan 1",
+    "url": "https://theedgemalaysia.com/node/829625",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Expanding its industrial expertise",
+    "url": "https://theedgemalaysia.com/node/828727",
+    "decision": "excluded",
+    "reason": "feature; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "The State of the Nation: ageing-related expenditure at 7.5% of GDP by 2050",
+    "url": "https://theedgemalaysia.com/node/828847",
+    "decision": "excluded",
+    "reason": "fiscal feature; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Coffee Break: An old problem in a new era",
+    "url": "https://theedgemalaysia.com/node/829552",
+    "decision": "excluded",
+    "reason": "column; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Anthropic CEO warns 'we don't know how' AI models work",
+    "url": "https://theedgemalaysia.com/node/829633",
+    "decision": "excluded",
+    "reason": "foreign AI; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Malaysian power sector now attractive following correction, says analyst",
+    "url": "https://theedgemalaysia.com/node/829637",
+    "decision": "excluded",
+    "reason": "utilities; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "FBM KLCI edges down 0.53% to 1,523.67 on Dec 14",
+    "url": "https://theedgemalaysia.com/node/829643",
+    "decision": "excluded",
+    "reason": "market close; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Brunei sovereign wealth fund to invest RM737 mil in Hibiscus Petroleum",
+    "url": "https://theedgemalaysia.com/node/829651",
+    "decision": "excluded",
+    "reason": "O&G; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Kuching's first hydrogen-powered rapid transit system to begin on-alignment testing",
+    "url": "https://theedgemalaysia.com/node/829696",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Google, Meta, TikTok commit to strengthening protection for underage users - Fahmi",
+    "url": "https://theedgemalaysia.com/node/829697",
+    "decision": "excluded",
+    "reason": "platform regulation; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "MOH targets completion of first Organ Transplantation Bill draft",
+    "url": "https://theedgemalaysia.com/node/829698",
+    "decision": "excluded",
+    "reason": "health; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Social media influencer among five more arrested in Sri Semantan gold scheme probe",
+    "url": "https://theedgemalaysia.com/node/829699",
+    "decision": "excluded",
+    "reason": "crime; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Wall St up as megacaps, chip stocks recoup losses",
+    "url": "https://theedgemalaysia.com/node/829702",
+    "decision": "excluded",
+    "reason": "markets wire; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Hibiscus Petroleum, MNRB, Affin Bank, ITMAX, MISC, IOI Properties, Magma, Perdana Petroleum roundup",
+    "url": "https://theedgemalaysia.com/node/829705",
+    "decision": "excluded",
+    "reason": "daily roundup; components itemised or logged individually",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Fed's Musalem says 'a few' more rate hikes needed",
+    "url": "https://theedgemalaysia.com/node/829706",
+    "decision": "excluded",
+    "reason": "foreign macro; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Eisenkot orders Oct 7 probe",
+    "url": "https://theedgemalaysia.com/node/829707",
+    "decision": "excluded",
+    "reason": "foreign; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "ECB endorses De Cos to take over from Lagarde",
+    "url": "https://theedgemalaysia.com/node/829708",
+    "decision": "excluded",
+    "reason": "foreign macro; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Stellantis to idle North American plants",
+    "url": "https://theedgemalaysia.com/node/829709",
+    "decision": "excluded",
+    "reason": "foreign auto; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Gig workers in TVET training may receive lost-income compensation",
+    "url": "https://theedgemalaysia.com/node/829710",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Khee San to exit PN17 status on Dec 15",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/khee-san-to-exit-pn17-status-on-dec-15",
+    "decision": "excluded",
+    "reason": "confectionery; out of sector scope, logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Landmarks gets until June 3, 2027 to submit PN17 regularisation plan",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/landmarks-gets-until-june-3-2027-to-submit-pn17-regularisation-plan",
+    "decision": "excluded",
+    "reason": "PN17 extension with delisting risk; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "CPE Technology to acquire 90 machines for RM26.64mil",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/cpe-technology-to-acquire-90-machines-for-rm2664mil",
+    "decision": "excluded",
+    "reason": "precision engineering capex; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "MARC Ratings affirms AAIS rating on IOI Properties unit's RM3bil sukuk programme",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/marc-ratings-affirms-aais-rating-on-ioi-properties-units-rm3bil-sukuk-programme",
+    "decision": "excluded",
+    "reason": "rating action; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Malaysia interbank rate hits decade high as liquidity tightens",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/malaysia-interbank-rate-hits-decade-high-as-liquidity-tightens",
+    "decision": "excluded",
+    "reason": "money market; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Offshore funds exit Bursa Malaysia to tune of RM631.5mil net",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net",
+    "decision": "excluded",
+    "reason": "fund flows; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "El Nino threatens global agriculture, food prices and supply chains in 2027",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/el-nio-threatens-global-agriculture-food-prices-and-supply-chains-in-2027",
+    "decision": "excluded",
+    "reason": "plantation-adjacent macro; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Hibiscus Petroleum secures RM737mil strategic investment from BIA subsidiary",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/hibiscus-petroleum-secures-rm737mil-strategic-investment-from-bia-subsidiary",
+    "decision": "excluded",
+    "reason": "O&G; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "BNM unable to consider applications for MNRB's RM1.64bil takaful divestment",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/bnm-unable-to-consider-applications-for-mnrbs-rm164bil-takaful-divestment",
+    "decision": "excluded",
+    "reason": "insurance; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Affin Bank proposes RM269.93mil private placement",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/affin-bank-proposes-rm26993mil-private-placement-ikhlas-capital-to-emerge-as-strategic-investor",
+    "decision": "excluded",
+    "reason": "banking; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "AuMAS reports RM24.36mil unpaid gold, silver dore bar sale",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/aumas-reports-rm2436mil-unpaid-gold-silver-dore-bar-sale",
+    "decision": "excluded",
+    "reason": "gold trading; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Elridge Energy inks MoU for activated carbon supply to China",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/elridge-energy-inks-mou-for-proposed-supply-of-activated-carbon-to-china",
+    "decision": "excluded",
+    "reason": "biomass MoU; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "MISC secures long-term charters for two LNG dual-fuel VLCCs",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/misc-secures-long-term-charters-for-two-lng-dual-fuel-vlccs",
+    "decision": "excluded",
+    "reason": "shipping; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Malaysia Airports upgrades passenger facilities at KLIA",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/malaysia-airports-upgrades-passenger-facilities-improves-accessibility-at-klia",
+    "decision": "excluded",
+    "reason": "airports; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Selling pressure keeps FBM KLCI in the red for 10th straight day",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/selling-pressure-keeps-fbm-klci-in-the-red-for-10th-straight-day",
+    "decision": "excluded",
+    "reason": "market close; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "VentureTECH, Teraju to collaborate in boosting bumiputera business growth",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/venturetech-teraju-to-collaborate-in-boosting-bumiputera-business-growth",
+    "decision": "excluded",
+    "reason": "VC collaboration; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Kuching's first hydrogen-powered ART vehicle begins on-site testing",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/kuchings-first-hydrogen-powered-art-vehicle-begins-on-site-testing",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Why retailers of every size are selling on GrabMart and GrabMall",
+    "url": "https://www.thestar.com.my/starpicks/2026/12/14/why-retailers-of-every-size-are-selling-on-grabmart-and-grabmall",
+    "decision": "excluded",
+    "reason": "sponsored content; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Cyber-security expert calls for greater transparency on attacks affecting public sector",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "cyber policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Tight margins, IT gaps leave SMEs vulnerable to cyberattacks",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "cyber/SME; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Post-quantum cryptography no silver bullet against cyber threats",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "cyber analysis; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Public hospitals to be fully digitalised by 2030",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "health ICT; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Govt to audit gig platforms' algorithms, set minimum pay rates",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "labour/platform policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Gig workers' action council to be formed",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "labour policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Ageing population opens new markets for Bumiputera firms",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "demographics; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "NST Leader: Malaysia's war on plastic needs more than ambitious targets",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "leader; excluded",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST",
+    "title": "Qatar tells Asian, European buyers LNG flows will increase in 2027",
+    "url": "https://www.nst.com.my/feed",
+    "decision": "excluded",
+    "reason": "energy; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "From survival to scale: SMEs eye growth in 2027",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "SME outlook; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Bursa Malaysia falls for 10th straight session ahead of FBM KLCI's expansion to 50",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "market structure; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Anwar urges Putrajaya, states to cut red tape in tackling water management woes",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "water policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Not just made here: Putrajaya wants more Malaysian-owned brands, patents",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "industrial policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Akmal Nasrullah: Govt assures stable energy supply through 2027",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "energy policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Singapore to hike foreign vehicle permit fees",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Where do banknotes go to 'die'?",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "feature; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "ECRL a lifeline for struggling duty-free traders in Kelantan",
+    "url": "https://www.malaymail.com/feed/rss/malaysia",
+    "decision": "excluded",
+    "reason": "transport/trade; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Khee San bebas daripada status PN17 berkuat kuasa esok",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "confectionery; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Landmarks diberi tempoh sehingga 3 Jun 2027 untuk kemuka pelan regularisasi",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "PN17 extension; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "MISC dapat kontrak sewa jangka panjang daripada syarikat minyak terkemuka Eropah",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "shipping; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Affin Bank sasar RM269.93 juta daripada penempatan persendirian",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "banking; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Anak syarikat Agensi Pelaburan Brunei labur RM737.43 juta dalam Hibiscus Petroleum",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "O&G; out of scope",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "2026 tahun pembeli hartanah lebih memilih, berhati-hati",
+    "url": "https://www.bharian.com.my/feed",
+    "decision": "excluded",
+    "reason": "property market commentary; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Putus harga lantai e-panggilan, p-panggilan sebelum April 2027",
+    "url": "https://www.freemalaysiatoday.com/feed/",
+    "decision": "excluded",
+    "reason": "labour/platform policy; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Terengganu govt to provide free bus service at ECRL station",
+    "url": "https://www.freemalaysiatoday.com/feed/",
+    "decision": "excluded",
+    "reason": "transport; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "AKSB nafi tiada bekalan air di Stesen ECRL Kota Bharu",
+    "url": "https://www.freemalaysiatoday.com/feed/",
+    "decision": "excluded",
+    "reason": "transport/utility; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Digital talent demand extends beyond tech sector",
+    "url": "https://thesun.my/feed/",
+    "decision": "excluded",
+    "reason": "ICT talent; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "VentureTECH and Teraju collaborate to groom investment-ready Bumiputera companies",
+    "url": "https://thesun.my/feed/",
+    "decision": "excluded",
+    "reason": "VC collaboration; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "AI in healthcare: Access must come with understanding",
+    "url": "https://thesun.my/feed/",
+    "decision": "excluded",
+    "reason": "health ICT feature; logged",
+    "date": "2026-12-14"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "TNGlobal - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 403 at 07:20 and 07:22; unchecked today",
+    "date": "2026-12-15"
+  },
+  {
+    "source": "The Malaysian Reserve",
+    "publisher": "The Malaysian Reserve",
+    "title": "The Malaysian Reserve - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "Cloudflare bot-wall terminal; no bypass attempted",
+    "date": "2026-12-15"
+  },
+  {
+    "source": "Bernama",
+    "publisher": "Bernama",
+    "title": "Bernama - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404 (one earlier attempt returned no connection)",
+    "date": "2026-12-15"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Malaysiakini - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "feed 404",
+    "date": "2026-12-15"
+  },
+  {
+    "source": "KiniBiz",
+    "publisher": "KiniBiz",
+    "title": "KiniBiz - access check",
+    "url": "",
+    "decision": "excluded",
+    "reason": "stale since Sep 2026",
+    "date": "2026-12-15"
+  }
+]
