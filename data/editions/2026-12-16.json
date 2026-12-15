@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-16",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-16T07:20:45+08:00",
+    "2026-12-16T07:21:33+08:00",
+    "2026-12-16T07:21:59+08:00",
+    "2026-12-16T07:22:31+08:00",
+    "2026-12-16T07:22:52+08:00"
+  ],
+  "publishedAt": "2026-12-16T07:38:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Gamuda's first-quarter net profit rose 20% to RM257.3 million as its construction order book hit a record RM65 billion, with domestic construction revenue up 81%",
+      "soWhat": "Record backlog and a 44% jump in engineering and construction revenue put Gamuda at the front of the domestic infrastructure cycle even as its property division's profit halved.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-16-con-1"
+      ]
+    },
+    {
+      "headline": "Chin Hin's Kayangan Kemas won a RM247 million contract to build a 156-bed, 11-storey hospital in Cyberjaya for Avisena East",
+      "soWhat": "Healthcare construction is becoming a reliable second leg for contractors exposed to a cooling data-centre pipeline, and for Chin Hin it adds scale to the building arm that is already suing Exyte over the Intel Pelican job.",
+      "sectorKeys": [
+        "construction",
+        "buildingMaterialsIbs"
+      ],
+      "itemIds": [
+        "2026-12-16-con-2"
+      ]
+    },
+    {
+      "headline": "SNS Network's third-quarter net profit jumped 148.5% to RM25.1 million on revenue of RM1.1 billion as ICT product sales surged",
+      "soWhat": "ICT hardware demand is running well ahead of the broader tech sentiment: a 189% revenue increase in one quarter shows enterprise and consumer refresh cycles are live even while chip stocks sell off.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-16-ai-1"
+      ]
+    },
+    {
+      "headline": "Scientex now targets 50,000 more affordable homes in seven years, doubling its annual pace, after its first-quarter net profit slipped 8.7% to RM130.45 million",
+      "soWhat": "A developer raising volume targets while quarterly profit falls is a margin bet on affordable housing; watch whether the 7,000-units-a-year pace holds if property revenue keeps sliding.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-16-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "ICT hardware demand surges at SNS Network; Zetrix confirms the Dec 22 hearing",
+      "items": [
+        {
+          "id": "2026-12-16-ai-1",
+          "headline": "SNS Network's 3Q net profit jumps 148.5% to RM25.1 million as revenue triples to RM1.1 billion on ICT product sales",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-15",
+          "detail": "SNS Network Technology Bhd's net profit surged 148.5% to RM25.1 million in the third quarter of its financial year ending January 2027, from RM10.1 million a year earlier. It attributed the gain to higher gross profit from its commercial channel, partly offset by higher general and administrative expenses, mainly legal costs incurred in relation to the drawdown of trade facilities during the quarter. Revenue rose 189% to RM1.1 billion from RM385 million, driven primarily by higher sales of information and communications technology products across its commercial, online store and physical store channels, supported by stronger consumer demand (Bursa filing, 5:14pm Dec 15).",
+          "soWhat": "A 189% revenue jump with profit up 148.5% says margin is not keeping pace with volume; the legal costs around trade facilities are also worth watching as working capital scales with the sales.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/16/sns-network-3q-profit-jumps-to-rm251mil",
+              "title": "SNS Network 3Q profit jumps to RM25.1mil",
+              "date": "2026-12-15"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718313",
+              "title": "SNS NETWORK TECHNOLOGY BERHAD - Quarterly results for the period ended 31 Oct 2026 (5:14pm filing)",
+              "date": "2026-12-15"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-16-ai-2",
+          "headline": "Zetrix AI confirms the High Court has fixed Dec 22 for the hearing of Bursa's legal action against the company",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-15",
+          "detail": "Zetrix AI Bhd said the hearing in relation to Bursa Malaysia Securities Bhd's legal action against the company has been fixed for Dec 22, 2026, referring to its announcement of Dec 8 on Bursa's media release about commencing the action. The company said it will make further announcements on any material developments in the legal proceedings (Bursa filing, 7:12pm Dec 15).",
+          "soWhat": "The company itself has now confirmed the date, which removes any doubt about the next event in the chain; the outstanding RM105.2 million in dividends and the Macquarie injunction outcome remain the two open items.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718607",
+              "title": "ZETRIX AI BERHAD - Bursa Malaysia Securities commences legal action against the company (7:12pm filing)",
+              "date": "2026-12-15"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Gamuda's record order book; Chin Hin's RM247 million hospital win",
+      "items": [
+        {
+          "id": "2026-12-16-con-1",
+          "headline": "Gamuda's 1Q net profit rises 20% to RM257.3 million as its construction order book reaches a record RM65 billion",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-15",
+          "detail": "Gamuda Bhd posted net profit of RM257.3 million for the first quarter ended Oct 31, 2026, up almost 20% from RM215.1 million a year earlier, driven by its construction segment as the group's order book reached a record RM65 billion. Revenue rose 39% to RM5.35 billion from RM3.84 billion. Engineering and construction revenue rose 44% to RM4.39 billion including joint ventures, with net profit up 45% to RM225.56 million; domestic construction revenue surged 81% to RM2.28 billion while overseas construction revenue rose 18% to RM2.11 billion. Property division headline revenue rose 21% to RM1.04 billion including joint ventures, but net profit fell 47% to RM31.76 million, partly due to delays in obtaining regulatory approval. Gamuda declared an interim dividend of five sen per share, unchanged, with a dividend reinvestment option (Bursa filing, 5:06pm Dec 15).",
+          "soWhat": "The mix is the story: construction is carrying the group with domestic work nearly doubling, while property profit halved on approval delays; the record backlog gives visibility but also execution risk on labour and materials.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829838",
+              "title": "Gamuda's 1Q net profit rises 20% as construction order book hits record high",
+              "date": "2026-12-15"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718285",
+              "title": "GAMUDA BERHAD - Quarterly results for the period ended 31 Oct 2026 (5:06pm filing)",
+              "date": "2026-12-15"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-16-con-2",
+          "headline": "Chin Hin's Kayangan Kemas wins a RM247 million contract to build a 156-bed hospital in Cyberjaya",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-15",
+          "detail": "Chin Hin Group Bhd has accepted a letter of award from Avisena East Sdn Bhd to construct an 11-storey, 156-bed hospital in Cyberjaya, Selangor, worth RM247 million. The award was secured through subsidiary Kayangan Kemas Sdn Bhd, the same unit that filed a RM102.7 million adjudication claim against Exyte Malaysia earlier this month over the Intel Pelican subcontract. Chin Hin said the award is subject to normal construction-related risks including material price fluctuations, expects those risks to be mitigated by KKSB's experience, and said the award will not affect share capital or substantial shareholdings and is not expected to have any immediate material effect on earnings per share, net assets per share or gearing (Bursa filing, 5:14pm Dec 15).",
+          "soWhat": "A RM247 million hospital is roughly double the size of the claim it is pursuing against Exyte, so delivery execution matters more than the order-book headline; note the company's own guidance that near-term earnings impact is not material.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/16/chin-hin-bags-rm247mil-hospital-job",
+              "title": "Chin Hin bags RM247mil hospital job",
+              "date": "2026-12-15"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718312",
+              "title": "CHIN HIN GROUP BERHAD - Acceptance of letter of award for Cyberjaya hospital (5:14pm filing)",
+              "date": "2026-12-15"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "chinhin"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Scientex doubles its affordable-housing pace; AHTV breaks ground",
+      "items": [
+        {
+          "id": "2026-12-16-pd-1",
+          "headline": "Scientex targets 50,000 more affordable homes in seven years, lifting its run rate to about 7,000 units a year, as 1Q net profit falls 8.7%",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-12-15",
+          "detail": "Scientex Bhd is targeting its next 50,000 affordable homes over the next seven years after reaching the same target two years ahead of its 2028 schedule, planning about 7,000 residential units a year against a previous target of 3,300 units. Executive director on corporate planning Jesselyn Chang Siew Sian said the pace is manageable, noting the group sold more than that in the last financial year, when it launched about 8,300 units against 7,200 the year before. Separately, Scientex's first-quarter net profit fell to RM130.45 million from RM142.91 million a year earlier despite slightly higher revenue of RM1.17 billion, as packaging revenue rose 5.4% to RM662.5 million but operating profit fell to RM41.3 million from RM46.3 million on softer demand and competition, while property revenue fell 4.6% to RM502.6 million.",
+          "soWhat": "Volume targets are going up while both divisions' margins come under pressure; the affordable segment's pricing power, not the unit count, decides whether the new pace adds value.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829826",
+              "title": "Scientex eyes 100,000 affordable homes by 2033 after hitting halfway mark two years early",
+              "date": "2026-12-15"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/16/scientex-net-profit-at-rm13045mil-in-1q27",
+              "title": "Scientex net profit at RM130.45mil in 1Q27",
+              "date": "2026-12-15"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-16-pd-2",
+          "headline": "Automotive Hi-Tech Valley breaks ground on its first phase, with 133.55 hectares of Proton-owned land split into three zones",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-15",
+          "detail": "The Automotive Hi-Tech Valley in Tanjong Malim held its first official groundbreaking, advancing plans to make the town a regional hub for automotive manufacturing, technology and supply-chain activity. AHTV Alliance Sdn Bhd chairman Tan Sri Syed Faisal Syed Albar, who is also Proton chairman, said the current phase covers 133.55 hectares owned by Perusahaan Otomobil Nasional Sdn Bhd, divided into three development zones of 35.2 hectares, 35.6 hectares and 62.7 hectares. Zone One comprises 87 acres (35.2 hectares) for ready-built factories targeted at investors.",
+          "soWhat": "The industrial park is Proton's bet on clustering the EV supply chain in Perak; ready-built factories in Zone One are the earliest indicator of whether tier-one suppliers commit.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/16/ahtv-breaks-ground-on-first-development-phase",
+              "title": "AHTV breaks ground on first development phase",
+              "date": "2026-12-15"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No standalone IBS item; Chin Hin's hospital award is itemised under construction",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "2 items: SNS Network's 3Q results (The Star + filing) and Zetrix AI's confirmation of the Dec 22 hearing (filing). Logged: the government saying contingency plans are in place if foreign tech firms cut access (Malay Mail); the cost of AI adoption going beyond software subscriptions (The Sun); Binastra's Forbes listing (The Sun); the Alibaba executive linked to an alleged Nvidia smuggler (The Edge, Bloomberg); Microsoft's French data-centre legal challenges over power and water (Malay Mail, foreign); Trump rejecting global AI oversight at the G20 (FMT, foreign).",
+    "construction": "2 items: Gamuda's 1Q results and record RM65bn order book (The Edge + filing) and Chin Hin's RM247m Cyberjaya hospital award (The Star + filing). Logged: Binastra's Forbes recognition; Bintai Kinden's executive chairman redesignation; the proposed RM20m micro-tunnel for Kampung Melayu Subang flood mitigation (NST); Sarawak's big-projects delivery gap (Malay Mail).",
+    "propertyDevelopment": "2 items: Scientex's affordable-homes target with its 1Q results (The Edge + The Star) and AHTV's first groundbreaking (The Star). Logged: Salutica dropping its property diversification plan (EdgeProp); Lion Group Property's Bangi launch and Scientex's township take-up (EdgeProp, developer-supplied); IOI's MY Value Up plan on track (NST).",
+    "propertyInvestment": "Checked: EdgeProp, The Star, The Edge and the full Bursa capture. No verified in-window retail-property news. Savills' report on office tenants seeking flexible leases is office, outside the retail-only scope; logged.",
+    "plantation": "Checked: feeds, portals and the full Bursa capture. No verified in-window plantation news. CB Industrial Product's RM1.35-a-share management buyout is palm-oil milling equipment and engineering, logged as a corporate action outside the sector scope.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. Logged: the 2045 ageing blueprint and the pilot to tap senior talent in oil and gas (Malay Mail); EPF urging Malaysians working in Singapore to build retirement savings (Berita Harian, The Star); more than eight in 10 workers in jobs that do not match their qualifications (Malay Mail).",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. Southern Cable filed an EPF shareholding change (5:27pm); Master Tec had none. Supercomnet's medical cable demand story (The Star) is a different, non-watchlist company. No sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. OKA had no filings; Chin Hin's buy-back (5:54pm) was routine. The RM675m annual low-carbon steel demand study (The Edge) and the steel-ownership analysis (The Star) are steel, outside the IBS/wall-panel scope; logged.",
+    "hotels": "Checked: feeds, portals and the full Bursa capture. YTL's purchase of Impiana Hotel Ipoh (EdgeProp) is the same transaction itemised on 15 Dec; logged as a duplicate, not re-itemised."
+  },
+  "generalCoverage": [
+    "Edition window: from the 15 Dec edition's verified cutoff (07:22:50 MYT 15 Dec) to 07:22:52 MYT 16 Dec (final recheck: all seven working feeds re-fetched 07:22:51-07:22:52; one new item, a police appeal, out of scope).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage and section listings were resolved by created epoch (45 nodes, 31 in window) with bodies read for the three cited nodes; The Star's business listing was read in the browser with four bodies read via curl; EdgeProp's listing yielded eight new rows, all launches, duplicates or out-of-scope items; the full 15 Dec Bursa announcement list (600 rows via the KLSE Screener mirror) was loaded to exhaustion and filtered, with four filings itemised. There were no 16 Dec filings at the 07:22 check.",
+    "Access gaps this run: TNGlobal returned 403 at both the 07:20 fetch and the 07:22 recheck, so TNGlobal is unchecked today; the Bernama feed returned no connection on the first attempt and 404 on the second; the Malaysiakini feed returned 404; The Malaysian Reserve remains Cloudflare-terminal; KiniBiz remains stale.",
+    "Zetrix watch: the company confirmed in a 7:12pm filing on 15 Dec that the hearing is fixed for Dec 22; the Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Chin Hin Group Berhad (chinhin) - RM247m Cyberjaya hospital contract through Kayangan Kemas (con-2). Confirmed as Chin Hin Group Berhad (5273), not CHGP.",
+    "Routine watchlist filings, logged: Chin Hin share buy-back (5:54pm); Pesona Metro share buy-back (5:44pm); Southern Cable substantial shareholder change involving the EPF (5:27pm).",
+    "No filings from OKA, Master Tec, Crest Builder, Tuju Setia, GDB, TCS, Inta Bina, Nestcon or Kumpulan Kitacon in the 600-row capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): hearing confirmed for Dec 22; itemised as ai-2."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Star",
+      "scanned": 40,
+      "used": 4,
+      "status": "checked",
+      "note": "business listing read in browser; Chin Hin, SNS, AHTV and Scientex bodies read via curl",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 600,
+      "used": 4,
+      "status": "checked",
+      "note": "full 15 Dec list loaded to exhaustion via KLSE Screener mirror; SNS, Zetrix, Gamuda and Chin Hin filings itemised; no 16 Dec filings at 07:22",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 45,
+      "used": 2,
+      "status": "checked",
+      "note": "listing resolved by created epoch (45 nodes, 31 in window); Gamuda, Scientex and CBIP bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 8,
+      "used": 0,
+      "status": "checked",
+      "note": "eight new rows, all launches, duplicates or out-of-scope items (Impiana Ipoh duplicate, office leases, Salutica)",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; AHTV rail hub, IOI MY Value Up, SNS and Chin Hin corroborations logged",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "money + malaysia feeds triaged; foreign-tech contingency plans, ageing blueprint and labour data logged",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Gamuda Engineering, Chin Hin hospital and EPF Singapore items logged",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; EU rules on AI-driven dismissals and UK order to Meta logged",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; AI adoption cost piece and Binastra Forbes listing logged",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:20 and 07:22; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "Cloudflare bot-wall terminal; no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
