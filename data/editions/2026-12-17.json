@@ -323,7 +323,7 @@
     {
       "source": "The Edge",
       "scanned": 100,
-      "used": 5,
+      "used": 7,
       "status": "checked",
       "note": "homepage nodes resolved by created epoch (100 nodes, 44 in window); bodies read for WTK, companies roundup, Miti, Pentamaster and ECRL",
       "publishers": [
