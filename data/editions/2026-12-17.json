@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-17",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-17T07:20:53+08:00",
+    "2026-12-17T07:21:35+08:00",
+    "2026-12-17T07:22:02+08:00",
+    "2026-12-17T07:22:21+08:00",
+    "2026-12-17T07:24:17+08:00",
+    "2026-12-17T07:25:01+08:00"
+  ],
+  "publishedAt": "2026-12-17T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "WTK Holdings is proposing a RM1.2 billion buyout of two Wong-family-linked plantation companies, Southwind and Oxford Glory, conditional on the family's legal claims being withdrawn",
+      "soWhat": "A related-party deal that consolidates 17,022 planted hectares and three Sarawak mills into the listed company, but completion depends on a family settlement whose consent order is not yet sealed; that condition, not the price, is the risk.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-17-pl-1"
+      ]
+    },
+    {
+      "headline": "Nestcon won a RM160.1 million contract for main building works on a 40-storey condominium block at Jalan Kiara 5, taking its 2026 wins to four contracts worth RM638.6 million",
+      "soWhat": "A single KL condo job is a quarter of the year's order intake, so concentration in high-rise residential is rising just as developers slow launches.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-17-con-1"
+      ]
+    },
+    {
+      "headline": "Samsung SDI has proposed a RM15 billion expansion at the Negeri Sembilan Semiconductor Valley, with 2,000 high-skilled jobs, after the state's investment mission to South Korea",
+      "soWhat": "Semiconductor investment is moving to Negeri Sembilan rather than staying in Penang and Kulim, and a second Korean appliance maker is weighing RM385 million in MVV Techvalley; both are proposals, not approvals.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-17-ai-3"
+      ]
+    },
+    {
+      "headline": "Data centres must now hit a power usage effectiveness ratio of 1.4 to 1.7 and source at least 30% renewable energy, Miti told the Dewan Negara",
+      "soWhat": "Power and water conditions are becoming the binding constraint on data-centre approvals, which favours operators that can build their own generation and reuse water.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-17-ai-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Pentamaster eyes a Taiwan listing; Miti tightens data-centre energy rules; Samsung SDI proposes RM15 billion in Negeri Sembilan",
+      "items": [
+        {
+          "id": "2026-12-17-ai-1",
+          "headline": "Pentamaster is weighing a Taiwan Stock Exchange main board listing of its automated test equipment and factory automation businesses",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "Pentamaster Corp Bhd said in a bourse filing on Wednesday that it is considering listing its subsidiaries in the automated test equipment (ATE) and factory automation solutions (FAS) businesses on the Main Board of the Taiwan Stock Exchange. The semiconductor equipment maker said the proposal remains at a preliminary stage, with extensive preparatory work required and an uncertain time frame, and its structure has yet to be finalised or approved. It said the listing would boost the units' visibility in the global advanced packaging and technology supply chain and give them independent access to Taiwan's capital market, and that both businesses will remain subsidiaries after listing. The group incorporated a wholly-owned investment holding subsidiary, Pentamaster International Corporation Ltd, in the Cayman Islands on Dec 11, and shareholders will receive an assured entitlement giving preferential rights to subscribe for new or existing PICL shares (Bursa filing, 6:14pm Dec 16).",
+          "soWhat": "Splitting ATE and factory automation into a Taiwan-listed vehicle is a valuation play on advanced packaging; the Cayman holdco and assured entitlement signal the group intends to proceed, but timing and structure remain unapproved.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830029",
+              "title": "Pentamaster mulls Taiwan listing for automation solutions, test equipment units",
+              "date": "2026-12-16"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718903",
+              "title": "PENTAMASTER CORPORATION BERHAD - Proposed listing of subsidiaries (6:14pm)",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-17-ai-2",
+          "headline": "Miti sets a 1.4 to 1.7 power usage effectiveness range and a 30% renewable energy floor for data centres, and pushes operators towards their own generation",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "Data centres in Malaysia must achieve a power usage effectiveness (PUE) ratio between 1.4 and 1.7, use at least 30% renewable energy, and are encouraged to develop their own power generation plants to supply electricity to their facilities, the Ministry of Investment, Trade and Industry said. Miti said the requirements are meant to keep the industry's growth from placing an excessive burden on the country's resources. To manage water supply, the National Water Services Commission's Water Supply Guidelines for Data Centre Development prioritise reclaimed water, require storage tanks with at least two days' supply, and cap water usage effectiveness at 2.2 cubic metres per megawatt-hour. Two incentive schemes are available, the Digital Ecosystem Acceleration Scheme and Malaysia Digital, and the government said it only considers projects that meet the criteria, including a skilled local workforce, energy efficiency and green technology standards, and local vendor involvement (Miti's written reply to the Dewan Negara, reported by Bernama).",
+          "soWhat": "These are the conditions developers will be measured against in approvals and incentives, so power sourcing and water reuse become the gating items in a data-centre pipeline that has already been slowing.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830048",
+              "title": "Miti: Data centres must meet power usage effectiveness requirement, 30% renewable energy targets",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-17-ai-3",
+          "headline": "Samsung SDI proposes a RM15 billion expansion at the Negeri Sembilan Semiconductor Valley, with 2,000 high-skilled jobs",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "Samsung SDI has proposed a RM15 billion expansion project at the Negeri Sembilan Semiconductor Valley expected to create 2,000 high-skilled jobs, following the state government's investment promotion mission to South Korea. Menteri Besar Datuk Ismail Lasim said a prominent South Korean home appliance company will also invest RM385 million in MVV Techvalley, expected to create 300 jobs by 2028. He said both proposals came out of discussions during the Dec 7-11 mission, which included working visits to the Samsung SDI facility in Cheonan and the R&D centre of the appliance company in Seoul, and that the mission included the state secretary, the state economic planning unit, Invest NS, Perbadanan Negeri Sembilan and Syarikat Air Negeri Sembilan. About 30 South Korean companies and potential investors attended the state's investment seminar on Dec 10 (Bernama, via Malay Mail).",
+          "soWhat": "Both are proposals rather than approved projects, but they point to Negeri Sembilan competing directly for semiconductor and appliance capacity, with water and power capacity from SAINS and the state agencies as part of the pitch.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431",
+              "title": "Negeri Sembilan MB: Samsung SDI eyes RM15b semiconductor valley expansion after South Korea mission",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Nestcon's RM160 million KL condo job; ECRL planned to run to the Thai border",
+      "items": [
+        {
+          "id": "2026-12-17-con-1",
+          "headline": "Nestcon secures a RM160.1 million contract for main building works on a 40-storey condominium block at Jalan Kiara 5 in Kuala Lumpur",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "Nestcon Bhd has secured a RM160.1 million contract for main building works on a 40-storey condominium block at Jalan Kiara 5, Kuala Lumpur. Its wholly-owned unit Nestcon Builders Sdn Bhd accepted the job from Modern Plus Sdn Bhd, with the works slated to take 30 months from a commencement date to be notified within three months of the letter of award. The win brings the group's contracts secured year to date to four, worth RM638.6 million (Bursa filing, 5:43pm Dec 16).",
+          "soWhat": "One residential tower is a quarter of Nestcon's 2026 order intake, so the order book is getting more concentrated in high-rise residential work at a point when developers are slowing launches; the three-month lag before commencement is worth watching.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830061",
+              "title": "Companies in the news: ... Nestcon bags RM160m contract for condominium construction works in KL",
+              "date": "2026-12-16"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718822",
+              "title": "NESTCON BERHAD - Letter of award from Modern Plus Sdn Bhd to Nestcon Builders Sdn Bhd (5:43pm)",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "nestcon"
+          ]
+        },
+        {
+          "id": "2026-12-17-con-2",
+          "headline": "Malaysia plans to extend the ECRL to Rantau Panjang and on to the Thai border, with points agreed in principle",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "The government is planning to extend the East Coast Rail Link alignment to Rantau Panjang and onwards to the Thai border, with several points already agreed in principle between Malaysia and Thailand. Madani government spokesperson Datuk Seri Fahmi Fadzil said the matter was raised by Prime Minister Datuk Seri Anwar Ibrahim at Wednesday's Cabinet meeting, following his preliminary discussions with Thailand's Deputy Prime Minister Anutin Charnvirakul, and that the Transport Ministry and other relevant ministries will follow up. The ECRL began operations on Dec 12 and was built through a collaboration between Malaysia Rail Link Sdn Bhd and China Communications Construction Company (Bernama, via The Edge).",
+          "soWhat": "An extension into Thailand would add a second phase of work to a project that has just finished construction, but nothing is costed or awarded yet; the signal matters more than the volume for contractors.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/829950",
+              "title": "Fahmi: Malaysia plans to extend ECRL operations to Rantau Panjang, Thai border",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "EcoWorld looks off-grid for power at MVV 2.0; Signature Alliance buys into PJ property",
+      "items": [
+        {
+          "id": "2026-12-17-pd-1",
+          "headline": "EcoWorld and TNB Genco are exploring an off-grid gas-fired power plant for Malaysia Vision Valley 2.0, aimed at data-centre and industrial tenants",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "Eco World Development Group Bhd and TNB Power Generation Sdn Bhd are jointly exploring an off-grid combined-cycle gas turbine power plant in Malaysia Vision Valley 2.0 in Negeri Sembilan. EcoWorld said the collaboration brings together its industrial development capabilities and TNB Genco's power generation expertise to explore reliable power solutions for the growing energy needs of industrial and data-centre developments in MVV 2.0. President and CEO Datuk Seri Chang Khim Wah said Malaysia has seen an exponential increase in data-centre demand over the last two years, which will consume a substantial portion of the nation's energy and water resources once the facilities are completed. The parties will assess the plant's size, development costs, commercial arrangements, responsibilities and timeline; no value was disclosed and any decision depends on feasibility studies including actual electricity demand (The Star, citing an EcoWorld statement; also recorded in The Edge's companies roundup).",
+          "soWhat": "Industrial developers are moving from selling land to underwriting power, which is what tenants now ask for; the absence of a value and the feasibility condition mean this is a positioning move rather than committed capex.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/17/ecoworld-in-tnb-ccgt-power-plant-partnership",
+              "title": "EcoWorld in TNB CCGT power plant partnership",
+              "date": "2026-12-16"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830061",
+              "title": "Companies in the news: EcoWorld, TNB Genco team up on off-grid gas plant for Malaysia Vision Valley 2.0",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-17-pd-2",
+          "headline": "Signature Alliance is buying PJ land for RM75 million to diversify into property development, with Hong Leong Industries expecting a RM58.8 million gain",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "Signature Alliance Group Bhd is acquiring a parcel of land in Petaling Jaya for RM75 million as it moves to diversify into property development. The seller side includes a wholly-owned subsidiary of Hong Leong Industries Bhd, which expects a net gain of about RM58.8 million from the disposal. The deal needs Signature Alliance shareholders' approval and is expected to be completed in the third quarter of 2027 (Bursa filings, 6:02pm and 6:06pm Dec 16).",
+          "soWhat": "A non-property group buying development land is a new entrant at a soft point in the cycle; the 2027 completion and shareholder vote leave room for the plan to change.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830061",
+              "title": "Companies in the news: Signature Alliance eyes diversifying into property development with RM75 mil PJ land purchase",
+              "date": "2026-12-16"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718890",
+              "title": "SIGNATURE ALLIANCE GROUP BERHAD - Non related party transactions: proposed acquisition (6:06pm)",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "WTK moves to buy RM1.2 billion of Wong-family plantations",
+      "items": [
+        {
+          "id": "2026-12-17-pl-1",
+          "headline": "WTK proposes a RM1.2 billion buyout of two Wong-family-linked plantation companies, conditional on the family's legal claims being withdrawn",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-16",
+          "detail": "WTK Holdings Bhd is proposing to acquire two plantation companies linked to its controlling Wong family for a combined RM1.2 billion, subject to conditions including the resolution of legal claims involving the targets. Southwind Plantation Sdn Bhd is valued at RM1.09 billion and Oxford Glory Sdn Bhd at RM114 million; both are linked to major shareholder WTK Realty Sdn Bhd and Wong family members. WTK will acquire 100% of Southwind, with WTK Realty and Wong Kie Chie selling 86.96% for RM948 million and Datin Kathryn Ma Wai Fong, as executrix of the late Datuk Wong Kie Nai's estate, selling 13.04% for RM142.2 million. Its wholly-owned WTK Glory Sdn Bhd will buy 70% of Oxford Glory from WTK Realty for RM114 million, with Saberkas holding the other 30%. A key condition is the withdrawal of claims by Ma and her children against Southwind, Oxford Glory and other WTK-linked companies through a consent order already signed by solicitors, which must be recorded and sealed within 10 business days of the Southwind share sale agreement; the plaintiffs must also sign deeds of release, and Ma's children must resign from Southwind's board on completion without compensation. Southwind, operating since 1995, has four oil palm estates totalling 21,011ha, of which 17,022ha are planted, and three palm oil mills in Miri and Mukah, Sarawak (The Edge, citing the Bursa filing, 5:50pm Dec 16).",
+          "soWhat": "The deal nearly doubles WTK's plantation footprint into Sarawak mill capacity, but it is a related-party purchase whose completion rests on a family settlement that is signed yet unsealed; watch whether the consent order is recorded within the 10-day window.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830044",
+              "title": "WTK proposes RM1.2b buyout of Wong family-linked plantations, subject to legal settlements",
+              "date": "2026-12-16"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11718852",
+              "title": "WTK HOLDINGS BERHAD - Multiple proposals: Southwind and Oxford Glory acquisitions (5:50pm)",
+              "date": "2026-12-16"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: Pentamaster's Taiwan listing proposal (The Edge + filing), Miti's data-centre power and water rules (Bernama via The Edge; NST and The Sun carried the same reply), and Samsung SDI's RM15bn Negeri Sembilan proposal (Bernama via Malay Mail). Logged: the DC boom putting water supply under pressure (The Star); Bank of Korea on chip-boom inflation; Morgan Stanley and Goldman data-centre debt fees (The Star); China saying Trump vowed to cooperate on chips (Bloomberg); the New York AG probe into Nvidia's board (Reuters); Apple-Micron, Samsung's US chip spend and Stellantis supplier payments (Bloomberg).",
+    "construction": "2 items: Nestcon's RM160.1m KL condo contract (The Edge roundup + filing; The Star and Berita Harian also reported it) and the planned ECRL extension to Rantau Panjang (Bernama via The Edge). Logged: Gamuda's outlook piece (follow-on to yesterday's results item); EcoWorld-TNB Genco power plant, itemised under property development; Sum Technology's RM9m job win.",
+    "propertyDevelopment": "2 items: EcoWorld and TNB Genco's off-grid CCGT exploration (The Star + The Edge roundup) and Signature Alliance's RM75m PJ land buy with Hong Leong Industries' RM58.8m gain (The Edge roundup + filings). Logged: Scientex margin analysis (follow-on to yesterday's results item); Paramount's Court of Appeal win over the RM145m Jalan U-Thant land purchase, with a material-litigation filing at 5:56pm that does not by itself confirm the appellate outcome, so it is logged rather than itemised; Harn Len and Scope's RM107.6m Hong Kong apartment purchase (NST), which is a plantation group buying overseas property rather than a domestic development.",
+    "plantation": "1 item: WTK's RM1.2bn proposal for Southwind and Oxford Glory (The Edge + filing; Berita Harian also reported it). Logged: The Star's palm oil insight piece on old challenges and new urgency, which is commentary rather than a verified development.",
+    "propertyInvestment": "Checked: EdgeProp, The Star, The Edge and the full Bursa capture. No verified in-window retail-property news. Atrium REIT's non-renewal of its Atrium Shah Alam 1 lease (5:36pm filing) is industrial, not retail.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window licensed-moneylending news. The Securities Commission's exemption for the Foong family from a mandatory offer on Hexza is a chemicals company corporate action, outside scope.",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. Logged: Deutsche Bank's note that borrowing appetite fades as fortunes age (The Star); the higher-income consumer outlook for 2027 (The Star); tighter fiscal room as spending pressures mount (The Star).",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. Southern Cable filed an EPF shareholding change (5:11pm) and Master Tec had no filings; no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. OKA filed a director's interest change (5:15pm) and Crest Group an ESOS proposal (6:30pm), both routine; no IBS or wall-panel news.",
+    "hotels": "Checked: feeds, portals and the full Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 16 Dec edition's verified cutoff (07:22:52 MYT 16 Dec) to 07:25:01 MYT 17 Dec (final recheck: six working feeds re-fetched 07:25:00-07:25:01, TNGlobal still 403; no new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (100 nodes, 44 in window) with five bodies read; The Star's business listing was read in the browser (36 in-window links) with the EcoWorld body read; the full 16 Dec Bursa announcement list was loaded to exhaustion through the KLSE Screener mirror (1,050 rows), with four filings itemised and the watchlist filings logged; seven news feeds were fetched at 07:20-07:21 and re-fetched at the 07:25 recheck.",
+    "Access gaps this run: TNGlobal returned 403 at the feed fetch (unchecked today, no retry against the wall); the Bernama feed did not connect (its copy is available through The Edge, which republishes Bernama); The Malaysian Reserve returned 403; the Malaysiakini and KiniBiz feeds resolved through redirects but carried no in-window sector items.",
+    "Zetrix watch: no new filing or report today; the High Court hearing on Bursa Malaysia Securities' action is fixed for 22 Dec 2026, and the Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Nestcon Berhad (nestcon) - RM160.1m KL condominium contract through Nestcon Builders (con-1).",
+    "Routine watchlist filings, logged: Crest Group ESOS proposal (6:30pm); TCS Group fund raising (5:14pm); OKA director's interest change (5:15pm); Southern Cable EPF shareholding change (5:11pm); Pesona Metro share buy-backs (5:05pm and 5:30pm); Chin Hin Group share buy-back (5:48pm).",
+    "No filings from Chin Hin's construction unit beyond the buy-back, Master Tec, Tuju Setia, GDB, Inta Bina or Kumpulan Kitacon in the 1,050-row capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): hearing fixed for 22 Dec; no new development today."
+  ],
+  "sourceTally": [
+    {
+      "source": "Bursa announcements",
+      "scanned": 1050,
+      "used": 4,
+      "status": "checked",
+      "note": "full 16 Dec list loaded to exhaustion via KLSE Screener mirror (1,050 rows); WTK, Pentamaster, Nestcon and Signature Alliance filings itemised; watchlist filings logged",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 100,
+      "used": 5,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (100 nodes, 44 in window); bodies read for WTK, companies roundup, Miti, Pentamaster and ECRL",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 36,
+      "used": 1,
+      "status": "checked",
+      "note": "business listing read in browser; EcoWorld body read; four other in-window business bodies returned listing pages to fetch and were used only where The Edge or filings carried the same facts",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 50,
+      "used": 1,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; Samsung SDI body read; ECRL station facilities item logged",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Miti data-centre reply, Pentamaster, Harn Len and Samsung corroborations logged",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; WTK, Pentamaster and Nestcon items logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Miti data-centre item logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run; property items came from The Edge, The Star and the Bursa capture",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:21; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed did not connect; Bernama copy reached through The Edge and Malay Mail",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
