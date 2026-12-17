@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-18",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-18T07:20:41+08:00",
+    "2026-12-18T07:21:01+08:00",
+    "2026-12-18T07:21:19+08:00",
+    "2026-12-18T07:21:54+08:00",
+    "2026-12-18T07:23:02+08:00",
+    "2026-12-18T07:24:11+08:00"
+  ],
+  "publishedAt": "2026-12-18T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Binastra's third-quarter net profit rose 39% to a record RM51.13 million as revenue more than doubled to RM747.99 million on construction and data-centre work",
+      "soWhat": "Data-centre projects are now a named profit driver for a mid-cap contractor, which shows where the construction cycle's growth is coming from even as building awards slow elsewhere.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-18-con-1"
+      ]
+    },
+    {
+      "headline": "UWC's first-quarter net profit doubled to a record RM38.6 million on a 63.6% jump in revenue, with new cleanroom capacity planned at Batu Kawan",
+      "soWhat": "Front-end and back-end semiconductor equipment demand is strong enough to fund capacity expansion, which is a better signal for the Penang supply chain than the broader tech sell-off suggests.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-18-ai-2"
+      ]
+    },
+    {
+      "headline": "MARC Ratings expects Malaysia's data-centre capacity to pass 3GW by 2028, more than Singapore, Indonesia and Vietnam combined",
+      "soWhat": "The pipeline is still growing at 1.9GW over two years, which keeps power and water allocation the binding constraint and keeps contractors with DC exposure busy.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-18-ai-3"
+      ]
+    },
+    {
+      "headline": "The Public Accounts Committee will examine the Boustead Plantations disposal and decide whether to refer issues to the National Audit Department or the MACC",
+      "soWhat": "A parliamentary probe into a completed plantation asset sale raises governance risk for the sector, and the referral decision is the next visible step.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-18-pl-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "WTS launches an AI token factory; UWC's record quarter; data-centre capacity heads past 3GW",
+      "items": [
+        {
+          "id": "2026-12-18-ai-1",
+          "headline": "WTS Capital is launching an AI token factory in Malaysia with Dell partner Rafay Systems, billed as an alternative to renting GPUs",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-17",
+          "detail": "WTS Capital Bhd, formerly Systech Bhd, said its wholly-owned subsidiary Systech Digital Solutions Sdn Bhd is collaborating with Dell technology partner Rafay Systems to roll out an AI token factory in Malaysia. WTS said token factory offerings let customers consume AI models as needed and pay only for the tokens they consume, unlike GPU-as-a-service offerings that require renting AI infrastructure for months or years. Systech Digital will use the Rafay Platform, including Rafay Token Factory, as the software that turns its AI servers into commercial AI services, with governance, security, access controls, quotas and auditability for enterprise and public-sector customers. The company said the platform is hosted entirely within Malaysia. The launch follows WTS's Dec 2 announcement of commitments of up to RM1.39 billion over an initial five years to secure AI data-centre capacity in Japan (Bursa filing, 6:27pm Dec 17).",
+          "soWhat": "Selling tokens instead of GPU time changes the revenue model from capacity rental to usage, which is a better fit for Malaysian enterprises but leaves WTS exposed to utilisation risk on hardware it has already committed to.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830222",
+              "title": "WTS Capital partners with Rafay Systems to launch Malaysia's AI token factory",
+              "date": "2026-12-17"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719350",
+              "title": "WTS CAPITAL BERHAD - WTS to launch AI token factory in Malaysia (6:27pm)",
+              "date": "2026-12-17"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-18-ai-2",
+          "headline": "UWC's 1Q net profit doubles to a record RM38.6 million as semiconductor equipment demand lifts revenue 63.6%",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-17",
+          "detail": "UWC Bhd's net profit for the first quarter ended Oct 31, 2026 doubled to a record RM38.6 million from RM17.11 million a year earlier on stronger demand across its front-end and back-end semiconductor equipment businesses. Quarterly revenue jumped 63.6% to a fresh high of RM197.73 million. The group plans to expand production and cleanroom capacity, including a new factory building at its Batu Kawan site in Penang (Bursa filing, 5:21pm Dec 17).",
+          "soWhat": "Record quarterly revenue with capacity being added says the order book is real rather than a one-quarter spike; the Batu Kawan expansion is the capacity bet to watch next year.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830239",
+              "title": "Companies in the news: ... UWC kicks off FY2027 with another record quarterly profit",
+              "date": "2026-12-17"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719181",
+              "title": "UWC BERHAD - Quarterly results for the period ended 31 Oct 2026 (5:21pm)",
+              "date": "2026-12-17"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-18-ai-3",
+          "headline": "MARC Ratings expects Malaysia's data-centre capacity to exceed 3GW by 2028, more than Singapore, Indonesia and Vietnam combined",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-17",
+          "detail": "Malaysia's data centre capacity is expected to exceed three gigawatts by 2028, surpassing the combined capacity of Singapore, Indonesia and Vietnam, according to MARC Ratings Bhd. Senior economist Kamal Zharif Jauhari said Malaysia is expected to add 1.9GW of capacity over the next two years and that the country's infrastructure, electricity and water supply, land availability and proximity to Singapore have made it an attractive destination. He said global data-centre infrastructure spending is projected to triple from about US$700 billion in 2026 to US$2 trillion by 2035, with capacity expanding 2.6 times from 121GW to 350GW. He was speaking at the virtual MARC Malaysian Bond and Sukuk Conference 2026 (The Star).",
+          "soWhat": "The 1.9GW two-year addition is the number that matters for contractors, power and water, and it sits awkwardly with Miti's new efficiency thresholds, which are meant to slow exactly this kind of load growth.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysias-dc-capacity-set-to-top-3gw-by-2028",
+              "title": "Malaysia's DC capacity set to top 3GW by 2028",
+              "date": "2026-12-17"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Binastra's record quarter on construction and data-centre work",
+      "items": [
+        {
+          "id": "2026-12-18-con-1",
+          "headline": "Binastra's 3Q net profit jumps 39% to a record RM51.13 million as revenue more than doubles to RM747.99 million",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-17",
+          "detail": "Binastra Corp Bhd's net profit for the third quarter of FY2027 jumped 39% year on year to a record RM51.13 million on higher contributions from conventional construction and data centre projects. Quarterly revenue more than doubled to RM747.99 million. For the nine months to Oct 31, net profit surged 51.5% to RM137.02 million while revenue nearly doubled to RM2.01 billion (Bursa filing, 5:10pm Dec 17).",
+          "soWhat": "The company attributes the jump to data-centre work as well as conventional construction, so its order book is levered to the same DC pipeline MARC expects to add 1.9GW in two years; that concentration cuts both ways if awards slow.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830239",
+              "title": "Companies in the news: ... Binastra confident of another 'stellar year' as 3Q profit hits new high",
+              "date": "2026-12-17"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719083",
+              "title": "BINASTRA CORPORATION BERHAD - Quarterly results for the period ended 31 Oct 2026 (5:10pm)",
+              "date": "2026-12-17"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "S P Setia signs an education anchor tenant at its Kota Kinabalu transit development",
+      "items": [
+        {
+          "id": "2026-12-18-pd-1",
+          "headline": "S P Setia signs UNITAR as anchor tenant for a 33,000 sq ft campus at its Aeropod transit development in Kota Kinabalu",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-17",
+          "detail": "S P Setia Bhd has signed a tenancy agreement through its subsidiary Aeropod Sdn Bhd with UNITAR Education Group for a proposed campus of about 33,000 sq ft at Block K in Aeropod, Kota Kinabalu, Sabah. UNITAR will serve as the education anchor tenant at the 60-acre transit-oriented development, which sits next to the Kota Kinabalu International Airport. The final floor area remains subject to confirmation and the value of the tenancy was not disclosed (The Edge, citing the company's announcement).",
+          "soWhat": "An education anchor tenant de-risks the retail and commercial mix at a large TOD, but with no disclosed value and floor area still unconfirmed this is a leasing signal rather than an earnings event.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830239",
+              "title": "Companies in the news: S P Setia inks tenancy deal for 33,000 sq ft UNITAR campus at Aeropod",
+              "date": "2026-12-17"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Parliament's accounts committee takes up the Boustead Plantations disposal",
+      "items": [
+        {
+          "id": "2026-12-18-pl-1",
+          "headline": "PAC will examine the Boustead Plantations disposal and weigh referring issues to the National Audit Department or the MACC",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-17",
+          "detail": "The Public Accounts Committee will examine all issues and information raised regarding the disposal of Boustead Plantations Bhd, its chairman Datuk Wira Mas Ermieyati Samsudin said. She said this includes whether it is appropriate to refer specific issues to the National Audit Department or the Malaysian Anti-Corruption Commission, and that PAC noted concerns about financial interests, governance and the accountability of related institutions. She said PAC members will discuss the matter internally before finalising any decisions on the approach and follow-up actions (Bernama, via Malay Mail).",
+          "soWhat": "A parliamentary committee formally taking up a completed plantation asset sale puts governance risk back on the sector's agenda; the referral decision, not the statement, is the event that matters.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/17/pac-weighs-macc-referral-over-proposed-boustead-plantations-stake-sale/247548",
+              "title": "PAC weighs MACC referral over proposed Boustead Plantations stake sale",
+              "date": "2026-12-17"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: WTS Capital's AI token factory (The Edge + filing), UWC's record first quarter (The Edge roundup + filing; The Star also reported it) and MARC's data-centre capacity forecast (The Star). Logged: Pentamaster's Taiwan listing follow-up as a re-rating catalyst (The Star), a continuation of yesterday's item; TT Vision's RM4.61m India contract (The Star), below the materiality threshold; SpaceX's in-house AI chip with Broadcom and the EU's US$2b TikTok fine (foreign); the Edge Weekly cover story on AI tailwinds, which ran in the 7-13 Dec print edition.",
+    "construction": "1 item: Binastra's record third quarter (The Edge roundup + filing; The Star also reported it). Logged: Zelan's delisting deferred pending Bursa's decision on its appeal, with trading suspended, and its 7:15pm PN17 filing; the ECRL access-road safety concerns raised in Berita Harian; Yinson's 51.9% profit fall and the MISC-led consortium cutting its takeover offer for Yinson to RM2.49 a share, which are oil and gas rather than construction.",
+    "propertyDevelopment": "1 item: S P Setia's UNITAR tenancy at Aeropod (The Edge roundup). Logged: a report that luxury condo sales rose 37%, whose Star body did not render to fetch, so it is not itemised; Mah Sing and other developers had no in-window announcements.",
+    "plantation": "1 item: the PAC's examination of the Boustead Plantations disposal (Bernama via Malay Mail). Logged: the Prime Minister saying the government's roughly RM1b annual allocation is insufficient to cover Felda's debts, with the full strategic roadmap report due to the Cabinet early next year.",
+    "propertyInvestment": "Checked: The Edge, The Star and the full Bursa capture. No verified in-window retail-property news; the S P Setia tenancy is a transit-oriented development and is itemised under property development.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window licensed-moneylending news. reNIKOLA's RM5bil sukuk programme (The Star) is renewable-energy project financing, outside scope.",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. Southern Cable filed an EPF shareholding change (5:12pm); Master Tec had no filings. No sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. OKA and Crest Group had no filings today; no IBS or wall-panel news.",
+    "hotels": "Checked: feeds, portals and the full Bursa capture. No verified in-window hotel news; Accor's China expansion (The Star) is foreign."
+  },
+  "generalCoverage": [
+    "Edition window: from the 17 Dec edition's verified cutoff (07:25:01 MYT 17 Dec) to 07:24:11 MYT 18 Dec (final recheck: six working feeds re-fetched 07:24:10-07:24:11, TNGlobal still 403; no new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (100 nodes, 48 in window) with six bodies read; The Star's business listing was read in the browser (34 in-window links) with five bodies fetched; the full 17 Dec Bursa announcement list was loaded to exhaustion through the KLSE Screener mirror (1,050 rows), with three filings itemised and the watchlist filings logged; nine news feeds were fetched at 07:20-07:21 and re-fetched at the final check.",
+    "Access gaps this run: TNGlobal returned 403 and The Malaysian Reserve returned 403 at the feed fetch; the Bernama feed returned a small page with no in-window items, so Bernama copy was reached through Malay Mail and The Edge; EdgeProp was not swept in the browser, so property items came from The Edge, The Star and the Bursa capture.",
+    "Zetrix watch: no new filing or report today; the High Court hearing on Bursa Malaysia Securities' action is fixed for Tuesday 22 Dec 2026, and the Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flag today: none of the twelve watchlist companies was named in an item body.",
+    "Watchlist filings, logged: GDB Holdings director's interest change and dealings outside closed period (5:29pm and 5:30pm); Southern Cable EPF shareholding change (5:12pm); Pesona Metro share buy-back (6:26pm) and general meeting notice (6:25pm); Chin Hin Group share buy-back (6:07pm).",
+    "No filings from OKA, Master Tec, Crest Builder, Tuju Setia, TCS, Inta Bina, Nestcon or Kumpulan Kitacon in the 1,050-row capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): no new development; hearing fixed for 22 Dec."
+  ],
+  "sourceTally": [
+    {
+      "source": "Bursa announcements",
+      "scanned": 1050,
+      "used": 3,
+      "status": "checked",
+      "note": "full 17 Dec list loaded to exhaustion via KLSE Screener mirror (1,050 rows); WTS Capital, UWC and Binastra filings itemised; watchlist filings logged",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 100,
+      "used": 4,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (100 nodes, 48 in window); bodies read for WTS Capital, the companies roundup, the Felda remarks and the Edge Weekly AI cover story",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 34,
+      "used": 1,
+      "status": "checked",
+      "note": "business listing read in browser; DC capacity body read; four other bodies fetched but returned listing pages",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 56,
+      "used": 1,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; Boustead Plantations body read; ECRL police HQ and Gua Musang hospital items logged",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Yinson takeover price cut, ECRL access roads and Tawi-Tawi items logged",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments beyond the Ipoh hospital crime report",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; politics and crime, no sector developments",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403 at 07:21; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items; Bernama copy reached through Malay Mail and The Edge",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
