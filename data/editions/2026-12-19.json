@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-19",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-19T07:20:30+08:00",
+    "2026-12-19T07:20:48+08:00",
+    "2026-12-19T07:20:53+08:00",
+    "2026-12-19T07:21:09+08:00",
+    "2026-12-19T07:21:47+08:00",
+    "2026-12-19T07:22:51+08:00"
+  ],
+  "publishedAt": "2026-12-19T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Zetrix AI's sukuk trustee is seeking to intervene in Bursa's unpaid-dividend suit, and the hearing has been brought forward from Dec 22 to Dec 21",
+      "soWhat": "The trustee of the RM2 billion sukuk programme joining the case puts the bondholders' claims alongside Bursa's, and the hearing now lands on Monday, so the dividend order and the debt default are about to be tested in the same courtroom.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-19-ai-1"
+      ]
+    },
+    {
+      "headline": "Datasonic's RM140 million foreign worker card contract was extended a further 24 months to April 2029 with no change to its value",
+      "soWhat": "A two-year extension of a contract awarded in 2022 is steady annuity income for the group, but the unchanged ceiling value means it protects earnings rather than adding to them.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-19-ai-2"
+      ]
+    },
+    {
+      "headline": "Bain-owned Bridge Data Centres is terminating its contract with US tenant Zenlayer in Malaysia as it moves to comply with new US chip curbs",
+      "soWhat": "US export rules are now reaching sublandlords inside Malaysian data halls, which adds a compliance layer to the risk that has already slowed the domestic data-centre pipeline.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-19-ai-3"
+      ]
+    },
+    {
+      "headline": "MGB and Talam Transform called off their Seri Kembangan mixed-development joint venture after conditions lapsed",
+      "soWhat": "A RM861 million gross development value pipeline between two listed groups has dropped out of the schedule, which is a concrete sign of how quickly launch plans are being shelved.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-19-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Zetrix's sukuk trustee joins the Bursa suit; Datasonic's contract extension; US chip curbs reach a Malaysian data hall",
+      "items": [
+        {
+          "id": "2026-12-19-ai-1",
+          "headline": "Zetrix AI's sukuk trustee seeks to intervene in Bursa's unpaid-dividend suit, and the hearing moves forward to Dec 21",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-18",
+          "detail": "Pacific Trustees Bhd, the trustee of Zetrix AI Bhd's RM2 billion sukuk programme, is seeking to join the legal proceedings Bursa Malaysia Securities Bhd has brought against the technology group over outstanding dividend payments. Zetrix AI said it received an application filed by Pacific Trustees with the Kuala Lumpur High Court seeking permission to intervene, that the court has yet to rule on it, and did not disclose the grounds. Separately, the company said the hearing of Bursa's suit, originally scheduled for Dec 22, has been brought forward to Dec 21. Bursa began the action on Dec 7 against Zetrix AI and its share registrar GAP Advisory Sdn Bhd after the company failed to fully distribute its final dividend of 2.89 sen per share for FY2025, and is seeking an order compelling payment within two working days. Zetrix AI had disclosed that RM105.2 million across 50 central depository system accounts remained outstanding as at Nov 23. The trustee's application comes as the company struggles with its sukuk obligations: it defaulted on a RM25 million payment due Nov 6, missed a further RM2.87 million across two tranches on Nov 30, and has said it could not repay the RM2.16 billion in outstanding principal and future coupons if the programme were dissolved. The shares closed half a sen or 12.5% lower at 3.5 sen on Friday, valuing the company at RM297.6 million and down 95.7% year to date (The Edge, citing the 7:25pm Bursa filing).",
+          "soWhat": "Three claim sets now converge on the same court date: Bursa's dividend order, the trustee's bondholder interest and the company's own admission it cannot repay the sukuk if dissolved; Monday's hearing is the next hard marker, and the Macquarie injunction outcome is still unreported.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830374",
+              "title": "Zetrix AI's sukuk trustee seeks to intervene in Bursa's unpaid dividend suit",
+              "date": "2026-12-18"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719842",
+              "title": "ZETRIX AI BERHAD - Bursa Malaysia Securities commences legal action (7:25pm)",
+              "date": "2026-12-18"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-19-ai-2",
+          "headline": "Datasonic's RM140 million iKad contract extended another 24 months to April 2029 at the same value",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-18",
+          "detail": "Datasonic Group Bhd, formerly NexG Bhd, secured a further 24-month extension to its foreign worker card (iKad) supply contract with the Home Affairs Ministry, extending the agreement to April 30, 2029. Its wholly-owned Datasonic Technologies Sdn Bhd received and accepted the letter of extension dated Dec 16, 2026, on Dec 18. The original RM140 million contract was awarded in October 2022 for 36 months from Nov 1, 2022, and was first extended by 18 months to April 30, 2027; the new extension runs from May 1, 2027 to April 30, 2029. Datasonic said there is no change to the contract's item value, quantity or ceiling value, that it is not subject to the 8% sales and service tax, and that the unit must extend its existing RM2.33 million performance bond. The group expects a positive contribution to earnings and net assets per share for the year ending March 31, 2028 and beyond (Bursa filing, 5:28pm Dec 18).",
+          "soWhat": "Two years of visibility on a government contract is welcome for a small-cap, but with the ceiling value unchanged the extension protects the base rather than growing it; the next question is whether the card volume itself rises.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830353",
+              "title": "Datasonic secures further two-year extension for RM140 mil foreign worker card supply contract",
+              "date": "2026-12-18"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719642",
+              "title": "DATASONIC GROUP BERHAD - Letter of extension for iKad supply contract (5:28pm)",
+              "date": "2026-12-18"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-19-ai-3",
+          "headline": "Bain-owned Bridge Data Centres is terminating US tenant Zenlayer's contract in Malaysia to comply with new US chip curbs",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-18",
+          "detail": "Bain Capital-owned Bridge Data Centres is terminating its contract with a US tenant in Malaysia as part of efforts to comply with the Trump administration's new chip curbs. The tenant, Zenlayer Inc, describes itself as a sublandlord that leases space from BDC and rents it to companies including neoclouds that install AI servers. Megaspeed International Pte Ltd, a neocloud at the centre of an Nvidia chip smuggling scandal, was previously a BDC tenant in Malaysia before the data centre replaced it with Zenlayer earlier this year. People familiar with the matter said BDC's decision to terminate reflects an abundance of caution over the new US chip restrictions; Zenlayer is not on any US blacklist and has not been identified for potential rule infractions. BDC said Zenlayer's services at its Malaysian facilities were limited to reselling BDC's power and space, and that it has notified affected customers the co-location services will end (Bloomberg, via The Edge).",
+          "soWhat": "Export controls are now being applied to subletting arrangements inside Malaysian facilities, so operators carry compliance risk for their tenants' tenants; that is a cost the domestic data-centre pipeline had not priced.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830367",
+              "title": "After dropping Megaspeed, Bain-owned data centre cuts another tenant in Malaysia",
+              "date": "2026-12-18"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-19-ai-4",
+          "headline": "ICT Zone Asia's 3Q net profit rose 29.3% to RM5.69 million on technology financing and ICT trading",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-18",
+          "detail": "ICT Zone Asia Bhd's net profit for the third quarter ended Oct 31, 2026 rose 29.3% year on year to RM5.69 million, its highest since its transfer to the ACE Market in June 2025, on stronger contributions from its technology financing and ICT hardware and software trading segments. Quarterly revenue climbed 31.2% to RM54.09 million, and no dividend was declared. For the nine months, net profit increased 24.6% to RM14.43 million while revenue surged 68.7% to RM226.35 million (Bursa filing, 1:14pm Dec 18).",
+          "soWhat": "Growth is coming from financing ICT purchases rather than selling hardware outright, which scales revenue quickly but puts credit risk on the balance sheet as customers stretch payments.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830389",
+              "title": "Companies in the news: ... ICT Zone's 3Q profit rises 29% to highest since ACE Market transfer",
+              "date": "2026-12-18"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719470",
+              "title": "ICT ZONE ASIA BERHAD - Quarterly results for the period ended 31 Oct 2026 (1:14pm)",
+              "date": "2026-12-18"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "A RM861 million Seri Kembangan joint venture is called off",
+      "items": [
+        {
+          "id": "2026-12-19-pd-1",
+          "headline": "MGB and Talam Transform terminate their Seri Kembangan mixed-development joint venture after conditions lapsed",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-18",
+          "detail": "MGB Bhd and Talam Transform Bhd have mutually agreed to terminate their joint-venture agreement for a mixed development in Taman Bukit Serdang, Seri Kembangan. MGB said its wholly-owned unit Prisma Kasturi Sdn Bhd entered into a deed of termination with Talam Transform on Friday after the deadline for fulfilling the conditions attached to the joint-venture agreement had lapsed. The joint venture, announced in October 2024, covered 16.5 acres for commercial shop lots and affordable housing under the Rumah Selangorku scheme. MGB had also agreed separately with Kandis Permai Sdn Bhd to develop 9.5 acres of Malay reserved land in the same area for Bumiputera buyers. The two developments had a combined estimated gross development value of RM861.35 million. MGB's shares closed 1.5 sen or 4.11% higher at 38 sen, and Talam Transform ended unchanged at seven sen (Bursa filing, 5:09pm Dec 18).",
+          "soWhat": "Conditions lapsing rather than a commercial falling-out points to unresolved land or approval issues on the Talam side; watch whether the 9.5-acre Kandis Permai portion proceeds alone, since that would leave MGB with the smaller half of the plan.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830369",
+              "title": "MGB, Talam Transform call off Seri Kembangan mixed development joint venture",
+              "date": "2026-12-18"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11719581",
+              "title": "MGB BERHAD - Deed of termination of joint venture agreement (5:09pm)",
+              "date": "2026-12-18"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No standalone construction item; MGB's terminated development JV is itemised under property development",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: Zetrix's sukuk trustee intervention and the earlier hearing date (The Edge + filing), Datasonic's iKad extension (The Edge + filing), Bridge Data Centres terminating Zenlayer (Bloomberg via The Edge) and ICT Zone Asia's third quarter (The Edge roundup + filing). Logged: economists expecting the AI boom to drive exports in 2027 at a slower pace; the national cyber threat level raised to caution from Dec 24; Singapore banks' US$44bil rout on AI lending fears and the US chip-tracking requirement (foreign); Sunview's 1GW solar and 2,000MWh battery targets with a non-binding RM1bil equity letter, which is renewable energy outside the sector scope.",
+    "construction": "No standalone item. Logged: Bina Puri dropping free warrants from its rights issue while keeping the RM74.58mil target; MGB's terminated development JV is itemised under property development; Reservoir Link's PETRONAS work order is oil and gas.",
+    "propertyDevelopment": "1 item: MGB and Talam Transform terminating the Seri Kembangan mixed-development JV (The Edge + filing). Logged: Chin Hin Group Property's non-related-party transaction filing (5:29pm), which is a separate listed entity from watchlist company Chin Hin Group Berhad and was not itemised.",
+    "propertyInvestment": "Checked: The Edge, The Star and the full Bursa capture. No verified in-window retail-property news. Al-Aqar Healthcare REIT's RM650mil sukuk (The Star) is healthcare, not retail.",
+    "plantation": "Checked: feeds, portals and the full Bursa capture. No verified in-window plantation news; the Star's palm oil insight piece is commentary carried over from 17 Dec.",
+    "capitalFinancing": "Checked: feeds, portals and the full Bursa capture. No verified in-window licensed-moneylending news. Bursa Malaysia's consultation on rules for trading foreign shares (The Edge) is exchange regulation, outside scope.",
+    "consumerFinancing": "Checked: feeds, portals and the full Bursa capture. Logged: the underemployment rate stuck at 32.1% for graduates and the IMF raising Malaysia's 2026 growth forecast to 5.4% while expecting slower 2027 growth.",
+    "cablesManufacturing": "Checked: portals and the full Bursa capture. No filings from Southern Cable or Master Tec on 18 Dec; no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the full Bursa capture. No filings from OKA, Crest Group or Tuju Setia beyond Crest's ESOS proposal; Chin Well's note on US AI infrastructure demand is fasteners, outside the IBS and wall-panel scope.",
+    "hotels": "Checked: feeds, portals and the full Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 18 Dec edition's verified cutoff (07:24:11 MYT 18 Dec) to 07:22:51 MYT 19 Dec (final recheck: six working feeds re-fetched 07:22:49-07:22:51, TNGlobal still 403; no new in-window items). Saturday edition: Bursa was closed, so the filings reviewed are Friday's post-cutoff announcements.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (98 nodes, 39 in window) with five bodies read; The Star's business listing was read in the browser (26 in-window links); the full 18 Dec Bursa announcement list was loaded to exhaustion through the KLSE Screener mirror (1,050 rows), with four filings itemised and the watchlist filings logged; nine news feeds were fetched at 07:20 and re-fetched at the final check.",
+    "Access gaps this run: TNGlobal returned 403 and The Malaysian Reserve returned 403 at the feed fetch; the Bernama feed returned a small page with no in-window items; EdgeProp was not swept in the browser, so property items came from The Edge and the Bursa capture.",
+    "Zetrix watch: the hearing on Bursa Malaysia Securities' action has been brought forward from 22 Dec to Monday 21 Dec 2026, and the sukuk trustee Pacific Trustees is seeking to intervene. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flag today: none of the twelve watchlist companies was named in an item body.",
+    "Watchlist filings, logged: Kumpulan Kitacon notice of share buy-back (5:44pm); Crest Group ESOS proposal (5:27pm); Pesona Metro circular for a proposed consolidation of every three shares into one (11:27am); Chin Hin Group share buy-back (6:14pm).",
+    "Note on entity distinction: the 5:29pm non-related-party transaction filing is by Chin Hin Group Property Berhad, a separate listed company from watchlist company Chin Hin Group Berhad (5273); it is logged, not flagged.",
+    "No filings from OKA, Master Tec, Tuju Setia, GDB, TCS, Inta Bina, Nestcon or Southern Cable on 18 Dec, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): hearing moved to 21 Dec; sukuk trustee seeking to intervene."
+  ],
+  "sourceTally": [
+    {
+      "source": "Bursa announcements",
+      "scanned": 1050,
+      "used": 4,
+      "status": "checked",
+      "note": "full 18 Dec list loaded to exhaustion via KLSE Screener mirror (1,050 rows); Zetrix, Datasonic, ICT Zone and MGB filings itemised; watchlist filings logged",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 98,
+      "used": 5,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (98 nodes, 39 in window); bodies read for Zetrix, Datasonic, MGB, Bridge Data Centres and the companies roundup",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 26,
+      "used": 0,
+      "status": "checked",
+      "note": "Saturday business listing read in browser; all in-window items were analysis, commentary or out of scope (Zetrix analysis piece, AI roller-coaster, Affin, Pos Malaysia, Genting)",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 100,
+      "used": 0,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; politics and crime, no sector developments",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}

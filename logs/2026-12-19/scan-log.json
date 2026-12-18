@@ -1,0 +1,2432 @@
+[
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Azeva tebus penantian 10 tahun A Aida",
+    "url": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1766630/azeva-tebus-penantian-10-tahun-aida",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Diaz, Upamecano bantu Bayern atasi Bremen",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766628/diaz-upamecano-bantu-bayern-atasi-bremen",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "AUG 2026: Juara bertahan Thailand sekat Malaysia raih ibu segala pingat",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766616/aug-2026-juara-bertahan-thailand-sekat-malaysia-raih-ibu-segala-pingat",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Peniaga kecil bimbang caj 0.5 peratus pembayaran e-dompet TNG",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766572/peniaga-kecil-bimbang-caj-05-peratus-pembayaran-e-dompet-tng",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Danish lengkapkan hatrik emas AUG",
+    "url": "https://www.bharian.com.my/sukan/olahraga/2026/12/1766570/danish-lengkapkan-hatrik-emas-aug",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Isak mampu tamat kemarau gol - Iraola",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766568/isak-mampu-tamat-kemarau-gol-iraola",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "KKR mahu tingkatkan projek baharu kepada 50 peratus",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766566/kkr-mahu-tingkatkan-projek-baharu-kepada-50-peratus",
+    "decision": "excluded",
+    "reason": "private equity feature, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Kuala Lumpur Bermunajat 2026 platform hidupkan sunnah Rasulullah",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766564/kuala-lumpur-bermunajat-2026-platform-hidupkan-sunnah-rasulullah",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Arteta lancar 'perang psikologi' terhadap Man United",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766562/arteta-lancar-perang-psikologi-terhadap-man-united",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Star City akhirnya menang di laman sendiri",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766545/star-city-akhirnya-menang-di-laman-sendiri",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Barcelona kembali dapat sentuhan Pedri, Espart",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766543/barcelona-kembali-dapat-sentuhan-pedri-espart",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Datasonic dapat lanjutan kontrak selama dua tahun bekal kad pekerja asing",
+    "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1766506/datasonic-dapat-lanjutan-kontrak-selama-dua-tahun-bekal-kad-pekerja",
+    "decision": "excluded",
+    "reason": "included as ai-2 (iKad extension); primaries cited",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Gempa bumi bermagnitud 7.2 landa Hokkaido, Jepun",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1766504/gempa-bumi-bermagnitud-72-landa-hokkaido-jepun",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Lubnan mahu pasukan multinasional ditubuhkan sebelum pasukan pengaman PBB berundur",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1766502/lubnan-mahu-pasukan-multinasional-ditubuhkan-sebelum-pasukan-pengaman-pbb",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Nazir Hussin, Mubarak Hussain letak jawatan sebagai Pengarah Eksekutif Avangaad",
+    "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1766500/nazir-hussin-mubarak-hussain-letak-jawatan-sebagai-pengarah",
+    "decision": "excluded",
+    "reason": "governance and MACC declaration, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pos Aviation dapat pembiayaan RM30 juta daripada AmBank",
+    "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1766454/pos-aviation-dapat-pembiayaan-rm30-juta-daripada-ambank",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pochettino buru 'pakej lengkap' selamatkan Man United",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766452/pochettino-buru-pakej-lengkap-selamatkan-man-united",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ekonomi Malaysia kekal kukuh, berdaya tahan - IMF",
+    "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1766450/ekonomi-malaysia-kekal-kukuh-berdaya-tahan-imf",
+    "decision": "excluded",
+    "reason": "macro forecast, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Kemalangan 11 kenderaan di Jalan Kempas Lama–Seelong",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1766448/kemalangan-11-kenderaan-di-jalan-kempas-lama%E2%80%93seelong",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "MESF yakin pelan baharu lonjak e-sukan negara",
+    "url": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1766446/mesf-yakin-pelan-baharu-lonjak-e-sukan-negara",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ringgit jatuh sedikit berbanding dolar AS",
+    "url": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1766444/ringgit-jatuh-sedikit-berbanding-dolar",
+    "decision": "excluded",
+    "reason": "market wrap, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Sukan SEA 2027: 494 pingat emas ditawarkan, tiga sukan baharu ditambah",
+    "url": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1766442/sukan-sea-2027-494-pingat-emas-ditawarkan-tiga-sukan-baharu-ditambah",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Program Kuala Lumpur Bermunajat 2026 tarik perhatian pelbagai lapisan masyarakat",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766410/program-kuala-lumpur-bermunajat-2026-tarik-perhatian-pelbagai",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Tahap ancaman siber dinaikkan kepada waspada mulai 24 Disember",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766400/tahap-ancaman-siber-dinaikkan-kepada-waspada-mulai-24-disember",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "4 lelaki berparang samun premis pengumpulan kelapa sawit",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766398/4-lelaki-berparang-samun-premis-pengumpulan-kelapa-sawit",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Jelajah promosi Sukan SEA gegar Zon Utara",
+    "url": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1766394/jelajah-promosi-sukan-sea-gegar-zon-utara",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Dua maut, 10 cedera insiden tembakan di Iran",
+    "url": "https://www.bharian.com.my/dunia/asia/2026/12/1766392/dua-maut-10-cedera-insiden-tembakan-di-iran",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ondash rampas takhta Aliff di Bangkok",
+    "url": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1766390/ondash-rampas-takhta-aliff-di-bangkok",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "JDT kembali ke puncak liga tewaskan Sabah FC",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766379/jdt-kembali-ke-puncak-liga-tewaskan-sabah-fc",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "74 pelabur dakwa kerugian RM14 juta selepas sertai program pelaburan koperasi",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766332/74-pelabur-dakwa-kerugian-rm14-juta-selepas-sertai-program-pelaburan",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "MySiren: Pembabitan PBT dijangka capai 100 peratus pertengahan tahun depan",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766330/mysiren-pembabitan-pbt-dijangka-capai-100-peratus-pertengahan-tahun",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Jonah raih emas, pecah rekod AUG",
+    "url": "https://www.bharian.com.my/sukan/olahraga/2026/12/1766328/jonah-raih-emas-pecah-rekod-aug",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Penutupan berperingkat Jalan Raja sempena Festival Tahun Baharu 2027",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766326/penutupan-berperingkat-jalan-raja-sempena-festival-tahun-baharu-2027",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Kuantan, Pekan, Rompin diramal banjir bermula esok",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766324/kuantan-pekan-rompin-diramal-banjir-bermula-esok",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Maresca ingatkan Man City waspada ancaman Hull",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766322/maresca-ingatkan-man-city-waspada-ancaman-hull",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ahli institusi Islam diingatkan patuhi batas bidang kuasa - Tuanku Muhriz",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766320/ahli-institusi-islam-diingatkan-patuhi-batas-bidang-kuasa-tuanku",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Man United tetap jadi pilihan pemain ternama",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766275/man-united-tetap-jadi-pilihan-pemain-ternama",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Berita popular hari ini",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766273/berita-popular-hari-ini",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Aslam mohon maaf, akui khilaf ajak bekas isteri rujuk",
+    "url": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1766271/aslam-mohon-maaf-akui-khilaf-ajak-bekas-isteri-rujuk",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Ahli institusi Islam diingatkan patuhi batas bidang kuasa - Tuanku Muhriz",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766270/ahli-institusi-islam-diingatkan-patuhi-batas-bidang-kuasa-tuanku",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Bursa Malaysia tamatkan rentetan kerugian 13 sesi berturut-turut hari ini",
+    "url": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1766267/bursa-malaysia-tamatkan-rentetan-kerugian-13-sesi-berturut-turut-hari",
+    "decision": "excluded",
+    "reason": "market wrap or exchange consultation, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Mahkamah tolak saman 12 pelabur berjumlah RM30 juta terhadap ahli perniagaan",
+    "url": "https://www.bharian.com.my/berita/kes/2026/12/1766265/mahkamah-tolak-saman-12-pelabur-berjumlah-rm30-juta-terhadap-ahli",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Dortmund ikat Anton hingga 2030",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1766263/dortmund-ikat-anton-hingga-2030",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "'Kalau Parlimen bubar esok, DUN Perak bubar lusa'",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766261/kalau-parlimen-bubar-esok-dun-perak-bubar-lusa",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "WEC IESF 2026: Impian Hariz berkecai di tangan juara dunia",
+    "url": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1766226/wec-iesf-2026-impian-hariz-berkecai-di-tangan-juara-dunia",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "1,793 projek perumahan sakit, terbengkalai berjaya diselesaikan",
+    "url": "https://www.bharian.com.my/bisnes/hartanah/2026/12/1766224/1793-projek-perumahan-sakit-terbengkalai-berjaya-diselesaikan",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "DOF rampas 1,372 ikan larangan bernilai lebih RM100,000",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766222/dof-rampas-1372-ikan-larangan-bernilai-lebih-rm100000",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Pencemaran udara Bangkok melebihi tahap selamat, orang ramai digesa pakai pelitup muka",
+    "url": "https://www.bharian.com.my/dunia/asean/2026/12/1766220/pencemaran-udara-bangkok-melebihi-tahap-selamat-orang-ramai-digesa-pakai",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "Bank Islam lanjut operasi cawangan hingga 7 malam susulan gangguan BIMB Web, Mobile",
+    "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1766218/bank-islam-lanjut-operasi-cawangan-hingga-7-malam-susulan-gangguan",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Berita Harian",
+    "publisher": "Berita Harian",
+    "title": "'Hasrat melihat Kerajaan PH tumbang bukan secara automatik satu jenayah' - Azalina",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1766216/hasrat-melihat-kerajaan-ph-tumbang-bukan-secara-automatik-satu",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Are Malaysia and Asia being treated fairly by US?",
+    "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/19/are-malaysia-and-asia-being-treated-fairly-by-us",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Kita semakin kaya maklumat tapi semakin miskin kebijaksanaan?",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/pandangan/2026/12/19/kita-semakin-kaya-maklumat-tetapi-semakin-miskin-kebijaksanaan",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "The final chapter for decades-old People Textile on Petaling Street",
+    "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/19/the-final-chapter-for-decades-old-people-textile-on-petaling-street",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+    "decision": "excluded",
+    "reason": "foreign politics",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Top Senate Democrat vows to cut costs, limit AI",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/top-senate-democrat-vows-to-cut-costs-limit-ai",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Roberto Martinez set to take over as US coach",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/19/roberto-martinez-set-to-take-over-as-us-coach",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Trump labels Taiwan-made chips as ‘made in China’",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china",
+    "decision": "excluded",
+    "reason": "foreign market news",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Bayern downs Bremen to return to winning ways",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/19/bayern-downs-bremen-to-return-to-winning-ways",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "UN agrees to extend Lebanon peacekeeping mission into 2027 drawdown",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/un-agrees-to-extend-lebanon-peacekeeping-mission-into-2027-drawdown",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "US stocks close higher for third day but Micron weighs on chip rally",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "NY judge sentences Mangione to 35 years prison in health CEO killing",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/ny-judge-sentences-mangione-to-35-years-prison-in-health-ceo-killing",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Flooding submerges Paraguayan village, displaces thousands nationwide",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/flooding-submerges-paraguayan-village-displaces-thousands-nationwide",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "US blacklists Megaspeed Indonesia",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/us-blacklists-megaspeed-indonesia",
+    "decision": "excluded",
+    "reason": "foreign market news",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Lazio scores six at Frosinone to consolidate Serie A lead",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/19/lazio-scores-six-at-frosinone-to-consolidate-serie-a-lead",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "PN’s partners must be sincere, says Hamzah",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/19/pn-s-partner-must-be-sincere-says-hamzah",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Wan Saiful dilantik pengarah pilihan raya Wawasan",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/wan-saiful-dilantik-pengarah-pilihan-raya-wawasan",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Mangione due for sentencing in health insurance CEO killing case",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Arteta backs Man Utd to beat the drop ahead of Arsenal clash",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/arteta-backs-man-utd-to-beat-the-drop-ahead-of-arsenal-clash",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "School gets PM’s attention after social media complaint",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/school-gets-pm-s-attention-after-social-media-complaint",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Perlu berani suarakan perkara sebenar untuk bangun negara, tegas Hamzah",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/perlu-berani-suarakan-perkara-sebenar-untuk-bangun-negara-tegas-hamzah",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Eisenkot says Israel won’t leave Gaza for ‘foreseeable future’",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "IMF projects slower growth rate of 4.6% in 2027",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/imf-projects-slower-growth-rate-of-4-6-in-2027",
+    "decision": "excluded",
+    "reason": "macro forecast, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Marseille handed suspended European ban, ordered to play behind closed doors",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/marseille-handed-suspended-european-ban-ordered-to-play-behind-closed-doors",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Ekonomi berdaya tahan, dijangka tumbuh 4.6%",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/ekonomi-berdaya-tahan-dijangka-tumbuh-4-6",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "15 women, children drown as migrant boat hits rocks off Lampedusa",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/15-women-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Digitalisasi tutup ruang ketirisan subsidi",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/pandangan/2026/12/18/digitalisasi-tutup-ruang-ketirisan-subsidi",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "More money for drivers won’t undermine e-hailing industry",
+    "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/18/more-money-for-drivers-won-t-undermine-e-hailing-industry",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Trump to review White House report on Fed’s Cook ‘soon’, says Hassett",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/trump-to-review-white-house-report-on-fed-s-cook-soon-says-hassett",
+    "decision": "excluded",
+    "reason": "foreign central bank",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Malaysia raises alert level for cybersecurity threats",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/malaysia-goes-on-alert-for-cybersecurity-threats",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Magnitude 7.2 quake strikes off northern Japan, no tsunami alert issued, says weather agency",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/magnitude-7-2-quake-strikes-off-north-japan-no-tsunami-alert-says-weather-agency",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Man Utd still a top draw despite struggles, says Pochettino",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/man-utd-still-a-top-draw-despite-struggles-says-pochettino",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Penurunan hantaran didakwa fitnah tertakluk penilaian platform",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/penurunan-hantaran-didakwa-fitnah-tertakluk-penilaian-platform",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Women having fewer babies despite wanting more, says report",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/women-having-fewer-babies-despite-wanting-more-says-report",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Bridge Data Centres to terminate Zenlayer contract in Malaysia",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/bain-owned-bridge-data-centres-to-terminate-zenlayer-contract-in-malaysia",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Tahap ancaman siber negara dinaikkan kepada ‘waspada’ mulai 24 Dis",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/tahap-ancaman-siber-negara-dinaikkan-kepada-waspada-mulai-24-dis",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Difficult for MCMC to take down social media posts, says Teo",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/difficult-for-mcmc-to-take-down-social-media-posts-says-teo",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Jangan sibuk jaga ‘rumah’ Umno, selesai masalah DAP dulu, Rayer diberitahu",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/jangan-sibuk-jaga-rumah-umno-selesai-masalah-dap-dulu-rayer-diberitahu",
+    "decision": "excluded",
+    "reason": "politics, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Mahkamah tolak saman RM30 juta berkait ‘pelaburan gagal’",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/mahkamah-tolak-saman-rm30-juta-berkait-pelaburan-gagal",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Singapore banks suffer US$44bil rout as data centre loan fears grow",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/singapore-banks-suffer-us-44bil-rout-as-data-centre-loan-fears-grow",
+    "decision": "excluded",
+    "reason": "foreign banking news",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "China reports first MERS cases since 2015, with 1 death",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death",
+    "decision": "excluded",
+    "reason": "foreign market news",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Tiada PRN Perak sebelum PRU16, kata Saarani",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/tiada-prn-perak-sebelum-pru16-kata-saarani",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Saarani brushes off talk about attempted Perak coup",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/saarani-brushes-off-talk-about-attempted-perak-coup",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Maresca wary of high-flying Hull as Man City look to regain momentum",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/maresca-wary-of-high-flying-hull-as-man-city-look-to-regain-momentum",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Had pembubaran awal Parlimen, DUN bagi kekang ‘politiking’",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/had-pembubaran-awal-parlimen-dun-bagi-kekang-politiking",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "RM30mil suit over ‘failed investment’ dismissed by court",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/high-court-dismisses-rm30mil-suit-against-businessman-wife",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Eight nations discuss shipping security in Berlin",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/eight-nations-discuss-shipping-security-in-berlin",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Ferrari’s head of track engineering follows Vasseur out of F1 team",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/ferrari-s-head-of-track-engineering-follows-vasseur-out-of-f1-team",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Flood alert for Kuantan, Pekan and Rompin from tomorrow",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/flood-alert-for-kuantan-pekan-and-romping-from-tomorrow",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "French foreign minister to visit Israel amid efforts to improve relations",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/israel-says-french-top-diplomat-to-visit-as-new-government-seeks-thaw",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "FMT",
+    "publisher": "FMT",
+    "title": "Hadi not questioning BN’s integrity, says PAS leader",
+    "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/hadi-not-questioning-bn-s-integrity-says-pas-leader",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Journalist's latest book revisits 1MDB, China's alleged influence",
+    "url": "https://www.malaysiakini.com/news/916754-journalists-latest-book-revisits-1mdb-chinas-alleged-influence",
+    "decision": "excluded",
+    "reason": "foreign market news",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "DAP MP wants Umno meeting minutes revealed, PKR Youth asks if party speaks with one voice",
+    "url": "https://www.malaysiakini.com/news/916807-dap-mp-wants-umno-meeting-minutes-revealed-pkr-youth-asks-if-party-speaks-with-one-voice",
+    "decision": "excluded",
+    "reason": "politics, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "After four mosque visits, Rodziah asks PM when Ampang allocation freeze will end",
+    "url": "https://www.malaysiakini.com/news/916805-after-four-mosque-visits-rodziah-asks-pm-when-ampang-allocation-freeze-will-end",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "High Court dismisses RM30m suit against businessperson, wife",
+    "url": "https://www.malaysiakini.com/news/916800-high-court-dismisses-rm30m-suit-against-businessperson-wife",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "KLSCAH backs similar land premium concessions for Malay, Indian associations",
+    "url": "https://www.malaysiakini.com/news/916744-klscah-backs-similar-land-premium-concessions-for-malay-indian-associations",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Umno urges PM to name those behind alleged 'tebuk atap' move",
+    "url": "https://www.malaysiakini.com/news/916793-umno-urges-pm-to-name-those-behind-alleged-tebuk-atap-move",
+    "decision": "excluded",
+    "reason": "politics, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Ramkarpal wants 'tebuk atap' plot probed, Azalina says not so fast",
+    "url": "https://www.malaysiakini.com/news/916789-ramkarpal-wants-tebuk-atap-plot-probed-azalina-says-not-so-fast",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Govt's haphazard data centre planning risks creating new problems, report states",
+    "url": "https://www.malaysiakini.com/news/916778-govts-haphazard-data-centre-planning-risks-creating-new-problems-report-states",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "Which cloud did it fall from? Anwar’s 56pct rating leaves Umno leader looking skyward",
+    "url": "https://www.malaysiakini.com/news/916781-which-cloud-did-it-fall-from-anwars-56-percent-rating-leaves-umno-leader-looking-skyward",
+    "decision": "excluded",
+    "reason": "politics, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malaysiakini",
+    "publisher": "Malaysiakini",
+    "title": "PSM wants Suhakam to hold discussions on interpretation of citizenship rights",
+    "url": "https://www.malaysiakini.com/news/916777-psm-wants-suhakam-to-hold-discussions-on-interpretation-of-citizenship-rights",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Ageing populations could push global govt debt to 186pc of GDP by 2070, S&P warns",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/ageing-populations-could-push-global-govt-debt-to-186pc-of-gdp-by-2070-sp-warns/247671",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Ringgit slips marginally against greenback, economist expects gains in coming days",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/ringgit-slips-marginally-against-greenback-economist-expects-gains-in-coming-days/247739",
+    "decision": "excluded",
+    "reason": "market wrap, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Bursa Malaysia snaps 13-day losing streak with late surge on heavyweight buying",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-with-late-surge-on-heavyweight-buying/247736",
+    "decision": "excluded",
+    "reason": "market wrap or exchange consultation, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Don’t leave Christmas dinner to the last minute, supermarket chain Coles warns shoppers in Australia amid Woolworths cyberattack",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/dont-leave-christmas-dinner-to-the-last-minute-supermarket-chain-coles-warns-shoppers-in-australia-amid-woolworths-cyberattack/247720",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Full speed ahead: Penang Port’s 5G upgrade sets stage for AI-powered future",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/full-speed-ahead-penang-ports-5g-upgrade-sets-stage-for-ai-powered-future/247700",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Bank of Japan raises interest rates to 31-year high of 1.5pc amid surging inflation",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/bank-of-japan-raises-interest-rates-to-31-year-high-of-15pc-amid-surging-inflation/247685",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Tech the halls: AI revival sparks hopes for a year-end Asian market rally",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/tech-the-halls-ai-revival-sparks-hopes-for-a-year-end-asian-market-rally/247680",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "DOSM: Malaysian graduate unemployment falls to 3pc, median monthly pay climbs 5pc to RM4,781",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/dosm-malaysian-graduate-unemployment-falls-to-3pc-median-monthly-pay-climbs-5pc-to-rm4781/247666",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "RM42b trade surplus, 75.4pc export growth: Malaysia posts blockbuster Nov figures",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/rm42b-trade-surplus-754pc-export-growth-malaysia-posts-blockbuster-nov-figures/247665",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "DOSM: Malaysia’s Nov inflation holds at 1.9pc, consumer prices ease slightly month-on-month",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/dosm-malaysias-nov-inflation-holds-at-19pc-consumer-prices-ease-slightly-month-on-month/247664",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "TNG Digital stands firm on 0.5pc merchant fee from Jan 1, offers help to those wishing to switch",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/tng-digital-stands-firm-on-05pc-merchant-fee-from-jan-1-offers-help-to-those-wishing-to-switch/247661",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "MAA: New import rules put the brakes on Malaysia’s vehicle sales, down 6pc in Nov",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/maa-new-import-rules-put-the-brakes-on-malaysias-vehicle-sales-down-6pc-in-nov/247643",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Shared your ID with Booking.com? Your personal data may have been exposed",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/shared-your-id-with-bookingcom-your-personal-data-may-have-been-exposed/247640",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Honey, I shrunk the Ikea: Furniture giant to open to 300 ‘compact’ stores over next two years",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/honey-i-shrunk-the-ikea-furniture-giant-to-open-to-300-compact-stores-over-next-two-years/247635",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Wall Street is rallying, Bursa Malaysia isn’t quite joining the party",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/wall-street-is-rallying-bursa-malaysia-isnt-quite-joining-the-party/247623",
+    "decision": "excluded",
+    "reason": "market wrap or exchange consultation, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Tech stocks ‘go bananas’: Nvidia surges nearly 12pc, Nasdaq jumps more than 4pc",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/tech-stocks-go-bananas-nvidia-surges-nearly-12pc-nasdaq-jumps-more-than-4pc/247614",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Road closed: US Congress clears sweeping 15-year ban on Chinese cars",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/road-closed-us-congress-clears-sweeping-15-year-ban-on-chinese-cars/247607",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Malaysia cautious over US chip curbs and AI risks in 2027, but Anwar sees no slowdown in orders",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/malaysia-cautious-over-us-chip-curbs-and-ai-risks-in-2027-but-anwar-sees-no-slowdown-in-orders/247601",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "A softer US dollar gives ringgit a modest lift ahead of Malaysia’s inflation data",
+    "url": "https://www.malaymail.com/news/money/2026/12/18/a-softer-us-dollar-gives-ringgit-a-modest-lift-ahead-of-malaysias-inflation-data/247600",
+    "decision": "excluded",
+    "reason": "market wrap, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "High Court throws out RM30m suit against businessman Vinod Sekhar and wife over alleged fraud",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/high-court-throws-out-rm30m-suit-against-businessman-vinod-sekhar-and-wife-over-alleged-fraud/247745",
+    "decision": "excluded",
+    "reason": "court case, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Floods forecast in Kuantan, Pekan and Rompin between Dec 19 and 21 as continuous rain warning takes effect",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/floods-forecast-in-kuantan-pekan-and-rompin-between-dec-19-and-21-as-continuous-rain-warning-takes-effect/247742",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Kedah, Perak, Kelantan among nine states under thunderstorm warning until 9pm",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/kedah-perak-kelantan-among-nine-states-under-thunderstorm-warning-until-9pm/247741",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Immigration Dept arrests 51 foreigners in Selangor for running businesses under locals’ licences",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/immigration-dept-arrests-51-foreigners-in-selangor-for-running-businesses-under-locals-licences/247740",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Negeri Sembilan ruler Tuanku Muhriz tells state religious institutions to respect each other’s jurisdiction",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/negeri-sembilan-ruler-tuanku-muhriz-tells-state-religious-institutions-to-respect-each-others-jurisdiction/247738",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "SPM paper leak: High Court in Perak to hear three teachers’ bail bids on Dec 21",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/spm-paper-leak-high-court-in-perak-to-hear-three-teachers-bail-bids-on-dec-21/247737",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Umno denies ‘tebuk atap’ coup plot against Anwar’s government",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/umno-denies-tebuk-atap-coup-plot-against-anwars-government/247729",
+    "decision": "excluded",
+    "reason": "politics, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Sarawak’s vast terrain prompts expansion of prayer time zones from eight to 12",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/sarawaks-vast-terrain-prompts-expansion-of-prayer-time-zones-from-eight-to-12/247728",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Scan and sail through: MyNIISe QR immigration clearance coming to four Malaysian seaports Jan 1, 2027",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/scan-and-sail-through-myniise-qr-immigration-clearance-coming-to-four-malaysian-seaports-jan-1-2027/247727",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Kuching company director faces two charges over alleged contact between halal, non-halal food",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/kuching-company-director-faces-two-charges-over-alleged-contact-between-halal-non-halal-food/247724",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Holiday rush: PLUS braces for 2.1m vehicles daily, activates 34 Smart Lanes",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/holiday-rush-plus-braces-for-21m-vehicles-daily-activates-34-smart-lanes/247721",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Missing cigarettes and TV remote send Kuching man into rage, earning him one month in jail",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/missing-cigarettes-and-tv-remote-send-kuching-man-into-rage-earning-him-one-month-in-jail/247719",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Kayu Madang landfill fire 70pc contained, Hajiji says ops could finish by tomorrow",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/kayu-madang-landfill-fire-70pc-contained-hajiji-says-ops-could-finish-by-tomorrow/247718",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Wet weekend ahead: MetMalaysia warns of continuous rain in Pahang, Johor until Monday",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/wet-weekend-ahead-metmalaysia-warns-of-continuous-rain-in-pahang-johor-until-monday/247717",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Malaysia boosts cyber defences over surging digital attacks on firms and govt",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/malaysia-boosts-cyber-defences-over-surging-digital-attacks-on-firms-and-govt/247713",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Chairs, helmets and motorcycle lock fly in Penang street brawl, three men arrested",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/chairs-helmets-and-motorcycle-lock-fly-in-penang-street-brawl-three-men-arrested/247712",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Former Army chief, wife seek to quash RM2.34m money laundering charges, claim allegations lack crucial details",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/former-army-chief-wife-seek-to-quash-rm234m-money-laundering-charges-claim-allegations-lack-crucial-details/247710",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Taiping’s viral hornbill is no stranger, Perhilitan says species has nested at Lake Gardens for years",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/taipings-viral-hornbill-is-no-stranger-perhilitan-says-species-has-nested-at-lake-gardens-for-years/247706",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Health Ministry orders halt to Perfect Skin toner sales over banned ingredient hydroquinone",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/health-ministry-orders-halt-to-perfect-skin-toner-sales-over-banned-ingredient-hydroquinone/247705",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Culture, education lift Malaysia’s well-being index in 2025, but health takes a hit",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/culture-education-lift-malaysias-well-being-index-in-2025-but-health-takes-a-hit/247698",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Back for round two: Uggah, Awang Tengah and Dr Sim sworn in as Sarawak Deputy Premiers",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/back-for-round-two-uggah-awang-tengah-and-dr-sim-sworn-in-as-sarawak-deputy-premiers/247697",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Cop opens fire after driver allegedly tries to run him over in Sungai Besi, suspect nabbed",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/cop-opens-fire-after-driver-allegedly-tries-to-run-him-over-in-sungai-besi-suspect-nabbed/247694",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Suspended cop, cattle breeder charged with trafficking 7.5kg heroin in Padang Besar",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/suspended-cop-cattle-breeder-charged-with-trafficking-75kg-heroin-in-padang-besar/247692",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Gold scam: Police probe whether suspects used fake ‘Datuk’ titles to dupe Sri Semantan victims",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/gold-scam-police-probe-whether-suspects-used-fake-datuk-titles-to-dupe-sri-semantan-victims/247684",
+    "decision": "excluded",
+    "reason": "commodity commentary",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Liew: Putrajaya won’t interfere in TNG eWallet fee, ‘someone has to pay for cybersecurity’",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/liew-putrajaya-wont-interfere-in-tng-ewallet-fee-someone-has-to-pay-for-cybersecurity/247673",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Penang ferry ridership hits 3.01 million in 11 months as pedestrian numbers surge",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/penang-ferry-ridership-hits-301-million-in-11-months-as-pedestrian-numbers-surge/247669",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Police seize RM165,000 in gold bullion and dinar in Sri Semantan scam probe",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/police-seize-rm165000-in-gold-bullion-and-dinar-in-sri-semantan-scam-probe/247655",
+    "decision": "excluded",
+    "reason": "commodity commentary",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Dark roads, sharp bends: Terengganu to install streetlights along route to Kuala Terengganu ECRL station",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/dark-roads-sharp-bends-terengganu-to-install-streetlights-along-route-to-kuala-terengganu-ecrl-station/247654",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Malaysia recalls Kathmandu diplomat, launches probe into alleged medical fee collusion at embassy",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/malaysia-recalls-kathmandu-diplomat-launches-probe-into-alleged-medical-fee-collusion-at-embassy/247652",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "School food contracts worth RM1.32b under scrutiny as MACC questions 20 over alleged tender cartel",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/school-food-contracts-worth-rm132b-under-scrutiny-as-macc-questions-20-over-alleged-tender-cartel/247650",
+    "decision": "excluded",
+    "reason": "enforcement news, outside scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "PAS confirms talks on snap polls in four states, but leaders divided on necessity",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/pas-confirms-talks-on-snap-polls-in-four-states-but-leaders-divided-on-necessity/247646",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Anwar calls out global double standards over Gaza, Lebanon as West Asia conflict persists",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/anwar-calls-out-global-double-standards-over-gaza-lebanon-as-west-asia-conflict-persists/247644",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Reforms taking longer than expected, but we’re not backing down, says Anwar",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/reforms-taking-longer-than-expected-but-were-not-backing-down-says-anwar/247642",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Under cyber siege? Anwar reveals hundreds of daily attacks on Malaysia’s government systems",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/under-cyber-siege-anwar-reveals-hundreds-of-daily-attacks-on-malaysias-government-systems/247639",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Ipsos poll: Malaysians trust in AI more than fellow humans",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/ipsos-poll-malaysians-trust-in-ai-more-than-fellow-humans/247638",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Policy battles over, business talks remain as Anwar signals progress in Sarawak gas dispute",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/policy-battles-over-business-talks-remain-as-anwar-signals-progress-in-sarawak-gas-dispute/247636",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Ipsos survey: Malaysia is the world’s second most trusting nation behind India",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/ipsos-survey-malaysia-is-the-worlds-second-most-trusting-nation-behind-india/247634",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "‘Don’t forget FM I is still here’: Anwar jokes as second finance minister post remains vacant",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/dont-forget-fm-i-is-still-here-anwar-jokes-as-second-finance-minister-post-remains-vacant/247632",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "The Weeknd concert probe: Muslims joining ‘worship rituals’ at concerts face syariah action, minister warns",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/the-weeknd-concert-probe-muslims-joining-worship-rituals-at-concerts-face-syariah-action-minister-warns/247627",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Police: Lured with request for help, girl, 13, escapes alleged abduction at Ipoh hospital",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/police-lured-with-request-for-help-girl-13-escapes-alleged-abduction-at-ipoh-hospital/247624",
+    "decision": "excluded",
+    "reason": "crime news, outside scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "No resting on laurels, Anwar tells Cabinet to raise its game in 2027",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/no-resting-on-laurels-anwar-tells-cabinet-to-raise-its-game-in-2027/247622",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Anwar pushes back against ‘not Malay enough’ criticism, says Bumiputera agenda remains intact",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/anwar-pushes-back-against-not-malay-enough-criticism-says-bumiputera-agenda-remains-intact/247617",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Bring back UPSR, PT3? Not so fast, Anwar says education quality comes first",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/bring-back-upsr-pt3-not-so-fast-anwar-says-education-quality-comes-first/247615",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "No cover-ups, no protection: Anwar orders continued probe into alleged ‘corporate mafia’",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/no-cover-ups-no-protection-anwar-orders-continued-probe-into-alleged-corporate-mafia/247611",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/more-seats-bigger-voice-for-sabah-and-sarawak-as-anwar-pledges-parliament-shake-up/247609",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "Economy growing, but wallets still hurting? Anwar vows more help for struggling Malaysians",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/economy-growing-but-wallets-still-hurting-anwar-vows-more-help-for-struggling-malaysians/247605",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "‘Is it good enough? I don’t think so’, Anwar admits more reforms needed",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/is-it-good-enough-i-dont-think-so-anwar-admits-more-reforms-needed/247599",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "‘Why not Tambun?’: Anwar plays down Ampang GE16 speculation, says mosque visits non-political",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/why-not-tambun-anwar-plays-down-ampang-ge16-speculation-says-mosque-visits-non-political/247597",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Malay Mail",
+    "publisher": "Malay Mail",
+    "title": "If Umno wants early polls, why not hold them all together? Anwar asks",
+    "url": "https://www.malaymail.com/news/malaysia/2026/12/18/if-umno-wants-early-polls-why-not-hold-them-all-together-anwar-asks/247594",
+    "decision": "excluded",
+    "reason": "politics, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "NST CRIME WATCH: Gold investment scam, police-linked drug syndicate and 45 organised crime cases top this week's crimes [WATCH]",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602135/nst-crime-watch-gold-investment-scam-police-linked-drug-syndicate-and",
+    "decision": "excluded",
+    "reason": "commodity commentary",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "West Brom down Sheffield Utd in Championship",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602131/west-brom-down-sheffield-utd-championship",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "NST COURT WATCH: Royal title fraud, migrant smuggling, organised crime among this week's major court cases [WATCH]",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602129/nst-court-watch-royal-title-fraud-migrant-smuggling-organised-crime",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Peruvian Andes mudslide death toll rises to 21",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602127/peruvian-andes-mudslide-death-toll-rises-21",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "NY judge sentences Mangione to 35 years in prison over health exec killing",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602123/ny-judge-sentences-mangione-35-years-prison-over-health-exec-killing",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Lazio hit six at Frosinone to consolidate Serie A lead, Inter keep pace",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602116/lazio-hit-six-frosinone-consolidate-serie-lead-inter-keep-pace",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Festive cheer as Bayern back on the winning trail against Bremen",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602113/festive-cheer-bayern-back-winning-trail-against-bremen",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602109/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more",
+    "decision": "excluded",
+    "reason": "foreign politics",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Pyramids' 21-match winning streak ends after Hilal draw",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602107/pyramids-21-match-winning-streak-ends-after-hilal-draw",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "WEC IESF 2026: Malaysia's PUBG Mobile team remain fifth after second day",
+    "url": "https://www.nst.com.my/sports/esports/2026/12/1602105/wec-iesf-2026-malaysias-pubg-mobile-team-remain-fifth-after-second",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "NST wins second place, merit award at 2026 CIDB Construction Media Awards",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602103/nst-wins-second-place-merit-award-2026-cidb-construction-media-awards",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Israel's Eisenkot urges calm after violent protests",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602101/israels-eisenkot-urges-calm-after-violent-protests",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Works Ministry targets 50pc development allocation for new projects",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602098/works-ministry-targets-50pc-development-allocation-new-projects",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Sultan Nazrin receives RM11.05m in zakat contributions",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602096/sultan-nazrin-receives-rm1105m-zakat-contributions",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "JDT sink Sabah 4-0 after heavy rain",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602094/jdt-sink-sabah-4-0-after-heavy-rain",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Fadhlina calls for more Malay-language science, technology books for young readers",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602092/fadhlina-calls-more-malay-language-science-technology-books-young",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Small traders worried 0.5pc TNG e-wallet merchant fee will hit earnings",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602090/small-traders-worried-05pc-tng-e-wallet-merchant-fee-will-hit-earnings",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Public service reform key to Malaysia's economic transformation: Shamsul Azri",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602088/public-service-reform-key-malaysias-economic-transformation-shamsul",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "AI-driven airline pricing raises questions over fair fares, passenger data",
+    "url": "https://www.nst.com.my/opinion/columnists/2026/12/1602086/ai-driven-airline-pricing-raises-questions-over-fair-fares",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Sarawak needs talent, not just numbers, to fuel economic ambitions",
+    "url": "https://www.nst.com.my/opinion/columnists/2026/12/1602084/sarawak-needs-talent-not-just-numbers-fuel-economic-ambitions",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "US denies Trump criticised Taiwan leader in talks with Xi",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602082/us-denies-trump-criticised-taiwan-leader-talks-xi",
+    "decision": "excluded",
+    "reason": "foreign politics",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "NST Leader: Clicks must never come at the expense of children's safety",
+    "url": "https://www.nst.com.my/opinion/leaders/2026/12/1602080/nst-leader-clicks-must-never-come-expense-childrens-safety",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "El Nino floods Paraguayan village, displacing nearly all 6,000 residents",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602078/el-nino-floods-paraguayan-village-displacing-nearly-all-6000-residents",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602076/15-women-and-children-drown-migrant-boat-hits-rocks-lampedusa",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "National cycling federation wants to look at more coaching options",
+    "url": "https://www.nst.com.my/sports/cycling/2026/12/1602074/national-cycling-federation-wants-look-more-coaching-options",
+    "decision": "excluded",
+    "reason": "foreign central bank",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Public caning of two Terengganu teens postponed pending appeals",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602072/public-caning-two-terengganu-teens-postponed-pending-appeals",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Turkish Football Federation official detained over 'illegal betting'",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602070/turkish-football-federation-official-detained-over-illegal-betting",
+    "decision": "excluded",
+    "reason": "foreign central bank",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "National cyber threat level raised to Caution from Dec 24 – NSC",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602068/national-cyber-threat-level-raised-caution-dec-24-%E2%80%93-nsc",
+    "decision": "excluded",
+    "reason": "national security notice, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "11 vehicles damaged in Kempas Lama-Seelong crash",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602065/11-vehicles-damaged-kempas-lama-seelong-crash",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Bodybuilding, sports climbing and triathlon join 2027 Malaysia SEA Games",
+    "url": "https://www.nst.com.my/sports/others/2026/12/1602063/bodybuilding-sports-climbing-and-triathlon-join-2027-malaysia-sea",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Magnitude 7.2 earthquake strikes off northern Japan",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602061/magnitude-72-earthquake-strikes-northern-japan",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Bank Islam extends branch hours to 7pm following online banking disruption",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602059/bank-islam-extends-branch-hours-7pm-following-online-banking-disruption",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Aliff loses world title after just one fight",
+    "url": "https://www.nst.com.my/sports/others/2026/12/1602057/aliff-loses-world-title-after-just-one-fight",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Today's news in pictures - Friday, Dec 18, 2026",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602055/todays-news-pictures-friday-dec-18-2026",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Difficult for MCMC to remove allegedly defamatory posts, says Teo",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602038/difficult-mcmc-remove-allegedly-defamatory-posts-says-teo",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Trade boom hints another 5pct-plus Q4 2026 GDP print",
+    "url": "https://www.nst.com.my/business/economy/2026/12/1602035/trade-boom-hints-another-5pct-plus-q4-2026-gdp-print",
+    "decision": "excluded",
+    "reason": "foreign economy",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "MySiren participation by local authorities expected to reach 100pct by mid-2027",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602033/mysiren-participation-local-authorities-expected-reach-100pct-mid-2027",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "News@9: Today's top headlines - December 18, 2026 [WATCH]",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602031/news9-todays-top-headlines-december-18-2026-watch",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Ringgit ends marginally lower against greenback despite BoJ's hawkish stance",
+    "url": "https://www.nst.com.my/business/economy/2026/12/1602028/ringgit-ends-marginally-lower-against-greenback-despite-bojs",
+    "decision": "excluded",
+    "reason": "market wrap, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Cyclist Nurul wins unexpected gold at Asia Cup",
+    "url": "https://www.nst.com.my/sports/cycling/2026/12/1602026/cyclist-nurul-wins-unexpected-gold-asia-cup",
+    "decision": "excluded",
+    "reason": "commodity commentary",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Sunview collaborates with Worldwide, Eden, Huawei; target up to 1GWac solar, 2,000MWh BESS",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1602024/sunview-collaborates-worldwide-eden-huawei-target-1gwac-solar",
+    "decision": "excluded",
+    "reason": "renewable energy targets with a non-binding equity letter; outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Pos Aviation secures up to RM30mil AmBank trade financing",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1602022/pos-aviation-secures-rm30mil-ambank-trade-financing",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Malaysia men go down to United States in World Championships",
+    "url": "https://www.nst.com.my/sports/racquet-sports/2026/12/1602020/malaysia-men-go-down-united-states-world-championships",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Spain hit by wave of cyberattacks targeting firms, government agencies",
+    "url": "https://www.nst.com.my/world/world/2026/12/1602018/spain-hit-wave-cyberattacks-targeting-firms-government-agencies",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Al-'Aqar Healthcare REIT's maiden RM600mil senior sukuk oversubscribed 2.05 times",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1602016/al-aqar-healthcare-reits-maiden-rm600mil-senior-sukuk",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "74 investors claim RM14.9mil losses in alleged investment scam – MHO",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602014/74-investors-claim-rm149mil-losses-alleged-investment-scam-%E2%80%93-mho",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "EDEN Inc forms alliance with Sunview to explore solar, BESS",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1602012/eden-inc-forms-alliance-sunview-explore-solar-bess",
+    "decision": "excluded",
+    "reason": "renewable energy targets with a non-binding equity letter; outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "CIMB upgrades Mynews to Buy, sees 30.8pct upside",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1602007/cimb-upgrades-mynews-buy-sees-308pct-upside",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "MCE Q1 revenue rises 23pct to RM48.5mil, net profit almost halved",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1602003/mce-q1-revenue-rises-23pct-rm485mil-net-profit-almost-halved",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "NST / Business Times",
+    "publisher": "NST / Business Times",
+    "title": "Anwar visits SMK Taman Tasik after social media complaint",
+    "url": "https://www.nst.com.my/news/nation/2026/12/1602001/anwar-visits-smk-taman-tasik-after-social-media-complaint",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Surviving the season of giving",
+    "url": "https://thesun.my/opinion/surviving-the-season-of-giving/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Turkish Football Federation official detained over ‘illegal betting’",
+    "url": "https://thesun.my/sports/football/turkish-football-federation-official-detained-over-illegal-betting/",
+    "decision": "excluded",
+    "reason": "foreign central bank",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "New Israeli PM Gadi Eisenkot says troops will remain in Gaza for a ‘very long time’",
+    "url": "https://thesun.my/news/world-news/new-israeli-pm-gadi-eisenkot-says-troops-will-remain-in-gaza-for-a-very-long-time/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Sun PhuQuoc Airways opens ticket sales for direct Narita–Ho Chi Minh City flights, with fares starting from JPY 28,840 one-way",
+    "url": "https://thesun.my/business/corporate-news/sun-phuquoc-airways-opens-ticket-sales-for-direct-narita-ho-chi-minh-city-flights-with-fares-starting-from-jpy-28840-one-way/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "7.2-magnitude earthquake hits off northern Japan’s Hokkaido coast, no tsunami alert",
+    "url": "https://thesun.my/news/world-news/asia/7-2-magnitude-earthquake-hits-off-northern-japans-hokkaido-coast-no-tsunami-alert/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Malaysia raises National Cyber Threat Level to Caution from Dec 24, says MKN",
+    "url": "https://thesun.my/news/malaysia-news/malaysia-raises-national-cyber-threat-level-to-caution-from-dec-24-says-mkn/",
+    "decision": "excluded",
+    "reason": "national security notice, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Manchester City open to January signings despite uncertain future",
+    "url": "https://thesun.my/sports/football/manchester-city-open-to-january-signings-despite-uncertain-future/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "UnionPay International Launch Physical Debit and Virtual Prepaid Cards via SimBanking App to Boost Tanzania–China Trade and Travel",
+    "url": "https://thesun.my/business/corporate-news/unionpay-international-launch-physical-debit-and-virtual-prepaid-cards-via-simbanking-app-to-boost-tanzania-china-trade-and-travel/",
+    "decision": "excluded",
+    "reason": "foreign market news",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Pochettino seeks ‘whole package’ in January to save Manchester United",
+    "url": "https://thesun.my/sports/football/pochettino-seeks-whole-package-in-january-to-save-manchester-united/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Sun",
+    "publisher": "The Sun",
+    "title": "Removal of defamatory social media posts depends on platform assessment, says Teo",
+    "url": "https://thesun.my/news/malaysia-news/removal-of-defamatory-social-media-posts-depends-on-platform-assessment-says-teo/",
+    "decision": "excluded",
+    "reason": "feed triage: outside the nine sectors and AI/Telco/ICT scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Zetrix AI's sukuk trustee seeks to intervene in Bursa's unpaid dividend suit",
+    "url": "https://theedgemalaysia.com/node/830374",
+    "decision": "included",
+    "reason": "Pacific Trustees intervention; hearing moved from 22 Dec to 21 Dec; RM105.2m over 50 CDS accounts; RM25m and RM2.87m defaults; body read",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-1"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "ZETRIX AI BERHAD - Bursa Malaysia Securities commences legal action (7:25pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719842",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-1"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Datasonic secures further two-year extension for RM140 mil foreign worker card supply contract",
+    "url": "https://theedgemalaysia.com/node/830353",
+    "decision": "included",
+    "reason": "24-month extension to 30 Apr 2029; value unchanged; body read",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-2"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "DATASONIC GROUP BERHAD - Letter of extension for iKad supply contract (5:28pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719642",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-2"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "After dropping Megaspeed, Bain-owned data centre cuts another tenant in Malaysia",
+    "url": "https://theedgemalaysia.com/node/830367",
+    "decision": "included",
+    "reason": "Bridge Data Centres terminating Zenlayer; US chip curbs; Bloomberg; body read",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-3"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Companies in the news: ... ICT Zone's 3Q profit rises 29% to highest since ACE Market transfer",
+    "url": "https://theedgemalaysia.com/node/830389",
+    "decision": "included",
+    "reason": "net profit RM5.69m; revenue RM54.09m; body read",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-4"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "ICT ZONE ASIA BERHAD - Quarterly results for the period ended 31 Oct 2026 (1:14pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719470",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-ai-4"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "MGB, Talam Transform call off Seri Kembangan mixed development joint venture",
+    "url": "https://theedgemalaysia.com/node/830369",
+    "decision": "included",
+    "reason": "deed of termination; 16.5 acres; combined GDV RM861.35m; body read",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-pd-1"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "MGB BERHAD - Deed of termination of joint venture agreement (5:09pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719581",
+    "decision": "included",
+    "reason": "the filing itself",
+    "date": "2026-12-18",
+    "itemId": "2026-12-19-pd-1"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Sunview targets 1GW solar, 2,000MWh battery projects through strategic partnerships",
+    "url": "https://theedgemalaysia.com/node/830380",
+    "decision": "excluded",
+    "reason": "renewable energy, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Bina Puri drops free warrants from up to RM74.58 mil rights issue",
+    "url": "https://theedgemalaysia.com/node/830364",
+    "decision": "excluded",
+    "reason": "construction company corporate action, no sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Chin Well banks on US AI infrastructure demand to offset weak European sales in FY2027",
+    "url": "https://theedgemalaysia.com/node/830383",
+    "decision": "excluded",
+    "reason": "fasteners, outside the IBS and wall-panel scope",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "MCE Holdings' 1Q net profit nearly halves amid higher costs",
+    "url": "https://theedgemalaysia.com/node/830377",
+    "decision": "excluded",
+    "reason": "auto parts, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Pos Malaysia's aviation unit secures RM30 mil loan to fund working capital",
+    "url": "https://theedgemalaysia.com/node/830375",
+    "decision": "excluded",
+    "reason": "postal and aviation, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Bursa Malaysia seeks public feedback on rules for trading foreign shares through local market",
+    "url": "https://theedgemalaysia.com/node/830354",
+    "decision": "excluded",
+    "reason": "exchange regulation, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "AI boom to drive Malaysia's exports in 2027, but at a slower pace - economists",
+    "url": "https://theedgemalaysia.com/node/830355",
+    "decision": "excluded",
+    "reason": "macro forecast, not a company development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "Brothers Nazir, Mubarak resign from Avangaad ahead of Dec 19 MACC asset declaration deadline",
+    "url": "https://theedgemalaysia.com/node/830357",
+    "decision": "excluded",
+    "reason": "governance and enforcement, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "National cyber threat level raised to caution effective Dec 24 - MKN",
+    "url": "https://theedgemalaysia.com/node/830388",
+    "decision": "excluded",
+    "reason": "national security notice, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "IMF raises Malaysia's 2026 GDP growth forecast to 5.4% but expects slower 2027 expansion",
+    "url": "https://theedgemalaysia.com/node/830385",
+    "decision": "excluded",
+    "reason": "macro forecast, outside the nine sectors",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Edge",
+    "publisher": "The Edge",
+    "title": "FBM KLCI rises 0.32% to 1,516.48 on Dec 18, 2026",
+    "url": "https://theedgemalaysia.com/node/830346",
+    "decision": "excluded",
+    "reason": "market wrap, not a sector development",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "The curious case of Zetrix",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/19/the-curious-case-of-zetrix",
+    "decision": "excluded",
+    "reason": "analysis piece; the filing facts are itemised as ai-1",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "Beyond the AI roller-coaster",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/19/beyond-the-ai-roller-coaster",
+    "decision": "excluded",
+    "reason": "market commentary, not a company development",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "KUMPULAN KITACON BERHAD - Notice of share buy-back (5:44pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719703",
+    "decision": "excluded",
+    "reason": "routine watchlist filing",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "CREST GROUP BERHAD - ESOS proposal (5:27pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719645",
+    "decision": "excluded",
+    "reason": "routine watchlist filing",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "PESONA METRO HOLDINGS BERHAD - Circular on proposed 3-into-1 share consolidation (11:27am)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719446",
+    "decision": "excluded",
+    "reason": "routine watchlist filing",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "CHIN HIN GROUP BERHAD - Share buy-back (6:14pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719781",
+    "decision": "excluded",
+    "reason": "routine watchlist filing",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "CHIN HIN GROUP PROPERTY BERHAD - Non related party transactions (5:29pm)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719637",
+    "decision": "excluded",
+    "reason": "separate listed entity from watchlist company Chin Hin Group Berhad; logged",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "Bursa announcements",
+    "publisher": "Bursa announcements",
+    "title": "ZETRIX AI BERHAD - Bursa Malaysia Securities commences legal action (9:07am)",
+    "url": "https://www.klsescreener.com/v2/announcements/view/11719412",
+    "decision": "excluded",
+    "reason": "morning filing superseded by the 7:25pm update itemised as ai-1",
+    "date": "2026-12-18"
+  },
+  {
+    "source": "TNGlobal",
+    "publisher": "TNGlobal",
+    "title": "TNGlobal feed",
+    "url": "https://technode.global/",
+    "decision": "excluded",
+    "reason": "403 at the feed fetch and again at the 07:22 recheck; unchecked today",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "The Malaysian Reserve",
+    "publisher": "The Malaysian Reserve",
+    "title": "The Malaysian Reserve feed",
+    "url": "https://themalaysianreserve.com/feed/",
+    "decision": "excluded",
+    "reason": "403; Cloudflare bot-wall terminal, no bypass attempted",
+    "date": "2026-12-19"
+  },
+  {
+    "source": "Bernama",
+    "publisher": "Bernama",
+    "title": "Bernama feed",
+    "url": "https://www.bernama.com/en/rssfeed.php",
+    "decision": "excluded",
+    "reason": "returned a small page with no in-window items",
+    "date": "2026-12-19"
+  }
+]
