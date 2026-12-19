@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-20",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-20T07:20:36+08:00",
+    "2026-12-20T07:21:02+08:00",
+    "2026-12-20T07:21:08+08:00",
+    "2026-12-20T07:21:36+08:00",
+    "2026-12-20T07:21:46+08:00",
+    "2026-12-20T07:22:15+08:00"
+  ],
+  "publishedAt": "2026-12-20T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "The US added nine Malaysian firms to its Entity List, barring them from buying Nvidia AI chips, alongside 47 firms in 12 countries",
+      "soWhat": "Export controls have moved from investigating Malaysian data halls to naming them, which turns compliance into a direct commercial risk for local operators and their tenants.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-20-ai-1"
+      ]
+    },
+    {
+      "headline": "Banks and payment firms capped DuitNow Transfer, DuitNow QR and Instant Transfer at RM10,000 per transaction with immediate effect",
+      "soWhat": "A blanket temporary cap across retail and corporate payments is an unusual step, taken after the national cyber threat level went to caution, and it shifts larger payments onto GIRO and RENTAS.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-20-ai-2"
+      ]
+    },
+    {
+      "headline": "The New Pantai Expressway 2 is 15% built and due for completion in October 2029, with IJM Corporation as the developer",
+      "soWhat": "A 2029 completion date on a highway through built-up Kuala Lumpur gives IJM a long-dated construction pipeline but keeps near-term revenue small.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-20-con-1"
+      ]
+    },
+    {
+      "headline": "The Defence Ministry says it has no objection to the PAC scrutinising LTAT's sale of its Boustead Plantations stake to Achi Jaya",
+      "soWhat": "The ministry is defending the disposal as transparent and Bumiputera-only, which sets up a test of whether a parliamentary review finds the process sound.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-20-pl-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Nine Malaysian firms added to the US Entity List; a RM10,000 cap on digital payments",
+      "items": [
+        {
+          "id": "2026-12-20-ai-1",
+          "headline": "US bars nine Malaysian firms from buying Nvidia AI chips, adding them to the Entity List",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-19",
+          "detail": "The US added nine Malaysian firms to its Entity List, Washington's primary export blacklist, barring them from buying Nvidia Corp's artificial intelligence chips. The notice, posted to the Federal Register, names Aolani Cloud Sdn Bhd, CHK Trading Sdn Bhd, Cosmos International Consultancy, Fusion Digital Sdn Bhd, Gamma Ilham Sdn Bhd, Greaterheat Pte Ltd, Novagate Cloud Sdn Bhd, Titan AI Tech Pte Ltd and ZData Computility among the Malaysian entries, alongside 13 new Singaporean firms. The US Department of Commerce's Bureau of Industry and Security said these entities represent an unacceptable risk of diversion of advanced computing items for China's AI research and development. Several ventures reportedly tied to Megaspeed, the Singaporean firm under investigation for allegedly smuggling Nvidia chips to China, were named in the filing, including Singapore-incorporated Aperia International Pte Ltd, which procured US-restricted Nvidia AI chips that Bloomberg later traced to a Megaspeed-linked data centre in China. The notice targeted an additional 47 firms in 12 countries, effective Dec 18 (The Edge, citing the Federal Register notice).",
+          "soWhat": "Named designations are harder to work around than investigations: Malaysian data-centre operators now have to vet tenants and sub-tenants against a published list, and the firms named face losing access to Nvidia supply entirely.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830396",
+              "title": "US bans nine Malaysian firms, dozens of others from buying Nvidia chips",
+              "date": "2026-12-19"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-20-ai-2",
+          "headline": "Banks and payment firms limit DuitNow Transfer, DuitNow QR and Instant Transfer to RM10,000 per transaction until further notice",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-19",
+          "detail": "All banks and financial institutions in Malaysia will limit selected digital payment services to RM10,000 per transaction with immediate effect until further notice. The temporary limit applies to all payments across DuitNow Transfer, DuitNow QR and Instant Transfer via the shared ATM network, according to a weekend joint statement from the Association of Banks in Malaysia, the Association of Islamic Banking and Financial Institutions Malaysia, the Association of Development Finance Institutions of Malaysia and Payments Network Malaysia (Paynet). The statement said the cap applies to retail and corporate customers alike, and that banking and payment services remain available, subject to limits set by customers or their banks. Customers and businesses needing to make larger payments were directed to Interbank GIRO, RENTAS or their bank. The move follows the National Security Council raising the national cybersecurity threat level from moderate to caution on Friday, after incidents reported in the US and Europe and a recent incident involving Changi Airport in Singapore (The Edge).",
+          "soWhat": "A temporary, blanket transaction cap is a blunt instrument that pushes large payments into slower rails; how long it stays in force, and whether it is extended to other channels, is the signal to watch for the digital payments and e-commerce ecosystem.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830408",
+              "title": "Banks, financial firms to limit certain digital payments to RM10,000 per transaction",
+              "date": "2026-12-19"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "NPE 2 at 15% and due in 2029; the Air Itam bypass nears completion",
+      "items": [
+        {
+          "id": "2026-12-20-con-1",
+          "headline": "New Pantai Expressway 2 reaches 15% progress and is due for completion in October 2029",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-19",
+          "detail": "The New Pantai Expressway 2 (NPE 2) project has reached 15% progress and is expected to be fully completed in October 2029. Communications Minister Datuk Seri Fahmi Fadzil said physical works have begun in Section 1, including piling and soil investigation, while works in Section 2 near Jalan Ihsan Putra are expected to start early next year. He said the Lembah Pantai MP's office is working with the developer, IJM Corporation Bhd, to make sure residents receive accurate information about traffic flow changes, and urged highway users to rely on official channels including IJM's website rather than social media for road widening and closure notices (Bernama, via The Edge).",
+          "soWhat": "The 15% physical progress against a 2029 completion date confirms this is a slow-burn contract for IJM; the practical near-term issue for the group is traffic management and community friction in Lembah Pantai, not revenue timing.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830412",
+              "title": "New Pantai Expressway 2 set for completion in October 2029 - Fahmi",
+              "date": "2026-12-19"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-20-con-2",
+          "headline": "The RM851 million Air Itam bypass is 94.63% complete and on track for April 2027",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-19",
+          "detail": "The Air Itam (Farlim)-Tun Dr Lim Chong Eu Expressway bypass project in Penang reached 94.63% physical progress as at Nov 30, with remaining works expected to be completed on schedule in April 2027. Penang infrastructure, transport and digital committee chairman Zairil Khir Johari said outstanding works include premix paving with 30% remaining, road barriers at 25%, streetlights at 20%, and road signs and bridge expansion joints each at 5%, under a scheduled recovery plan. The RM851 million bypass links Air Itam (Farlim) to the Tun Dr Lim Chong Eu Expressway (Bernama, via The Edge).",
+          "soWhat": "Near-complete state infrastructure with a defined finishing list is the low-risk end of the construction market; the remaining works are finishing trades, which typically carry better margins than structural work.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830415",
+              "title": "Air Itam bypass project 94.63% complete - Penang exco",
+              "date": "2026-12-19"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Defence Ministry clears the way for a PAC review of LTAT's Boustead Plantations sale",
+      "items": [
+        {
+          "id": "2026-12-20-pl-1",
+          "headline": "Defence Ministry has no objection to the PAC scrutinising LTAT's sale of its Boustead Plantations stake to Achi Jaya",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-19",
+          "detail": "The Defence Ministry has no objection if the Public Accounts Committee decides to scrutinise or investigate the Armed Forces Fund Board's (LTAT) decision to sell its stake in Boustead Plantations Bhd to Achi Jaya. Defence Minister Datuk Seri Mohamed Khaled Nordin said the transaction was carried out transparently and in accordance with established procedures, and that LTAT will explain the process when the time comes. He said the disposal of about 75% of LTAT's shareholding was aimed at reducing exposure to high-risk investments and was in line with recommendations in the Auditor General's Report two years ago, and that the offer was open only to Bumiputera companies. He was responding to PAC chairman Datuk Mas Ermieyati Samsudin, who said the committee would consider a proposal to investigate the decision (Bernama, via The Edge).",
+          "soWhat": "The ministry is pre-emptively defending the process, which suggests it expects the review to proceed; the terms of the Bumiputera-only offer and the valuation against the Auditor General's findings are where the scrutiny will land.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830411",
+              "title": "PAC free to scrutinise LTAT's Boustead Plantations share sale - minister",
+              "date": "2026-12-19"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "2 items: the US Entity List additions (The Edge) and the RM10,000 digital payment cap (The Edge). Logged: Taiwan's probe into firms sanctioned by the US over chip diversion; the US chip-tracking requirement; Bank Islam and Standard Chartered working to restore online services after an outage; the national cyber threat level raised to caution.",
+    "construction": "2 items: NPE 2 progress and completion date (Bernama via The Edge) and the Air Itam bypass (Bernama via The Edge). Logged: flash floods in Shah Alam and Klang, which are not project news.",
+    "propertyDevelopment": "No item. Logged: The Star's weekend pieces on the cost of cooling homes and on stalled luxury projects, which are analysis rather than a verified development; CBRE|WTW's 3Q2026 industrial property monitor (The Edge), which is industrial and outside the retail-only property investment scope.",
+    "propertyInvestment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window retail-property news; the CBRE|WTW monitor is industrial.",
+    "plantation": "1 item: the Defence Ministry's response on a PAC review of LTAT's Boustead Plantations disposal (Bernama via The Edge). This follows the PAC chairman's statement itemised on 19 Dec.",
+    "capitalFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the Bursa capture. Logged: the RM100 Sara aid payment scheduled for mid-Ramadan and the Christmas price control scheme covering 14 items from Dec 23 to 27, which are cost-of-living measures rather than financing news.",
+    "cablesManufacturing": "Checked: portals and the Bursa capture. No filings dated 19 or 20 Dec; no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the Bursa capture. No filings dated 19 or 20 Dec; no sector news.",
+    "hotels": "Checked: feeds, portals and the Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 19 Dec edition's verified cutoff (07:22:51 MYT 19 Dec) to 07:22:15 MYT 20 Dec (final recheck: six working feeds re-fetched 07:22:14-07:22:15, TNGlobal still 403; no new in-window items). Sunday edition: Bursa was closed and its announcement list showed no filings dated 19 or 20 Dec, the latest being 18 Dec at 7:44pm.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (97 nodes, 27 in window) with five bodies read; The Star's Sunday business listing was read in the browser (24 in-window links, all analysis, commentary or out of scope); the Bursa announcement list was checked and showed no weekend filings; nine news feeds were fetched at 07:21 and re-fetched at the final check.",
+    "Access gaps this run: TNGlobal returned 403 and The Malaysian Reserve returned 403 at the feed fetch; the Bernama feed returned a small page with no in-window items, so Bernama copy came through The Edge; EdgeProp was not swept in the browser.",
+    "Zetrix watch: no new filing today. The High Court hearing on Bursa Malaysia Securities' action is fixed for Monday 21 Dec 2026 and the sukuk trustee Pacific Trustees is seeking to intervene; the Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flag today: none of the twelve watchlist companies was named in an item body.",
+    "No watchlist filings: Bursa published no announcements dated 19 or 20 Dec, and the last 18 Dec filings were covered in yesterday's edition.",
+    "Zetrix AI (context, not watchlist): hearing on Monday 21 Dec; no new filing today."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 97,
+      "used": 5,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (97 nodes, 27 in window); bodies read for the Entity List, the payment cap, NPE 2, the Air Itam bypass and the LTAT response",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 30,
+      "used": 0,
+      "status": "checked",
+      "note": "announcement list checked; no filings dated 19 or 20 Dec, latest 18 Dec 7:44pm",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 24,
+      "used": 0,
+      "status": "checked",
+      "note": "Sunday business listing read in browser; all in-window items were analysis, commentary, promotional or out of scope",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 87,
+      "used": 0,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items; Bernama copy came through The Edge",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
