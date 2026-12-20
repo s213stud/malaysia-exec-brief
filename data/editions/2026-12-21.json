@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-21",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-21T07:25:39+08:00",
+    "2026-12-21T07:25:55+08:00",
+    "2026-12-21T07:26:01+08:00",
+    "2026-12-21T07:26:17+08:00",
+    "2026-12-21T07:26:27+08:00",
+    "2026-12-21T07:26:57+08:00"
+  ],
+  "publishedAt": "2026-12-21T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "The National Audit Department says the sale of LTAT's 75% Boustead Plantations stake was not an audit recommendation, contradicting the Defence Minister's account",
+      "soWhat": "The department's clarification narrows what the Auditor General's reports actually said to portfolio alignment, which puts the minister's justification and the PAC's review on a collision course.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-21-pl-1"
+      ]
+    },
+    {
+      "headline": "Fahmi Fadzil says the banking system is safe and no savings have been stolen in cyberattacks, after a weekend of social media claims",
+      "soWhat": "The government is trying to calm a rumour-driven panic while the RM10,000 payment cap stays in force, so credibility now rests on whether Nacsa's daily briefings keep finding nothing.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-21-ai-1"
+      ]
+    },
+    {
+      "headline": "Malaysia raised cyber preparedness after overseas incidents and the Armed Forces are at their highest readiness, with the Cyber Defence Operation Centre monitoring round the clock",
+      "soWhat": "The response has moved from a payments cap to military-grade monitoring, which tells you how seriously agencies are treating the threat even without a domestic breach.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-21-ai-3"
+      ]
+    },
+    {
+      "headline": "UEM Sunrise launched Tenun, its first Petaling Jaya project, with a RM755 million gross development value on 4.9 acres in Section 13",
+      "soWhat": "A 484-unit leasehold serviced apartment project at that GDV is a big bet on PJ buyers, and it lands while the wider market is working through stalled luxury stock.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-21-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Cyber response widens: banking safety assurance, a single official call prefix, and military-grade monitoring",
+      "items": [
+        {
+          "id": "2026-12-21-ai-1",
+          "headline": "Fahmi says the banking system is safe and no Malaysian savings have been stolen through cyberattacks",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-20",
+          "detail": "Communications Minister Datuk Seri Fahmi Fadzil said the country's banking system remains safe and secure, with no reported incidents of Malaysians' savings being stolen through cyberattacks. He said that based on briefings and reports from the National Cyber Security Agency (Nacsa), claims circulating on social media about money being stolen from bank accounts through cyber intrusions were untrue. He said he receives briefings and reports from Nacsa almost daily on cyberattack incidents, and that none had resulted in Malaysians' savings being stolen. He was responding to Saturday's statements by the Association of Banks in Malaysia and the Association of Islamic Banking and Financial Institutions Malaysia, which announced the RM10,000 per-transaction cap on selected digital payments (Bernama, via The Edge).",
+          "soWhat": "Denials from a minister and the banks only hold while Nacsa's daily reviews keep coming back clean; any confirmed breach would make the temporary cap look like an admission rather than a precaution.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830433",
+              "title": "Fahmi: Banking system safe, no theft of savings due to cyberattacks",
+              "date": "2026-12-20"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-21-ai-2",
+          "headline": "Malaysia is studying a single official phone number or prefix for enforcement agencies to combat impersonation scams",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-20",
+          "detail": "The Communications Ministry and the Malaysian Communications and Multimedia Commission are studying the introduction of a single official telephone number or prefix for enforcement agencies to help combat phone scam syndicates. Minister Datuk Seri Fahmi Fadzil said the proposal was modelled on systems used in several countries including Singapore, to give the public confidence that calls from official agencies are genuine. He said a caller from that number would be verifiably from the Royal Malaysian Police rather than someone impersonating officers from the anti-money-laundering team, the Criminal Investigation Department or another agency, and that the move was also meant to stop people panicking or falling victim to impersonation scams (Bernama, via The Edge).",
+          "soWhat": "A verified prefix only works if spoofing is blocked at the network level, so the real test is whether MCMC pairs it with caller-ID enforcement against telcos and gateways rather than just publishing a number.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830436",
+              "title": "Fahmi: Single official phone prefix proposed to identify genuine agency calls",
+              "date": "2026-12-20"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-21-ai-3",
+          "headline": "Malaysia raised cyber preparedness after overseas incidents, and the Armed Forces say they are at their highest readiness with 24-hour monitoring",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-20",
+          "detail": "Chief Secretary to the Government Tan Sri Shamsul Azri Abu Bakar said the country is stepping up preparedness against cyber threats following several reported incidents overseas, including one involving Singapore's Changi Airport, and that the National Cyber Security Agency with relevant agencies has drawn up action plans and held coordination meetings. He said Malaysia is also taking note of warnings, including one in the United Kingdom, about the possibility of the banking sector being targeted. Separately, Chief of Defence Force General Tan Sri Malek Razak Sulaiman said the Malaysian Armed Forces are at their highest state of readiness against cyber threats, with the Cyber Defence Operation Centre monitoring round the clock and sharing threat intelligence with Nacsa, CyberSecurity Malaysia, the Malaysian Communications and Multimedia Commission and international defence partners (Bernama, via The Edge).",
+          "soWhat": "The escalation from a payments cap to military cyber readiness in 48 hours is a significant posture shift; watch for concrete measures such as mandatory incident reporting or sector-specific audits rather than readiness statements.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830427",
+              "title": "Cyber threats: Malaysia heightens preparedness, situation under control - chief secretary",
+              "date": "2026-12-20"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830450",
+              "title": "Malaysian Armed Forces on highest alert, monitors cyber threats round the clock",
+              "date": "2026-12-20"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "The Audit Department contradicts the government's account of the Boustead Plantations sale",
+      "items": [
+        {
+          "id": "2026-12-21-pl-1",
+          "headline": "National Audit Department says the 75% Boustead Plantations disposal was not a specific audit recommendation but part of LTAT's own strategic planning",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-20",
+          "detail": "The disposal of about 75% of the Armed Forces Fund Board's (LTAT) shareholding in Boustead Plantations Bhd was not a specific recommendation by the National Audit Department but part of LTAT's own strategic planning, the department said in a statement. It said the Auditor-General's Reports over the past two years did not contain any specific recommendation for LTAT to dispose of its BPlant shareholding, including the 75% stake reported by the media on Dec 19. Based on its audit of LTAT's financial statements for 2023 to 2025, the recommendation was for LTAT to ensure its investment portfolio remained aligned with the Strategic Asset Allocation approved by its board and the Ministry of Finance, to manage risk exposure, maintain liquidity and optimise returns for contributors. The statement followed Defence Minister Datuk Seri Mohamed Khaled Nordin's remarks on Saturday that the disposal was in line with recommendations in the Auditor General's Report two years ago (Bernama, via The Edge).",
+          "soWhat": "The correction removes the government's stated audit cover for the sale, and it comes the day after the minister offered it; the PAC now has a documented discrepancy to examine rather than just a valuation question.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830441",
+              "title": "Disposal of 75% of LTAT shares in BPlant not a specific audit recommendation - National Audit Department",
+              "date": "2026-12-20"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "UEM Sunrise launches its first Petaling Jaya project",
+      "items": [
+        {
+          "id": "2026-12-21-pd-1",
+          "headline": "UEM Sunrise launches Tenun in Petaling Jaya Section 13, a RM755 million serviced apartment project on 4.9 acres",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-20",
+          "detail": "UEM Sunrise Bhd has launched Tenun, its maiden project in Petaling Jaya, Selangor, along Jalan Professor Khoo Kay Kim in Section 13. The leasehold serviced apartment project has a gross development value of RM755 million on a 4.9-acre parcel, with 484 units across two towers of 36 and 37 floors. Chief marketing officer Emily Teh said the project blends with the neighbourhood's character rather than adopting the aesthetic of the group's Mont'Kiara townships, which is reflected in the name Tenun, the Malay word for weave (The Edge, City & Country cover story).",
+          "soWhat": "A 484-unit leasehold launch at RM755 million is a meaningful bet on Petaling Jaya demand, and the low unit count per acre implies larger layouts and higher price points than the mass-market segment now absorbing most launches.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830097",
+              "title": "UEM Sunrise unveils Tenun in PJ's Section 13",
+              "date": "2026-12-20"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window construction news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: the minister's assurance that no savings were stolen (Bernama via The Edge), the proposed single official call prefix (Bernama via The Edge), and the wider cyber preparedness and military readiness statements (Bernama via The Edge). Logged: the US Senate passing chip export restrictions after the Nvidia scandal (FMT, NST); French prosecutors' estimate on the Credit Mutuel Arkea cyber heist and OpenAI's lender demands (foreign); Google Pixel 11 launch coverage (product news).",
+    "construction": "Checked: The Edge, The Star and the Bursa capture. No verified in-window construction news; NPE 2 and the Air Itam bypass were itemised on 20 Dec.",
+    "propertyDevelopment": "1 item: UEM Sunrise's Tenun launch (The Edge, City & Country). Logged: the Kampung Sungai Baru developer's third briefing for neighbouring landowners (NST), which is a community consultation rather than a new development.",
+    "propertyInvestment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window retail-property news; the Star's weekend pieces on cooling costs and stalled luxury are analysis.",
+    "plantation": "1 item: the National Audit Department's clarification on the LTAT-BPlant disposal (Bernama via The Edge). This follows the PAC statement on 19 Dec and the Defence Minister's remarks on 20 Dec.",
+    "capitalFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window licensed-moneylending news. The SCALER 2027 SME action plan (Bernama via The Edge) is enterprise policy, outside scope.",
+    "consumerFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the Bursa capture. No filings dated 21 Dec at the 07:26 check; no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the Bursa capture. No filings dated 21 Dec at the 07:26 check; no sector news.",
+    "hotels": "Checked: feeds, portals and the Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 20 Dec edition's verified cutoff (07:22:15 MYT 20 Dec) to 07:26:57 MYT 21 Dec (final recheck: six working feeds re-fetched 07:26:56-07:26:57, TNGlobal still 403; no new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (97 nodes, 31 in window) with six bodies read; The Star's Monday business listing was read in the browser (20 in-window links, all analysis or commentary); the Bursa announcement list was checked at 07:26 and showed no filings dated 21 Dec yet, the latest being 18 Dec at 7:44pm; nine news feeds were fetched at 07:25 and re-fetched at the final check.",
+    "Access gaps this run: TNGlobal returned 403 and The Malaysian Reserve returned 403 at the feed fetch; the Bernama feed returned a small page with no in-window items, so Bernama copy came through The Edge; EdgeProp was not swept in the browser.",
+    "Zetrix watch: the High Court hearing on Bursa Malaysia Securities' action is listed for today, 21 Dec 2026, with Pacific Trustees' intervention application still undecided. No Zetrix filing had appeared on Bursa by the 07:26 check, so the outcome will be covered in the next edition. The Macquarie injunction-hearing outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flag today: none of the twelve watchlist companies was named in an item body.",
+    "No watchlist filings: the Bursa announcement list showed no filings dated 21 Dec at the 07:26 check.",
+    "Zetrix AI (context, not watchlist): hearing listed for today; no filing yet."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 97,
+      "used": 5,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (97 nodes, 31 in window); bodies read for the Audit Department statement, the banking assurance, the call prefix, cyber preparedness, MAF readiness and the UEM Sunrise launch",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 30,
+      "used": 0,
+      "status": "checked",
+      "note": "announcement list checked at 07:26; no filings dated 21 Dec yet, latest 18 Dec 7:44pm",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 20,
+      "used": 0,
+      "status": "checked",
+      "note": "Monday business listing read in browser; all in-window links were analysis or commentary",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 100,
+      "used": 0,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; the Audit Department and LTAT items were carried by Bernama via The Edge and are itemised there",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; LTAT and US Senate chip items logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Boustead Plantations disposal item logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; US Senate chip export restrictions logged",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items; Bernama copy came through The Edge",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
