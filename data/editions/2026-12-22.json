@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-22",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-22T07:18:34+08:00",
+    "2026-12-22T07:18:55+08:00",
+    "2026-12-22T07:19:01+08:00",
+    "2026-12-22T07:19:37+08:00",
+    "2026-12-22T07:20:40+08:00",
+    "2026-12-22T07:21:38+08:00"
+  ],
+  "publishedAt": "2026-12-22T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "The High Court will rule on 4 January in Bursa Malaysia Securities' suit against Zetrix AI over RM105.2 million in unpaid dividends",
+      "soWhat": "The hearing produced no order, so the 50 affected shareholder accounts wait another two weeks and the sukuk default sits unresolved alongside it.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-22-ai-1"
+      ]
+    },
+    {
+      "headline": "Tuju Setia won a RM452.05 million subcontract to build the Women and Child Hospital Block in Melaka Tengah, running 59 months from December",
+      "soWhat": "This is the largest single job the group has announced this year and it lands just as hospital construction becomes the steadiest part of the domestic order book.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-22-con-1"
+      ]
+    },
+    {
+      "headline": "Pertama Digital's e-Jamin unit will run the online bail system for three years and may earn fixed-deposit returns on bail monies",
+      "soWhat": "Being paid in float rather than fees is an unusual model that ties the unit's income to bail volumes and interest rates rather than government budgets.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-22-ai-2"
+      ]
+    },
+    {
+      "headline": "United Malacca's second-quarter net profit fell 25.6% to RM41.2 million on weaker Malaysian estate output, but it raised its interim dividend to 20 sen from seven",
+      "soWhat": "Paying out nearly three times the prior dividend while profit falls signals confidence in cash, but the 18% drop in fresh fruit bunch output is the number to watch.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-22-pl-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Zetrix waits until 4 January; Pertama Digital wins the bail system; HeiTech Padu's shareholder shift",
+      "items": [
+        {
+          "id": "2026-12-22-ai-1",
+          "headline": "Court to rule on 4 January in Bursa's suit against Zetrix AI over RM105.2 million in unpaid dividends",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-21",
+          "detail": "Zetrix AI Bhd said the court will rule on Jan 4 on Bursa Malaysia Securities Bhd's suit over the technology company's unpaid cash dividends, and that further announcements would be made in due course. Bursa began proceedings on Dec 7 against Zetrix AI and its share registrar GAP Advisory Sdn Bhd for failing to pay dividends of 2.89 sen per share for FY2025, and is seeking a declaration that the company, its directors and officers breached the Main Market Listing Requirements, plus an order requiring it to determine outstanding entitlements and pay within two working days. As at Nov 23 the group still owed RM105.2 million across 50 shareholder accounts. The company had previously missed Bursa's Nov 23 deadline to pay. The sukuk trustee Pacific Trustees Bhd is separately seeking to intervene in the proceedings (The Edge, citing the 6:13pm Bursa filing).",
+          "soWhat": "A deferral to 4 January means the dividend dispute, the trustee's intervention and the sukuk default all stay open into the new year, with no cash moving to the 50 accounts before then.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830592",
+              "title": "Jan 4 decision in Bursa's suit against Zetrix AI over unpaid dividends",
+              "date": "2026-12-21"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720245",
+              "title": "ZETRIX AI BERHAD - Bursa Malaysia Securities commences legal action (6:13pm)",
+              "date": "2026-12-21"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-22-ai-2",
+          "headline": "Pertama Digital's Dapat Vista wins a three-year deal to run the e-Jamin online bail system and may keep fixed-deposit returns on bail monies",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-21",
+          "detail": "Pertama Digital Bhd's subsidiary Dapat Vista (M) Sdn Bhd is entitled to earn returns from investing bail deposits in approved fixed deposits under a new three-year agreement with the government to operate the Online Bail Management System, or e-Jamin. Dapat Vista is 80% owned by Television Airtime Services Sdn Bhd, itself 51% owned by Pertama Digital, with the remaining 20% held by HeiTech Padu Bhd. Pertama Digital said Dapat Vista may place bail monies in fixed deposits with approved local financial institutions, subject to prior consent from the respective bailors and other conditions, and is entitled to interest earned on monies held in designated bail deposit and investment accounts while providing its services at no cost to the government. The agreement was signed on Dec 21 with the Government of Malaysia, represented by the Office of the Chief Registrar of the Federal Court, and takes effect from Jan 1, 2027 (The Edge, citing the 6:32pm Bursa filing).",
+          "soWhat": "The economics rest on bail volume and short-term rates rather than a service fee, so the revenue is real but variable; the consent condition on each bailor also caps how much can be invested at once.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830593",
+              "title": "Pertama Digital unit can earn fixed deposit returns from e-Jamin bail monies under three-year govt deal",
+              "date": "2026-12-21"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720284",
+              "title": "PERTAMA DIGITAL BERHAD - Service agreement for the Online Bail Management System (6:32pm)",
+              "date": "2026-12-21"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-22-ai-3",
+          "headline": "Bestinet founder Aminul Islam becomes HeiTech Padu's largest shareholder with a 23.6% deemed stake",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-21",
+          "detail": "Bestinet founder Datuk Seri Aminul Islam Abdul Nor has emerged as a substantial shareholder in HeiTech Padu Bhd with a 23.613% deemed interest, held indirectly through MFiveSouthsea Sdn Bhd, the holding company of Rosetta Partners Sdn Bhd. The deemed interest covers 38.49 million HeiTech Padu shares. The change coincides with the cessation of the Kelantan ruler Sultan Muhammad V as a substantial shareholder, with both taking effect on Dec 17; filings show the two changes involve the same block of 38.49 million shares. Padujade Corp, the flagship of HeiTech Padu founder Datuk Seri Mohd Hilmey Mohd Taib, holds 10.48% (The Edge, citing Bursa filings).",
+          "soWhat": "A single block moving from a royal shareholder to the founder of Bestinet changes who controls an immigration-systems contractor, and Bestinet's own government contracts make the ownership link worth watching.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830616",
+              "title": "Bestinet founder Aminul Islam emerges as HeiTech Padu's largest shareholder with 23.6% stake",
+              "date": "2026-12-21"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720316",
+              "title": "HEITECH PADU BERHAD - Notice of interest of substantial shareholder: Aminul Islam (7:43pm)",
+              "date": "2026-12-21"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-22-ai-4",
+          "headline": "Foreign e-commerce platforms must register with LHDN and issue e-invoices from 1 January 2027",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-21",
+          "detail": "The Dewan Negara passed the Tax Collection, Administration and Enforcement Measures Bill 2026, which clarifies the obligation of foreign e-commerce platform providers to register with the Inland Revenue Board and implement e-invoicing from Jan 1, 2027. Deputy Finance Minister Liew Chin Tong said the provisions address enforcement challenges involving foreign platforms, particularly difficulty accessing transaction information, the absence of registered entities or representatives in Malaysia, and cross-border enforcement. He said the responsibility for issuing e-invoices lies with the platform providers rather than the merchants, which avoids overlapping responsibilities and additional compliance burden on exempt micro, small and medium enterprises while improving transparency in the digital economy (The Edge).",
+          "soWhat": "Shifting e-invoice duty onto the platforms pulls cross-border marketplaces into Malaysia's tax net and leaves local merchants largely untouched, but it also raises the compliance cost of selling into Malaysia from abroad.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830581",
+              "title": "Foreign e-commerce platforms required to register with LHDN, issue e-invoices from 2027",
+              "date": "2026-12-21"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Tuju Setia's RM452 million Melaka hospital subcontract",
+      "items": [
+        {
+          "id": "2026-12-22-con-1",
+          "headline": "Tuju Setia wins a RM452.05 million subcontract for the Women and Child Hospital Block in Melaka Tengah",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-21",
+          "detail": "Tuju Setia Bhd said its wholly-owned subsidiary Tuju Setia Sdn Bhd, through Pembinaan Tuju Setia Sdn Bhd, accepted a letter of award from Naluri Rezeki Sdn Bhd to undertake subcontract works for the construction of a Women and Child Hospital Block in Melaka Tengah, Melaka. The subcontract is valued at RM452.05 million for a period of 59 months starting December 2026. The group said the contract is expected to contribute positively to earnings and net assets per share for the financial year ending Dec 31, 2027 until completion, is in the ordinary course of business, and carries normal operational and execution risk (The Star, citing the 5:24pm Bursa filing).",
+          "soWhat": "A 59-month hospital job of this size gives Tuju Setia multi-year revenue visibility, but hospital work is technically demanding and the group is taking on a subcontract from another contractor rather than the employer.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/22/tuju-setia-lands-rm452mil-melaka-project",
+              "title": "Tuju Setia lands RM452mil Melaka project",
+              "date": "2026-12-21"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720091",
+              "title": "TUJU SETIA BERHAD - Letter of award from Naluri Rezeki Sdn Bhd (5:24pm)",
+              "date": "2026-12-21"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "tujusetia"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "United Malacca raises its interim dividend while profit falls",
+      "items": [
+        {
+          "id": "2026-12-22-pl-1",
+          "headline": "United Malacca's 2Q net profit falls 25.6% to RM41.2 million but it raises the interim dividend to 20 sen",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-12-21",
+          "detail": "United Malacca Bhd reported a 25.6% decline in second-quarter net profit to RM41.2 million from RM55.37 million a year earlier amid lower earnings from its Malaysian operations. Revenue for the three months ended Oct 31, 2026 fell 16% to RM201.97 million. The group declared a first interim dividend of 20 sen per share payable Jan 29, against seven sen a year earlier. Plantation profit from Malaysian operations fell 35% to RM36 million as fresh fruit bunch production dropped 18%, even though the average crude palm oil price realised was higher at RM4,525 per tonne against RM4,370; the average palm kernel price fell to RM3,334 per tonne from RM3,580. Indonesian plantation profit rose 11% to RM16.6 million on 17% higher fresh fruit bunch output (The Edge, citing the 5:40pm and 5:45pm filings).",
+          "soWhat": "The higher dividend against weaker profit is a payout-ratio decision rather than an earnings signal, and the 18% fall in Malaysian fresh fruit bunch output is the operational issue that decides the next two quarters.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830591",
+              "title": "United Malacca declares higher dividend despite 26% fall in 2Q net profit",
+              "date": "2026-12-21"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720140",
+              "title": "UNITED MALACCA BERHAD - Quarterly results for the period ended 31 Oct 2026 (5:40pm)",
+              "date": "2026-12-21"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: the Zetrix ruling date (The Edge + filing), Pertama Digital's e-Jamin agreement (The Edge + filing), the HeiTech Padu shareholder change (The Edge + filing) and the foreign e-commerce e-invoicing law (The Edge). Logged: Singapore tightening pressure on Megaspeed with a new probe (Bloomberg); data-centre operators told not to deal with the 47 US-blocked entities (Berita Harian, body not rendered); the Edge Weekly State of the Nation piece on chip curbs cooling the data centre boom, which is analysis.",
+    "construction": "1 item: Tuju Setia's RM452.05m Melaka hospital subcontract (The Star + filing; Berita Harian also reported it). Logged: the Edge Weekly analysis of the water works pipeline; Exsim Hospitality's RM40m job win and Propel Global's Kuching contract (The Star), both small; the Star's report that fewer data-centre awards could dampen the building sector.",
+    "propertyDevelopment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window development news; Techbond's RM8.7m Seremban land purchase (The Star) is an industrial land buy by an adhesives maker, outside the development scope.",
+    "propertyInvestment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window retail-property news. Menara Worldwide's sale to Syed Mokhtar-linked parties (The Edge, sources) is an office asset, outside the retail-only scope.",
+    "plantation": "1 item: United Malacca's second quarter and higher dividend (The Edge + filings).",
+    "capitalFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the Bursa capture. Logged: AEON Credit's 3Q net profit rising to RM93.49m on stronger financing growth (The Edge, The Star), which is general consumer credit rather than civil-servant financing, so it is outside this sector's scope; banking groups clarifying that the RM10,000 DuitNow limit still allows multiple daily transfers (Malay Mail).",
+    "cablesManufacturing": "Checked: portals and the Bursa capture. Southern Cable filed an EPF shareholding change (5:12pm); no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the Bursa capture. No filings from OKA, Crest Group or Tuju Setia beyond the construction award; no IBS or wall-panel news.",
+    "hotels": "Checked: feeds, portals and the Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 21 Dec edition's verified cutoff (07:26:57 MYT 21 Dec) to 07:21:38 MYT 22 Dec (final recheck: six working feeds re-fetched 07:21:36-07:21:38, TNGlobal still 403; one new item, a foreign health story, out of scope).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (100 nodes, 50 in window) with five bodies read; The Star's business listing was read in the browser (33 in-window links) with the Tuju Setia body read; the 21 Dec Bursa announcement list was loaded through the KLSE Screener mirror (630 rows) and filtered, with five filings itemised and the watchlist filings logged; nine news feeds were fetched at 07:18 and re-fetched at the final check.",
+    "Access gaps this run: TNGlobal returned 403 and The Malaysian Reserve returned 403 at the feed fetch; the Bernama feed returned a small page with no in-window items; the Berita Harian data-centre item's body did not render to fetch, so it is logged rather than itemised; EdgeProp was not swept in the browser.",
+    "Zetrix watch: the High Court heard the matter on 21 Dec and will rule on 4 Jan 2027; the sukuk trustee's intervention application is still undecided and the Macquarie injunction outcome remains unreported.",
+    "Political context (outside the nine sectors, logged only): BN announced its withdrawal from the unity government, Khaled Nordin was named deputy prime minister replacing Zahid, and Johan Mahmood Merican was assented as finance minister; the FBM KLCI fell 0.45% to 1,509.67."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Tuju Setia Berhad (tujusetia) - RM452.05m Melaka hospital subcontract through Pembinaan Tuju Setia (con-1).",
+    "Watchlist filings, logged: Chin Hin Group share buy-back (5:53pm); Pesona Metro share buy-back (5:35pm); Southern Cable EPF shareholding change (5:12pm).",
+    "No filings from OKA, Master Tec, Crest Builder, GDB, TCS, Inta Bina, Nestcon or Kumpulan Kitacon in the 630-row capture, and no in-body mentions of them today.",
+    "Zetrix AI (context, not watchlist): ruling set for 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "Bursa announcements",
+      "scanned": 630,
+      "used": 5,
+      "status": "checked",
+      "note": "21 Dec list loaded via KLSE Screener mirror (630 rows) and filtered; Zetrix, Pertama Digital, HeiTech Padu, Tuju Setia and United Malacca filings itemised; watchlist filings logged",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Edge",
+      "scanned": 100,
+      "used": 5,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (100 nodes, 50 in window); bodies read for Zetrix, Pertama Digital, United Malacca, HeiTech Padu and the e-invoicing bill",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 33,
+      "used": 1,
+      "status": "checked",
+      "note": "business listing read in browser; Tuju Setia body read; the rest were analyst notes, market wraps or out of scope",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Tuju Setia and Zetrix items logged as corroboration; the data-centre entity-list item body did not render",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 46,
+      "used": 0,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; the RM10,000 DuitNow clarification logged",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Zetrix and Pertama Digital items logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Zetrix ruling date logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
