@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-23",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-23T07:17:31+08:00",
+    "2026-12-23T07:17:44+08:00",
+    "2026-12-23T07:17:57+08:00",
+    "2026-12-23T07:18:26+08:00",
+    "2026-12-23T07:19:03+08:00",
+    "2026-12-23T07:20:40+08:00"
+  ],
+  "publishedAt": "2026-12-23T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Bursa Malaysia told stockbrokers to tighten cybersecurity after trading platforms at several brokerages were disrupted, naming TA Securities, CGS iTrade and AmEquities",
+      "soWhat": "The cyber threat has moved from government advisories to actual trading outages, which is the first sign the alert level is costing the market money rather than just attention.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-23-ai-1"
+      ]
+    },
+    {
+      "headline": "The EPF blocked i-Akaun and its website for users in Malaysia, and MCMC and Nacsa raised the national cyber threat level to Alert from Dec 24",
+      "soWhat": "Restricting members' access to their own retirement accounts is the most disruptive precaution yet, and the agencies attribute the heightened threat to AI making attacks faster and larger.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-23-ai-2"
+      ]
+    },
+    {
+      "headline": "Vestland won a RM219.12 million East Coast state road maintenance contract running from Dec 29, 2026 to Dec 31, 2034",
+      "soWhat": "An eight-year maintenance term gives Vestland recurring revenue well past the current construction cycle, which is a different risk profile from its build-only contracts.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-23-con-1"
+      ]
+    },
+    {
+      "headline": "Penang hotels expect 80% to 90% occupancy through year-end after a sold-out Penang Bridge marathon weekend",
+      "soWhat": "A strong festive close in Penang is a rare positive data point for the hotel sector, though it rests on school holidays and event demand rather than corporate travel.",
+      "sectorKeys": [
+        "hotels"
+      ],
+      "itemIds": [
+        "2026-12-23-ho-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Cyber alert hits brokers, the EPF and the national threat level",
+      "items": [
+        {
+          "id": "2026-12-23-ai-1",
+          "headline": "Bursa Malaysia urges brokers to tighten cybersecurity after trading platform disruptions at TA Securities, CGS iTrade and AmEquities",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-22",
+          "detail": "Bursa Malaysia has urged stockbrokers to strengthen cybersecurity following disruptions to several local brokerages' trading platforms. Brokers and market participants were advised to remain vigilant and conduct additional cybersecurity checks on their platforms and systems, with measures that may include temporary suspension of certain functions and services where necessary. The exchange said affected brokers have initiated immediate steps, investigations and recovery efforts in line with their incident response procedures. Bursa was responding to queries from The Edge after reports of interruptions to usual trading on several brokerages' online platforms, including TA Securities Holdings Bhd, CGS iTrade operated by CGS International Securities Malaysia Bhd, and the AmEquities Futures mobile app under AmInvestment Bank (The Edge).",
+          "soWhat": "Trading outages during a national cyber alert are a reputational and operational risk for brokers, and the advice to suspend functions where necessary signals the exchange expects more incidents before the alert is lifted.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830720",
+              "title": "Bursa urges tighter cybersecurity measures as trading disruptions hit local brokers",
+              "date": "2026-12-22"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-23-ai-2",
+          "headline": "EPF restricts i-Akaun and website access for users in Malaysia as MCMC and Nacsa raise the cyber threat level to Alert",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-22",
+          "detail": "The Employees Provident Fund has temporarily restricted access to its i-Akaun platform and official website for users located in Malaysia with immediate effect as a precaution against heightened cybersecurity threats. In a Facebook post, EPF said the restrictions follow an increase in the National Cyber Threat Level, which it described as moving from Moderate to Caution, effective Dec 24, 2026, and that safeguarding members' information and interests remains a priority. In a separate joint statement, the Malaysian Communications and Multimedia Commission and the National Cyber Security Agency urged the public and public and private sector organisations to strengthen preparedness following the elevation of the National Cyber Threat Level from Moderate to Alert, also effective Dec 24, citing the evolving global threat landscape and the misuse of artificial intelligence enabling more sophisticated attacks faster and at larger scale. The agencies said the situation remains under control, as announced by the National Security Council on Dec 18, and advised strong unique passwords, multi-factor authentication and never sharing passwords, PINs or one-time codes (The Edge, citing Bernama).",
+          "soWhat": "Two official communications describe the new threat level differently, Caution at the EPF and Alert at MCMC and Nacsa, which matters because the level determines what agencies and companies are required to do; the practical effect is already visible in blocked member access to retirement accounts.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830760",
+              "title": "EPF temporarily halts i-Akaun, website access for Malaysian users",
+              "date": "2026-12-22"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830761",
+              "title": "MCMC, Nacsa urge public to step up cybersecurity measures",
+              "date": "2026-12-22"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-23-ai-3",
+          "headline": "Ramssol is buying 48.997% of GeekStart for RM35 million to take its stake to 99.997%",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-22",
+          "detail": "Ramssol Group Bhd's 99.9%-owned subsidiary Rams Solutions Co Ltd in Thailand has entered a conditional share sale and purchase agreement with Rujirat Chuangsungnern to acquire 48.997% of GeekStart for RM35 million. The acquisition will be satisfied with about RM20.04 million in cash and the issuance of 21 million new Ramssol shares at an issue price of RM0.7125 per consideration share. Ramssol said the deal will align GeekStart's activities and resource deployment with the group's strategy and support plans to strengthen and expand its digital solutions and technology offerings, and will simplify the shareholding structure by making GeekStart a 99.997%-owned subsidiary (The Star, citing Bernama and the 5:28pm Bursa filing).",
+          "soWhat": "Buying out a minority partner with a mix of cash and new shares is a tidy consolidation, but it dilutes existing holders at RM0.7125 a share and puts more of Ramssol's story in one Thai digital-solutions business.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/23/ramssol-to-buy-geekstart-stake-for-rm35mil",
+              "title": "Ramssol to buy GeekStart stake for RM35mil",
+              "date": "2026-12-22"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720523",
+              "title": "RAMSSOL GROUP BERHAD - Non related party transactions (5:28pm)",
+              "date": "2026-12-22"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Vestland's eight-year road maintenance contract",
+      "items": [
+        {
+          "id": "2026-12-23-con-1",
+          "headline": "Vestland bags a RM219.12 million East Coast state road maintenance contract running to end-2034",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-22",
+          "detail": "Vestland Bhd's indirect wholly-owned subsidiary Vestland Infra Sdn Bhd has accepted a contract from Euro Saga Sdn Bhd to undertake road maintenance and associated works for state roads in the east coast region, valued at RM219.12 million. The contract commences Dec 29, 2026 and is to be completed Dec 31, 2034. Vestland said the contract is expected to contribute positively to earnings and net assets, is in the ordinary course of business, and that it foresees no exceptional risks beyond normal operational risks. Joint group managing director Datuk Seri Justin Soo Sze Ching said the project lets the group contribute to the upkeep of essential public infrastructure (The Star, citing the 5:26pm Bursa filing; Berita Harian, NST and The Sun also reported it).",
+          "soWhat": "Maintenance work spread over eight years is annuity-like revenue that smooths the lumpiness of construction contracts, and it is a segment where the group has been building a track record.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/23/vestland-bags-rm219mil-road-maintenance-job",
+              "title": "Vestland bags RM219mil road maintenance job",
+              "date": "2026-12-22"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720525",
+              "title": "VESTLAND BERHAD - Letter of award from Euro Saga Sdn Bhd (5:26pm)",
+              "date": "2026-12-22"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "YNH Property gives up RPS dividends in its Jalan Sultan Ismail land sale",
+      "items": [
+        {
+          "id": "2026-12-23-pd-1",
+          "headline": "YNH Property forgoes dividends on RM45.5 million of redeemable preference shares in its RM455 million land sale to a Chin Hin Group Property unit",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-22",
+          "detail": "YNH Property Bhd has agreed to forgo dividend entitlements on the RM45.5 million of redeemable preference shares it is due to receive under its deal to dispose of a prime freehold land parcel in Kuala Lumpur for RM455 million to a 70%-owned subsidiary of Chin Hin Group Property Bhd. A supplementary agreement between YNH Land Sdn Bhd and Chin Hin Property (JSI) Sdn Bhd removed the dividend entitlement attached to the RPS, with the remaining 30% of CHPJSI held by EC Properties (M) Sdn Bhd. All other terms are unchanged. The deal covers a 2.61-acre freehold commercial development parcel along Jalan Sultan Ismail, comprising RM409.48 million in cash, RM45.5 million in RPS and a 10% stake in CHPJSI, with YNH earmarking RM375 million of the cash to redeem perpetual securities (The Edge, citing the 7:01pm Bursa filing).",
+          "soWhat": "Giving up the RPS coupon improves the buyer's economics and probably eased the deal to completion, but it also removes a small income stream YNH would otherwise have booked while it waits for the cash.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830756",
+              "title": "YNH Property forgoes dividend on redeemable preference shares in land deal",
+              "date": "2026-12-22"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720628",
+              "title": "YNH PROPERTY BERHAD - Non related party transactions: supplementary agreement (7:01pm)",
+              "date": "2026-12-22"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "Penang hotels head into year-end at 80-90% occupancy",
+      "items": [
+        {
+          "id": "2026-12-23-ho-1",
+          "headline": "Penang hotels expect 80% to 90% occupancy through Dec 31 after a sold-out Penang Bridge marathon weekend",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Penang hotels are expecting occupancy of up to 90% through to the end of the year. Malaysian Association of Hoteliers Penang chairman Datuk Tony Goh said almost all hotels were fully booked over the Dec 12-13 weekend, driven by the Penang Bridge International Marathon, and that hotels expect 80% to 90% occupancy through Dec 31. State tourism and creative economy committee chairman Wong Hon Wai said 25,495 runners took part in the marathon, including 1,933 international participants, and cited school holidays in Malaysia and Singapore among the drivers (Malay Mail).",
+          "soWhat": "Event-led demand is filling rooms at the year-end peak, but the test for Penang is whether rates hold once the school holidays and marathon traffic pass in January.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/23/penang-hotels-eye-up-to-90pc-occupancy-through-year-end-as-festive-crowds-roll-in/247440",
+              "title": "Penang hotels eye up to 90pc occupancy through year-end as festive crowds roll in",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: Bursa's cybersecurity advisory to brokers (The Edge), the EPF access restriction with the MCMC-Nacsa threat-level statement (The Edge, Bernama) and Ramssol's GeekStart buyout (The Star + filing). Logged: Cyber alert keeps LGMS in spotlight after a 50% surge; Bursa and BNM restricting website access; UCrest's partnership press release (a different company from Crest Group); Singapore's UOB-Kay Hian identifying 10,000 more clients affected by a cyber breach and the S&P downgrade of Nvidia (foreign).",
+    "construction": "1 item: Vestland's RM219.12m eight-year road maintenance contract (The Star + filing; Berita Harian, NST and The Sun also reported it). Logged: Crest Builder's earnings visibility note (The Star), whose body did not render, so the analyst view is not itemised; LAC Med's RM25.7m hospital supply deal (The Star), which is medical supplies rather than construction.",
+    "propertyDevelopment": "1 item: YNH Property forgoing RPS dividends in the RM455m Jalan Sultan Ismail sale (The Edge + filing). Logged: AME Elite's RM8.5bil industrial park pipeline (Edge Weekly) and Matrix Concepts' 30-year cover story (City & Country), both features rather than new developments.",
+    "propertyInvestment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window retail-property news.",
+    "plantation": "Checked: feeds, portals and the Bursa capture. No verified in-window plantation news. Hamzah Zainudin's pledge to probe the RM4.3bil Boustead Plantations sale if the opposition wins GE16 (NST) is a political statement, logged not itemised.",
+    "capitalFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the Bursa capture. No filings from Southern Cable or Master Tec on 22 Dec; no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the Bursa capture. No filings from OKA or Crest Group; no IBS or wall-panel news.",
+    "hotels": "1 item: Penang hotel occupancy expectations (Malay Mail)."
+  },
+  "generalCoverage": [
+    "Edition window: from the 22 Dec edition's verified cutoff (07:21:38 MYT 22 Dec) to 07:20:40 MYT 23 Dec (final recheck: six working feeds re-fetched 07:20:38-07:20:40, TNGlobal still 403; no new in-window items).",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (98 nodes, 47 in window) with five bodies read; The Star's business listing was read in the browser (40 in-window links) with three bodies fetched; the 22 Dec Bursa announcement list was loaded through the KLSE Screener mirror (630 rows) and filtered, with three filings itemised and the watchlist filings logged; nine news feeds were fetched at 07:17 and re-fetched at the final check.",
+    "Access gaps this run: TNGlobal returned 403 and The Malaysian Reserve returned 403 at the feed fetch; the Bernama feed returned a small page with no in-window items, so Bernama copy came through The Edge and The Star; the Star's Crest Builder article body did not render; EdgeProp was not swept in the browser.",
+    "Zetrix watch: no new filing today. The court will rule on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends, and the sukuk trustee's intervention application remains undecided. The Macquarie injunction outcome remains unreported.",
+    "Cyber context: the national cyber threat level rises on Dec 24, with the EPF describing it as Caution and MCMC and Nacsa describing it as Alert; the differing labels are noted in item ai-2."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flag today: none of the twelve watchlist companies was named in an item body. Crest Builder appears only in a Star analyst piece whose body did not render, so it is not flagged.",
+    "Watchlist filings, logged: Chin Hin Group share buy-back (5:44pm) and a substantial shareholder change for Datuk Seri Chiau Beng Teik (5:04pm); Pesona Metro share buy-back (5:41pm).",
+    "No filings from OKA, Master Tec, Tuju Setia, GDB, TCS, Inta Bina, Nestcon, Southern Cable or Kumpulan Kitacon on 22 Dec.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 98,
+      "used": 3,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (98 nodes, 47 in window); bodies read for Bursa's cyber advisory, EPF, MCMC-Nacsa, YNH Property and the companies roundup",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 630,
+      "used": 3,
+      "status": "checked",
+      "note": "22 Dec list loaded via KLSE Screener mirror (630 rows) and filtered; Vestland, Ramssol and YNH Property filings itemised; watchlist filings logged",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 40,
+      "used": 2,
+      "status": "checked",
+      "note": "business listing read in browser; Vestland and Ramssol bodies read; Crest Builder body did not render",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 52,
+      "used": 1,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; Penang hotels body read; Miti data-centre screening and Bursa-BNM access restrictions logged",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Vestland, Hamzah Boustead and Yew Lee items logged",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Vestland contract logged as corroboration",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 9,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; Vestland and Binastra items logged",
+      "publishers": []
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; S&P's Nvidia downgrade and US chip-curb market reaction logged as foreign",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
