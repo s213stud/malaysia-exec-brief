@@ -2276,5 +2276,15 @@
     "decision": "excluded",
     "reason": "returned a small page with no in-window items; Bernama copy came through The Edge and The Star",
     "date": "2026-12-23"
+  },
+  {
+    "source": "The Star",
+    "publisher": "The Star",
+    "title": "QuickCheck: Has EPF temporarily restricted access to i-Akaun and its website?",
+    "url": "https://www.thestar.com.my/news/true-or-not/2026/12/22/quickcheck-has-epf-temporarily-restricted-access-to-i-akaun-and-its-website",
+    "decision": "included",
+    "reason": "fact-check quoting the EPF statement that access is limited to users in Malaysia; verdict TRUE",
+    "date": "2026-12-22",
+    "itemId": "2026-12-23-ai-2"
   }
 ]

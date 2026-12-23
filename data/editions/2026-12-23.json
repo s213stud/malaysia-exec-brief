@@ -23,8 +23,8 @@
       ]
     },
     {
-      "headline": "The EPF blocked i-Akaun and its website for users in Malaysia, and MCMC and Nacsa raised the national cyber threat level to Alert from Dec 24",
-      "soWhat": "Restricting members' access to their own retirement accounts is the most disruptive precaution yet, and the agencies attribute the heightened threat to AI making attacks faster and larger.",
+      "headline": "The EPF restricted i-Akaun and its website to users located in Malaysia, cutting off overseas access, and MCMC and Nacsa raised the national cyber threat level to Alert from Dec 24",
+      "soWhat": "Overseas members lose remote access to their own retirement accounts while the official threat level has not yet changed; the agencies attribute the heightened risk to AI making attacks faster and larger.",
       "sectorKeys": [
         "aiTelcoIct"
       ],
@@ -78,13 +78,19 @@
         },
         {
           "id": "2026-12-23-ai-2",
-          "headline": "EPF restricts i-Akaun and website access for users in Malaysia as MCMC and Nacsa raise the cyber threat level to Alert",
+          "headline": "EPF limits i-Akaun and website access to users located in Malaysia, blocking overseas members, as MCMC and Nacsa raise the cyber threat level to Alert",
           "verdict": "Watch",
           "freshness": "current",
           "publishedDate": "2026-12-22",
-          "detail": "The Employees Provident Fund has temporarily restricted access to its i-Akaun platform and official website for users located in Malaysia with immediate effect as a precaution against heightened cybersecurity threats. In a Facebook post, EPF said the restrictions follow an increase in the National Cyber Threat Level, which it described as moving from Moderate to Caution, effective Dec 24, 2026, and that safeguarding members' information and interests remains a priority. In a separate joint statement, the Malaysian Communications and Multimedia Commission and the National Cyber Security Agency urged the public and public and private sector organisations to strengthen preparedness following the elevation of the National Cyber Threat Level from Moderate to Alert, also effective Dec 24, citing the evolving global threat landscape and the misuse of artificial intelligence enabling more sophisticated attacks faster and at larger scale. The agencies said the situation remains under control, as announced by the National Security Council on Dec 18, and advised strong unique passwords, multi-factor authentication and never sharing passwords, PINs or one-time codes (The Edge, citing Bernama).",
-          "soWhat": "Two official communications describe the new threat level differently, Caution at the EPF and Alert at MCMC and Nacsa, which matters because the level determines what agencies and companies are required to do; the practical effect is already visible in blocked member access to retirement accounts.",
+          "detail": "The Employees Provident Fund has applied temporary access restrictions to its digital platforms so that access to i-Akaun and the EPF website is only available to users located in Malaysia, with immediate effect, which cuts off members outside the country. In a statement on Dec 21, the EPF said: “With immediate effect, access to i-Akaun and the EPF website will only be available to users located in Malaysia,” adding that the restrictions are temporary and part of its precautionary measures following the revision of the National Cyber Threat Level. It urged members to remain vigilant, never share passwords, user IDs or login credentials, and use only official EPF channels. In a separate joint statement, the Malaysian Communications and Multimedia Commission and the National Cyber Security Agency urged the public and public and private sector organisations to strengthen preparedness following the elevation of the National Cyber Threat Level from Moderate to Alert, effective Dec 24, citing the evolving global threat landscape and the misuse of artificial intelligence enabling more sophisticated attacks faster and at larger scale; they said the situation remains under control as announced by the National Security Council on Dec 18. The EPF described the change as moving from Moderate to Caution, also effective Dec 24, so the two official communications label the new level differently (The Star QuickCheck, which rated the restriction claim true and quoted the EPF statement; The Edge).",
+          "soWhat": "Blocking access from outside Malaysia protects the domestic platform but hits Malaysians working abroad who manage their accounts remotely, and the restriction is already live while the official threat-level change only takes effect on Dec 24.",
           "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/news/true-or-not/2026/12/22/quickcheck-has-epf-temporarily-restricted-access-to-i-akaun-and-its-website",
+              "title": "QuickCheck: Has EPF temporarily restricted access to i-Akaun and its website?",
+              "date": "2026-12-22"
+            },
             {
               "publisher": "The Edge",
               "url": "https://theedgemalaysia.com/node/830760",
@@ -290,9 +296,9 @@
     {
       "source": "The Star",
       "scanned": 40,
-      "used": 2,
+      "used": 3,
       "status": "checked",
-      "note": "business listing read in browser; Vestland and Ramssol bodies read; Crest Builder body did not render",
+      "note": "business listing read in browser; Vestland and Ramssol bodies read; the QuickCheck fact-check body read; Crest Builder body did not render",
       "publishers": [
         "The Star"
       ]
