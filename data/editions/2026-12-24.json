@@ -8,9 +8,9 @@
     "2026-12-24T07:21:56+08:00",
     "2026-12-24T07:22:21+08:00",
     "2026-12-24T07:22:50+08:00",
-    "2026-12-24T07:25:40+08:00"
+    "2026-12-24T07:26:59+08:00"
   ],
-  "publishedAt": "2026-12-24T07:40:00+08:00",
+  "publishedAt": "2026-12-24T07:26:47+08:00",
   "keyTakeaways": [
     {
       "headline": "Sarawak will suspend electronic payments for state government services from 24 December, covering Service Sarawak, cards, FPX and S Pay Global",
@@ -278,7 +278,7 @@
   },
   "generalCoverage": [
     "Edition window: from the 23 Dec edition's verified cutoff (07:20:40 MYT 23 Dec) to the final recheck time recorded in the last check entry.",
-    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (97 nodes, 46 in window) with four bodies read; The Star's business listing was read in the browser (38 in-window links) and four article bodies were fetched, none of which rendered article text, so no Star source is cited today; the 23 Dec Bursa announcement list was loaded through the KLSE Screener mirror (630 rows) and filtered, with two filings itemised and the watchlist filings logged; seven news feeds were fetched at 07:21 and re-fetched at the final check.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (97 nodes, 46 in window) with four bodies read; The Star's business listing was read in the browser (38 in-window links) and four article bodies were fetched, none of which rendered article text, so no Star source is cited today; the 23 Dec Bursa announcement list was loaded through the KLSE Screener mirror (630 rows) and filtered, with four filings itemised and the watchlist filings logged; seven news feeds were fetched at 07:21, and The Edge homepage and The Star business page were re-checked at 07:26:59, which returned no rendered listing text, so the 07:22 listing resolution stands as the last full listing check.",
     "Access gaps this run: Berita Harian and NST returned HTTP 403 to two fetch attempts each with different user agents, so both are unchecked today - a new block compared with previous runs; TNGlobal returned 403 and The Malaysian Reserve returned 403; the Bernama feed returned a small page with no in-window items, so Bernama copy came through The Edge; EdgeProp was not swept in the browser.",
     "Zetrix watch: no new filing today. The court will rule on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome remains unreported."
   ],
