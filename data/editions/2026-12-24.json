@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-24",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-24T07:21:41+08:00",
+    "2026-12-24T07:21:49+08:00",
+    "2026-12-24T07:21:56+08:00",
+    "2026-12-24T07:22:21+08:00",
+    "2026-12-24T07:22:50+08:00",
+    "2026-12-24T07:25:40+08:00"
+  ],
+  "publishedAt": "2026-12-24T07:40:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Sarawak will suspend electronic payments for state government services from 24 December, covering Service Sarawak, cards, FPX and S Pay Global",
+      "soWhat": "A state switching off its own payment rails is the most concrete disruption yet from the cyber alert, and it lands on the day the higher threat level takes effect.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-24-ai-1"
+      ]
+    },
+    {
+      "headline": "Gadang accepted a RM280.15 million PLUS award for the Juru-Sungai Dua traffic dispersal project in Penang, running to October 2030",
+      "soWhat": "The largest award of the day rebuilds the group's order book cover past the current financial year, with land acquisition on part of the site the main execution risk.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-24-con-2"
+      ]
+    },
+    {
+      "headline": "Inta Bina won a RM23.69 million subcontract from Gamuda for underground services at a Port Dickson data centre owned by Google-affiliated Pearl Computing",
+      "soWhat": "Google's Malaysian build-out is now flowing to second-tier contractors, and this job runs only to April 2027, so it is a fast-turnover addition rather than long-dated backlog.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-24-con-1"
+      ]
+    },
+    {
+      "headline": "The MACC has received a complaint alleging abuse of power in Achi Jaya Plantations' acquisition of Boustead Plantations",
+      "soWhat": "A formal corruption complaint gives the PAC's review a second track, and the commission's decision on whether to open an investigation is the next marker for the sector.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-24-pl-1"
+      ]
+    },
+    {
+      "headline": "Alliance Bank restored web banking access in Malaysia and extended hours at 26 branches, while Bursa's alternate site went offline for scheduled maintenance",
+      "soWhat": "Banks are restoring services gradually rather than all at once, which suggests the precautionary measures are being lifted piece by piece as checks clear.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-24-ai-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Cyber alert disrupts state payments and bank channels; Cloudaron moves to delist",
+      "items": [
+        {
+          "id": "2026-12-24-ai-1",
+          "headline": "Sarawak suspends e-payments for government services from 24 December as the cyber threat level rises",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Electronic payment facilities for Sarawak government services will be temporarily suspended from Thursday, Dec 24, following an increase in the national cybersecurity threat level from Moderate to Alert. The suspension affects services under the Service Sarawak platform and other government agency payment systems, including credit card, debit card, online banking (FPX) and S Pay Global payments. In a statement, the Public Service Digitalisation Unit of the Sarawak Premier's Department said the move is part of the state government's proactive preparedness measures following the National Security Council's announcement, and would allow it to upgrade and strengthen the security of its online payment systems (Malay Mail).",
+          "soWhat": "Turning off payment channels stops the risk but also stops revenue collection and citizen services, so the length of the suspension is what will matter to businesses paying state fees over the holiday period.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/23/sarawak-govt-to-temporarily-suspend-e-payments-amid-national-cybersecurity-threat-alert/247512",
+              "title": "Sarawak govt to temporarily suspend e-payments amid national cybersecurity threat alert",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-24-ai-2",
+          "headline": "Alliance Bank restores web banking access in Malaysia and extends hours at 26 branches as Bursa's alternate site goes offline for maintenance",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Alliance Bank Malaysia Bhd has restored access to its BizSmart Web and allianceonline Web platforms within Malaysia, although certain banking services remain temporarily unavailable as it continues precautionary measures. In a notice to customers, the bank said 26 selected branches would extend operating hours until 5pm from Monday to Friday, excluding public holidays, effective Dec 21, 2026 and until further notice. Separately, Bursa Malaysia's alternate website briefly went offline for scheduled maintenance, two days after its main site restricted access amid the cyber threat (The Edge).",
+          "soWhat": "Partial restorations with branch hours extended are a workaround for customers who cannot complete transactions online, and the pattern suggests institutions are testing access in stages rather than reopening fully.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830900",
+              "title": "Alliance Bank restores web banking access in Malaysia, extends hours at 26 branches",
+              "date": "2026-12-23"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830874",
+              "title": "Bursa Malaysia's alternate website briefly goes offline for scheduled maintenance two days after main site access curbs",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-24-ai-3",
+          "headline": "Cloudaron's major shareholder proposes taking the LEAP Market company private at 2.5 sen a share, a 16.67% discount",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Cloudaron Group Bhd executive director and major shareholder Ong Chang Jeh has proposed taking the company private at 2.5 sen per share through a selective capital reduction and repayment, offering shareholders a cash exit ahead of a possible winding up. The proposal involves a total payout of RM14.88 million to shareholders holding the remaining 71.59% stake. The offer price is 16.67% below Cloudaron's last traded price of three sen, although its shares traded only once in the past 12 months, on Dec 7, according to Ong's offer letter dated Wednesday. The proposal follows Cloudaron's plan to sell its sole remaining operating subsidiary, Cloudaron Pte Ltd, to Tsai Ming-Jr for US$1 million (RM4.18 million) in cash, which would leave the company without an operating business (The Edge, citing the 5:44pm Bursa filing).",
+          "soWhat": "Shareholders are being offered a discount to a price that barely trades, and the company is selling its last operating business, so the exit price is effectively the only value left on the table.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830865",
+              "title": "Cloudaron major shareholder proposes taking company private at 2.5 sen a share",
+              "date": "2026-12-23"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720915",
+              "title": "CLOUDARON GROUP BERHAD - Proposed selective capital reduction and repayment (5:44pm)",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Data centre and highway work flows to contractors; Gadang lands the day's largest award",
+      "items": [
+        {
+          "id": "2026-12-24-con-1",
+          "headline": "Inta Bina wins a RM23.69 million Gamuda subcontract for underground services at the Port Dickson data centre owned by Google-affiliated Pearl Computing",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Inta Bina Group Bhd has secured a RM23.69 million subcontract from Gamuda Bhd to undertake underground services works for a data centre project in Negeri Sembilan's Port Dickson district. The subcontract was awarded to its wholly-owned Inta Bina Sdn Bhd on Wednesday by Gamuda's wholly-owned Gamuda Engineering Sdn Bhd. The project, in Bandar Springhill, is owned by Pearl Computing Malaysia Sdn Bhd, a Google-affiliated company that operates hyperscale data centres and cloud infrastructure in Malaysia. Inta Bina said the job commenced Dec 14 and is scheduled for completion by April 5 next year, expects it to contribute positively to earnings, and will fund the works through internal funds or external borrowings (The Edge, citing the 6:29pm Bursa filing).",
+          "soWhat": "The job is small relative to the group's unbilled order book, but the counterparties matter: being a Gamuda subcontractor on a Google-linked campus is a reference that travels to the next phase of builds.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830866",
+              "title": "Inta Bina wins RM24 mil job from Gamuda for Port Dickson data centre",
+              "date": "2026-12-23"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720985",
+              "title": "INTA BINA GROUP BERHAD - Subcontract works for a data centre project (6:29pm)",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "intabina"
+          ]
+        },
+        {
+          "id": "2026-12-24-con-2",
+          "headline": "Gadang accepts a RM280.15 million PLUS award for the Juru-Sungai Dua traffic dispersal project in Penang",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Gadang Holdings Bhd's wholly-owned Gadang Engineering (M) Sdn Bhd accepted on Dec 23 a letter of acceptance dated Dec 18 from Projek Lebuhraya Usahasama Bhd (PLUS) for Package 5 of the proposed traffic dispersal project between the Juru and Sungai Dua toll plazas on the North-South Expressway in Penang, covering the construction and completion of the main express lane, collector-distributor lanes and associated works from CH.13190 to CH.18284.209. The contract sum is RM280,153,611.99 including sales and service tax, over 45 months. Work starts Jan 8, 2027 for Part 1 areas, with Part 2 areas affected by land acquisition to start within six months of commencement, and completion is due Oct 7, 2030, followed by a 12-month defects liability period. Gadang said the contract is expected to contribute positively to future earnings and net assets per share, and flagged material price, labour and land-handover risks (Bursa filing, reference GA1-22122026-00022).",
+          "soWhat": "This is the largest single award announced on the day and it stretches to 2030, so it rebuilds Gadang's order book cover well beyond the current financial year, with the land-acquisition tranche the main execution risk.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720699",
+              "title": "GADANG HOLDINGS BHD - Acceptance of letter of award from Projek Lebuhraya Usahasama Berhad, Projek JSD-P5 (4:17pm)",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-24-con-3",
+          "headline": "Critical Holdings wins about RM96.2 million of cleanroom contracts for a medical technology manufacturing plant",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "Critical Holdings Bhd's wholly-owned Critical Engineering Solutions Sdn Bhd has been awarded contracts worth approximately RM96,200,000 to supply and install, test and commission a new cleanroom production floor, covering mechanical, electrical, process utilities and cleanroom architecture systems, for a medical technology manufacturing plant. The award came from a Malaysian construction company listed on the Main Market of Bursa Malaysia. The work is expected to be completed by Oct 31, 2027, and Critical Holdings expects the contracts to contribute positively to earnings and net assets for the financial years ending June 30, 2027 and 2028 (Bursa filing, 6:26pm).",
+          "soWhat": "The customer is a main contractor rather than the plant owner, which keeps the specialist in the subcontract chain for medtech and data centre fits-out and spreads the revenue across two financial years.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11720966",
+              "title": "CRITICAL HOLDINGS BERHAD - Award of contracts worth approximately RM96,200,000 (6:26pm)",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "A corruption complaint adds a second track to the Boustead Plantations review",
+      "items": [
+        {
+          "id": "2026-12-24-pl-1",
+          "headline": "MACC receives a complaint alleging abuse of power in Achi Jaya Plantations' acquisition of Boustead Plantations",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-23",
+          "detail": "The Malaysian Anti-Corruption Commission has received a complaint alleging abuse of power in the acquisition of Boustead Plantations Bhd by Achi Jaya Plantations Sdn Bhd. The complaint was lodged by Muafakat Nasional Supreme Council member Datuk Seri Khairuddin Abu Hassan, who arrived at the MACC headquarters in Putrajaya at 1.45pm and completed the process at about 5pm. MACC Chief Commissioner Datuk Seri Abd Halim Aman said the commission would examine the complaint before deciding on further action and urged all parties not to speculate, stressing it is still at a preliminary stage. On Dec 17 it was reported that the Public Accounts Committee would scrutinise questions raised about the sale of BPlant, with its chairman Datuk Wira Mas Ermieyati Samsudin saying the review would include determining whether matters should be referred to the National Audit Department or the MACC (The Edge, citing Bernama).",
+          "soWhat": "The complaint moves the issue from parliamentary scrutiny into the commission's intake process, and whether MACC opens a formal investigation is now the key signal for the sector and for LTAT's remaining stake.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830897",
+              "title": "MACC receives complaint over alleged power abuse in Boustead Plantations acquisition",
+              "date": "2026-12-23"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: Sarawak's e-payment suspension (Malay Mail), Alliance Bank's partial restoration with Bursa's alternate-site maintenance (The Edge) and Cloudaron's privatisation proposal (The Edge + filing). Logged: Singapore putting banks on heightened alert as cyber hacks rise (Bloomberg); banks tightening holiday transaction limits (The Star, headline only); EPF's i-Akaun explainer (Malay Mail), a follow-on to yesterday's corrected item.",
+    "construction": "3 items: Inta Bina's RM23.69m Gamuda subcontract for the Pearl Computing data centre (The Edge + filing), Gadang's RM280.15m PLUS award for the Penang Juru-Sungai Dua dispersal project (filing, the largest award of the day) and Critical Holdings' RM96.2m cleanroom contracts (filing). Logged: CBH Engineering's data centre high-voltage substation award (5:55pm filing; the value sits in the attached PDF and The Star's headline put it at RM95.2m, so it is logged rather than itemised); LFE Corp's RM8m adjudication claim over the Elmina data centre project; Nestcon's litigation status update (6:33pm filing).",
+    "propertyDevelopment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window development news; the City & Country pieces on Eskala Residence and Jalan Sultan Azlan Shah are features.",
+    "propertyInvestment": "Checked: The Edge, The Star and the Bursa capture. No verified in-window retail-property news.",
+    "plantation": "1 item: the MACC complaint over the BPlant acquisition (The Edge, Bernama; FMT also reported it).",
+    "capitalFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, portals and the Bursa capture. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: portals and the Bursa capture. Southern Cable filed an EPF shareholding change (5:57pm) and an additional listing notice (1:52pm); no sector news.",
+    "buildingMaterialsIbs": "Checked: portals and the Bursa capture. No filings from OKA or Crest Group; Southern Steel's FY26 net profit of RM87.97m (The Star) is steel, outside the IBS and wall-panel scope.",
+    "hotels": "Checked: feeds, portals and the Bursa capture. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 23 Dec edition's verified cutoff (07:20:40 MYT 23 Dec) to the final recheck time recorded in the last check entry.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge homepage was resolved by created epoch (97 nodes, 46 in window) with four bodies read; The Star's business listing was read in the browser (38 in-window links) and four article bodies were fetched, none of which rendered article text, so no Star source is cited today; the 23 Dec Bursa announcement list was loaded through the KLSE Screener mirror (630 rows) and filtered, with two filings itemised and the watchlist filings logged; seven news feeds were fetched at 07:21 and re-fetched at the final check.",
+    "Access gaps this run: Berita Harian and NST returned HTTP 403 to two fetch attempts each with different user agents, so both are unchecked today - a new block compared with previous runs; TNGlobal returned 403 and The Malaysian Reserve returned 403; the Bernama feed returned a small page with no in-window items, so Bernama copy came through The Edge; EdgeProp was not swept in the browser.",
+    "Zetrix watch: no new filing today. The court will rule on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome remains unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Inta Bina Group Berhad (intabina) - RM23.69m Gamuda subcontract for the Pearl Computing data centre (con-1).",
+    "Watchlist filings, logged: Nestcon litigation status update (6:33pm); TCS Group director's and substantial shareholder changes (5:46pm); Southern Cable EPF shareholding change (5:57pm) and additional listing (1:52pm); Chin Hin Group share buy-back (6:18pm) and buy-back notice (5:04pm); Pesona Metro share buy-back (5:48pm).",
+    "No filings from OKA, Master Tec, Crest Builder, Tuju Setia, GDB or Kumpulan Kitacon on 23 Dec.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 97,
+      "used": 4,
+      "status": "checked",
+      "note": "homepage nodes resolved by created epoch (97 nodes, 46 in window); bodies read for Cloudaron, Inta Bina, the MACC complaint and Alliance Bank",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 630,
+      "used": 4,
+      "status": "checked",
+      "note": "23 Dec list loaded via KLSE Screener mirror (630 rows) and filtered; announcement pages fetched and read for Inta Bina, Cloudaron, Gadang and Critical Holdings; watchlist filings logged",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 38,
+      "used": 0,
+      "status": "checked",
+      "note": "business listing read in browser; Gadang, Critical Holdings, CBH and Inta Bina bodies returned listing pages rather than article text, so no Star facts are cited; the Gadang and Critical Holdings awards are sourced from their filings",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 52,
+      "used": 1,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; Sarawak e-payment suspension body read; EPF explainer logged as a follow-on",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; the MACC complaint item logged as corroboration for pl-1",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403 on two attempts with different user agents; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403 on two attempts with different user agents; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "listing not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items; Bernama copy came through The Edge",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed 403; Cloudflare bot-wall terminal, no bypass attempted",
+      "publishers": []
+    }
+  ]
+}
