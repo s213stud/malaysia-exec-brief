@@ -1,0 +1,15 @@
+{"source": "The Edge", "url": "https://theedgemalaysia.com/categories/corporate", "method": "browser", "httpStatus": "200", "result": "ok: 18 listing nodes resolved", "at": "2026-12-25T07:26:11+08:00"}
+{"source": "The Edge", "url": "https://theedgemalaysia.com/categories/malaysia", "method": "browser", "httpStatus": "200", "result": "ok: 22 listing nodes resolved", "at": "2026-12-25T07:26:34+08:00"}
+{"source": "The Star", "url": "https://www.thestar.com.my/business", "method": "browser", "httpStatus": "200", "result": "ok: 41 business links listed", "at": "2026-12-25T07:26:46+08:00"}
+{"source": "Bursa announcements", "url": "https://www.klsescreener.com/v2/announcements", "method": "browser", "httpStatus": "200", "result": "ok: 410 announcements dated 24 Dec", "at": "2026-12-25T07:27:34+08:00"}
+{"source": "Malay Mail", "url": "https://www.malaymail.com/feed/rss/money", "method": "curl", "httpStatus": "200", "result": "ok", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "Malay Mail", "url": "https://www.malaymail.com/feed/rss/malaysia", "method": "curl", "httpStatus": "200", "result": "ok", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "FMT", "url": "https://www.freemalaysiatoday.com/feed/", "method": "curl", "httpStatus": "200", "result": "ok", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "The Sun", "url": "https://www.thesun.my/rss", "method": "curl", "httpStatus": "200", "result": "ok", "at": "2026-12-25T07:25:57+08:00"}
+{"source": "Malaysiakini", "url": "https://www.malaysiakini.com/rss/en/news.rss", "method": "curl", "httpStatus": "200", "result": "ok", "at": "2026-12-25T07:25:57+08:00"}
+{"source": "Bernama", "url": "https://www.bernama.com/en/rssfeed.php", "method": "curl", "httpStatus": "200", "result": "ok: small page, no in-window items", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "KiniBiz", "url": "https://www.kinibiz.com/feed/", "method": "curl", "httpStatus": "200", "result": "ok: 10 items, none in window", "at": "2026-12-25T07:25:57+08:00"}
+{"source": "Berita Harian", "url": "https://www.bharian.com.my/feed", "method": "curl", "httpStatus": "403", "result": "error: 403", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "NST / Business Times", "url": "https://www.nst.com.my/feed", "method": "curl", "httpStatus": "403", "result": "error: 403", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "TNGlobal", "url": "https://technode.global/feed/", "method": "curl", "httpStatus": "403", "result": "error: 403", "at": "2026-12-25T07:25:55+08:00"}
+{"source": "The Malaysian Reserve", "url": "https://themalaysianreserve.com/feed/", "method": "curl", "httpStatus": "403", "result": "error: 403", "at": "2026-12-25T07:25:55+08:00"}

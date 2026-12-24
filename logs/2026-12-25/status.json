@@ -1,0 +1,30 @@
+{
+ "The Star": {
+  "status": "partial",
+  "note": "business listing read in the browser; 3 bodies opened, the rest triaged by title only"
+ },
+ "EdgeProp": {
+  "status": "partial",
+  "note": "not swept in the browser this run"
+ },
+ "Bernama": {
+  "status": "partial",
+  "note": "feed returned a small page with no in-window items"
+ },
+ "Berita Harian": {
+  "status": "blocked",
+  "note": "feed 403 on this run"
+ },
+ "NST / Business Times": {
+  "status": "blocked",
+  "note": "feed 403 on this run"
+ },
+ "TNGlobal": {
+  "status": "blocked",
+  "note": "feed 403 on this run"
+ },
+ "The Malaysian Reserve": {
+  "status": "blocked",
+  "note": "feed 403 on this run"
+ }
+}

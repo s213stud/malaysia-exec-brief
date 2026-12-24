@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-25",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-25T07:25:55+08:00",
+    "2026-12-25T07:26:11+08:00",
+    "2026-12-25T07:26:34+08:00",
+    "2026-12-25T07:26:46+08:00",
+    "2026-12-25T07:27:34+08:00",
+    "2026-12-25T07:28:12+08:00",
+    "2026-12-25T07:30:21+08:00"
+  ],
+  "publishedAt": "2026-12-25T07:50:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Maybank2u stays offline until 8am on Dec 26 and RHB Bank ran intermittent disruptions on Christmas Eve as banks trade availability for security",
+      "soWhat": "A four-day stretch of degraded retail banking over the holiday is the cost side of the cyber precautions, and it lands on the days customers notice most.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-25-ai-1"
+      ]
+    },
+    {
+      "headline": "Sime Darby Property cleared the Economy Ministry's approval for RM578.5 million of purchases: 556.96 acres in Kulai from SD Guthrie and Wisma Unirazak from PNB",
+      "soWhat": "Both deals are related-party and both are now unconditional, so the group has converted a year of land banking into a firm pipeline with launches only from 2028.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-25-pd-1"
+      ]
+    },
+    {
+      "headline": "MN Holdings' joint venture won RM160.99 million of Tenaga substation contracts in Kuala Lumpur North and Skudai",
+      "soWhat": "Grid replacement work tied to Tenaga's capex cycle is the second leg of the data centre build-out, and this is the contractor side of it.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-25-con-2"
+      ]
+    },
+    {
+      "headline": "Palm oil closed at a nine-week high of RM4,733 a tonne and gained 3.95% over the week",
+      "soWhat": "Firm exports, slowing production and pre-Lunar New Year restocking point to a stronger first quarter than the price action of the past month suggested.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-25-pl-1"
+      ]
+    },
+    {
+      "headline": "Penang hotels are running at 90-100% occupancy into the New Year, with bookings up about 20% on last year",
+      "soWhat": "A strong year-end for the island's hotels supports the case that rate, not just occupancy, is recovering, with room rates about 10% above off-peak.",
+      "sectorKeys": [
+        "hotels"
+      ],
+      "itemIds": [
+        "2026-12-25-ho-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Banks extend cyber precautions over the holiday; MCMC sets the under-16 rules",
+      "items": [
+        {
+          "id": "2026-12-25-ai-1",
+          "headline": "Maybank2u stays offline until 8am on Dec 26 and RHB Bank ran intermittent disruptions on Christmas Eve",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "Maybank has extended the temporary unavailability of the Maybank2u website until 8am on Dec 26, 2026, as a precautionary safeguard amid evolving cyber incidents, with customers able to bank through the MAE application and self-service machines while branches stay open. The bank had earlier said the website would undergo daily scheduled maintenance from 10pm to 8am until Jan 4, 2027 (Bernama via Malay Mail). RHB Bank apologised for intermittent disruptions to its internet and mobile banking on Dec 24, saying customer banking information remains safe and secure and that it was working to restore services; it did not disclose the cause (The Edge, Malay Mail). RHB had extended branch hours to 7pm from Dec 20 to Dec 24, and since Dec 19 banks have imposed a temporary RM10,000 per-transaction limit on DuitNow transfers, DuitNow QR payments and instant transfers on the shared ATM network (The Edge).",
+          "soWhat": "Customers can still transact through apps, ATMs and branches, but a website offline for days over the holidays is a reputational and operational cost that will be weighed against the security benefit.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/24/maybank2u-website-to-remain-unavailable-until-8am-on-dec-26-as-precaution-amid-cyber-incidents/248308",
+              "title": "Maybank2u website to remain unavailable until 8am on Dec 26 as precaution amid 'cyber incidents'",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831018",
+              "title": "RHB Bank reports intermittent online banking disruptions",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/24/haircut-done-but-no-way-to-pay-rhb-customers-caught-out-by-christmas-eve-banking-disruptions/248371",
+              "title": "Haircut done but no way to pay: RHB customers caught out by Christmas Eve banking disruptions",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-25-ai-2",
+          "headline": "Securities Commission tells capital market participants to stay vigilant, saying the market is operating normally",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "The Securities Commission Malaysia has called on capital market participants and investors to remain vigilant and observe good cybersecurity practices, following the precautionary elevation of the national cybersecurity threat level, which the SC's statement described as a move from moderate to caution effective Dec 24. The regulator said the National Cyber Security Agency had indicated the national cybersecurity situation remained under control, that the capital market continues to operate normally, and that precautionary measures may result in temporary limitations to certain services. It said advisories had been issued reminding capital market entities to strengthen preparedness over the year-end holiday period (Malay Mail).",
+          "soWhat": "The regulator is signalling that closures and access limits should be read as precautionary rather than as evidence of a breach, which matters for how listed companies frame any service interruptions.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/24/malaysias-heightened-cyber-threat-alert-prompts-securities-commission-warning-to-investors-market-players/248378",
+              "title": "Malaysia's heightened cyber threat alert prompts Securities Commission warning to investors, market players",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-25-ai-3",
+          "headline": "Under-16s barred from new Facebook, Instagram, TikTok and YouTube accounts in Malaysia from Jan 1 under MCMC's age-verification rules",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "Children under 16 will not be permitted to register new accounts on Facebook, Instagram, TikTok and YouTube from Jan 1, 2027, when Multi-Layered Age Verification takes effect, according to the FAQ on age verification released by the Malaysian Communications and Multimedia Commission on Dec 24. The four platforms will progressively apply the measures to existing accounts as well, with verification of suspected under-16 users targeted for completion by March 31, 2027. The rules cover only users in Malaysia and require the platforms to verify age rather than rely on self-declaration (Malay Mail).",
+          "soWhat": "Platforms now carry the compliance cost of verifying age across four services, and the March deadline sets the timetable for how disruptive the change will be to Malaysian usage and advertising reach.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysias-under-16-social-media-ban-starts-jan-1-what-happens-to-existing-accounts/248323",
+              "title": "Malaysia's under-16 social media ban starts Jan 1: What happens to existing accounts?",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "SimeProp clears the last approval for RM578.5m of related-party purchases; PTT land-banks in Seremban",
+      "items": [
+        {
+          "id": "2026-12-25-pd-1",
+          "headline": "Sime Darby Property clears Economy Ministry approval for RM578.5 million of purchases: 556.96 acres in Kulai and Wisma Unirazak",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "Sime Darby Property Bhd received the Economy Ministry's approval, by letter dated Dec 23, 2026, for two related-party acquisitions. Its wholly-owned Sime Darby Property (Kulai) Sdn Bhd is buying two freehold parcels totalling about 556.96 acres in Mukim Senai, District of Kulai, Johor, from SD Guthrie Bhd for RM418.5 million cash. Separately, its wholly-owned Sime Darby Property (KLGCC Resort) Sdn Bhd is buying a parcel of freehold land with a 15-storey office building and one basement car park known as Wisma Unirazak from Permodalan Nasional Bhd for RM160.0 million. The Star reported that all other conditions precedent under the sale and purchase agreement had been fulfilled, rendering the agreement unconditional, and that the site is to be redeveloped into a premium mixed development targeted for launch in 2028 and completion within five years of launch (Bursa filings; The Star).",
+          "soWhat": "Approval removes the last regulatory condition on both deals, so the group has converted land banking into a firm pipeline, but the earnings only arrive from 2028 and both purchases were related-party.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721367",
+              "title": "SIME DARBY PROPERTY BERHAD - Proposed acquisition of Kulai land from SD Guthrie for RM418.5 million: MOE approval (5:30pm)",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721400",
+              "title": "SIME DARBY PROPERTY BERHAD - Proposed acquisition of Wisma Unirazak from PNB for RM160.0 million (5:38pm)",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721149",
+              "title": "SD GUTHRIE BERHAD - Proposed disposal of the Kulai land to Sime Darby Property (Kulai) (5:05pm)",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/25/simeprop-wins-approval-for-property-acquisition",
+              "title": "SimeProp wins approval for property acquisition",
+              "date": "2026-12-25"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-25-pd-2",
+          "headline": "PTT Synergy to buy six Seremban land parcels from Sime Darby Property's Vision Business Park for RM19.15 million",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "PTT Synergy Group Bhd's wholly-owned PTT Property Sdn Bhd signed six separate sale and purchase agreements on Dec 24 with Sime Darby Property (Vision Business Park) Sdn Bhd for six parcels of freehold land totalling 25,269 square metres in Seremban, Negeri Sembilan, for a total cash consideration of RM19,149,328. PTT said the land is currently vacant and is being acquired for future development, describing the purchase as in line with its long-term growth and expansion objectives (Bursa filing; The Star).",
+          "soWhat": "A RM19 million land purchase is small next to the group's construction order book, so the signal is intent to move into development rather than any near-term earnings effect.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721488",
+              "title": "PTT SYNERGY GROUP BERHAD - Proposed acquisition of six parcels of freehold land for RM19,149,328 (6:05pm)",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/25/ptt-synergy-in-rm1915mil-land-deal",
+              "title": "PTT Synergy in RM19.15mil land deal",
+              "date": "2026-12-25"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "TNB grid work and related-party factory jobs close out the year's order books",
+      "items": [
+        {
+          "id": "2026-12-25-con-1",
+          "headline": "ETA Group wins RM175.93 million of factory and warehouse contracts from its controlling shareholder, at a 4.7% gross margin",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "ETA Group Bhd, formerly Rex Industry Bhd, has secured three contracts worth a combined RM175.93 million from its controlling shareholder to design and build factories and warehouses in Kapar, Klang. Its wholly-owned ETA Design & Build Sdn Bhd entered into the three construction agreements with property developer ETA Industries Sdn Bhd, which holds a 54.74% stake in the listed company, and has in turn awarded subcontracts worth a combined RM167.55 million to ETA World Sdn Bhd, a wholly-owned subsidiary of ETA Industries. The contracts are expected to generate aggregate gross profit of RM8.38 million for ETA Design & Build, a gross margin of about 4.7%. They add to RM66.69 million of construction contracts from the same shareholder in September, taking the total to RM242.62 million (The Edge; Bursa filing).",
+          "soWhat": "The margin is thin and both sides of the transaction sit with the same controlling shareholder, so the diversification story depends on whether third-party industrial work follows.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831007",
+              "title": "ETA Group secures RM176 mil industrial construction jobs from controlling shareholder",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721498",
+              "title": "ETA GROUP BERHAD - Recurrent related party transactions: construction agreements (6:09pm)",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-25-con-2",
+          "headline": "MN Holdings joint venture secures RM160.99 million of Tenaga substation contracts in Kuala Lumpur North and Skudai",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "MN Holdings Bhd's unit MN Utilities Engineering Sdn Bhd and Pembinaan Tajri Sdn Bhd have jointly secured two power infrastructure contracts from Tenaga Nasional Bhd worth a combined RM160.99 million, under an 80:20 joint venture arrangement. The first, valued at RM76.8 million, covers replacement and refurbishment of 275kV equipment and a new 275/132kV 240MVA autotransformer at the Kuala Lumpur North transmission main intake, to be completed in 730 days. The second, worth RM84.19 million, covers rehabilitation of the 275/132kV Skudai transmission main intake in Johor in the project's first phase, over 540 days. MN Holdings said prospects for its core power infrastructure business remain encouraging, supported by Tenaga's capital expenditure programme and rising electricity demand from data centres and industrial developments (The Edge; Bursa filings).",
+          "soWhat": "Substation replacement work is the grid-side counterpart to the data centre build-out, and both contracts run past 2028, giving revenue visibility that contract awards in the segment have not always carried.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831006",
+              "title": "MN Holdings JV bags RM161 mil in power infrastructure contracts from Tenaga",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721511",
+              "title": "MN HOLDINGS BERHAD - Award of contract by Tenaga Nasional Berhad, Kuala Lumpur North (6:18pm)",
+              "date": "2026-12-24"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721512",
+              "title": "MN HOLDINGS BERHAD - Award of contract by Tenaga Nasional Berhad, Skudai (6:18pm)",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Palm oil closes the year near a nine-week high as LTAT faces pressure to pause the BPlant sale",
+      "items": [
+        {
+          "id": "2026-12-25-pl-1",
+          "headline": "Palm oil posts a nine-week high of RM4,733 a tonne and a 3.95% weekly gain",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "The benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained RM54, or 1.15%, to close at RM4,733 a metric ton on Dec 24, the highest close in nine weeks, and rose 3.95% for the week, its second straight weekly gain. Traders cited stronger Chicago soyoil prices, firm exports, slowing production, Chinese restocking ahead of the Lunar New Year and Malaysia's lower export duty, with thin holiday trading capping gains. The futures market was closed on Dec 25 for Christmas and resumes on Dec 28 (The Edge, citing Reuters).",
+          "soWhat": "The combination of lower export duty and pre-holiday restocking is supportive for first-quarter cash flows, though the thin holiday volumes mean the level needs confirmation once full trading resumes.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/830945",
+              "title": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-25-pl-2",
+          "headline": "Gerakan Ekonomi Malaysia urges LTAT to defer the sale of its roughly 75% Boustead Plantations stake",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "Gerakan Ekonomi Malaysia has urged the Armed Forces Fund Board (LTAT) to defer its decision to sell its approximately 75% stake in Boustead Plantations Bhd until questions on transaction transparency and the protection of contributors' interests are clarified. Its president, Armin Baniaz Pahamin, said LTAT must address four key questions and incorporate four additional safeguards before proceeding. The call follows the Public Accounts Committee's decision on Dec 17 to scrutinise the sale and an MACC complaint lodged on Dec 23 alleging abuse of power in Achi Jaya Plantations' acquisition of BPlant (Malaysiakini).",
+          "soWhat": "Pressure is now coming from three directions at once - parliament, the anti-corruption commission and a contributors' lobby - which raises the odds that the sale timetable slips.",
+          "sources": [
+            {
+              "publisher": "Malaysiakini",
+              "url": "https://www.malaysiakini.com/news/917147-group-urges-ltat-to-defer-boustead-share-sale-address-key-questions",
+              "title": "Group urges LTAT to defer Boustead share sale, address key questions",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "Penang fills up for the year-end",
+      "items": [
+        {
+          "id": "2026-12-25-ho-1",
+          "headline": "Penang hotel occupancy reaches 90-100% into the New Year, with bookings up about 20% on last year",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-24",
+          "detail": "Hotels in Penang are recording occupancy of 90% to 100% ahead of Christmas and the New Year, with most properties expected to reach full capacity as the year turns, according to the Malaysian Association of Hotels' Penang chapter. Its chairman, Datuk Tony Goh, said bookings are up about 20% from last year, domestic demand is higher, and island room rates are about 10% above off-peak levels. State Tourism and Creative Economy Committee chairman Wong Hon Wai cited events including the Penang International Dragon Boat Competition, the Penang Bridge International Marathon and Penang Pesta as sustaining arrivals (Malay Mail).",
+          "soWhat": "Occupancy at the top of the range with rates only about 10% above off-peak shows demand is strong but pricing power is still limited by the volume of island room supply.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/24/penang-hotel-occupancy-hits-90-100pc-ahead-of-christmas-new-year-as-10-events-planned-says-industry-group/248313",
+              "title": "Penang hotel occupancy hits 90-100pc ahead of Christmas, New Year as 10+ events planned, says industry group",
+              "date": "2026-12-24"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: the Maybank2u extension and RHB disruption (Malay Mail/Bernama + The Edge + Malay Mail), the Securities Commission's vigilance notice (Malay Mail) and the MCMC under-16 age-verification rules (Malay Mail). Logged: Singapore healthcare cyber breach said to expose 1.1 million records (FMT), a Meta smart-glasses sales ban in the Netherlands (Reuters), and an RHB/Maybank disruption wire item treated as a duplicate of ai-1.",
+    "propertyDevelopment": "2 items: Sime Darby Property's Economy Ministry approval for the Kulai land and Wisma Unirazak purchases (three filings + The Star) and PTT Synergy's RM19.15m Seremban land purchase (filing + The Star). Logged: MClean Technologies' proposed acquisition of Johor factories (5:39pm filing), HCK Capital's non-related-party transaction (6:12pm filing) and Advancecon's MoU status update.",
+    "construction": "2 items: ETA Group's RM175.93m related-party contracts (The Edge + filing) and MN Holdings' RM160.99m Tenaga contracts (The Edge + two filings). Logged: EI Power's non-related-party transaction (5:12pm filing), Yinson's Petrobras contracts (8:50am filing, oil and gas) and Critical Holdings' further award filing (5:51pm).",
+    "propertyInvestment": "Checked: The Star business listing, The Edge corporate and Malaysia listings and the full 24 Dec Bursa list. No verified in-window retail-property news; The Star's Capitaland Malaysia Trust re-rating piece is analyst commentary, not a development.",
+    "plantation": "2 items: the nine-week high in palm oil futures (The Edge/Reuters) and Gerakan Ekonomi Malaysia's call for LTAT to defer the BPlant sale (Malaysiakini). Logged: EPF shareholding changes in United Plantations and Johor Plantations Group (both 5:04pm filings) and SD Guthrie's counterpart filing on the Kulai land sale (used in pd-1).",
+    "capitalFinancing": "Checked: feeds, both Edge listings and the full 24 Dec Bursa list. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, both Edge listings and the full 24 Dec Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: both Edge listings and the full 24 Dec Bursa list. Southern Cable filed an EPF shareholding change (5:27pm); no sector news.",
+    "buildingMaterialsIbs": "Checked: both Edge listings and the full 24 Dec Bursa list. No filings from OKA or Crest Group; Hextar's fertiliser circulars fall outside the IBS and wall-panel scope.",
+    "hotels": "1 item: Penang hotel occupancy at 90-100% into the New Year (Malay Mail)."
+  },
+  "generalCoverage": [
+    "Edition window: from the 24 Dec edition's verified cutoff (07:26:59 MYT 24 Dec) to the final recheck time recorded in the last check entry. Bursa Malaysia was closed on 25 Dec for Christmas Day, so the announcement check covers the full 24 Dec list.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (40 nodes, 21 in window, four bodies read); The Star's business listing was read in the browser (41 links) and three article bodies were opened, with the rest triaged by title only; the 24 Dec Bursa announcement list was captured through the KLSE Screener mirror (750 rows, 410 dated 24 Dec) and every title scanned; five news feeds returned items in the window and were triaged in full. The Malay Mail money and malaysia feeds were re-fetched at 07:30:21 and carried no new in-window items.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page with nothing in-window, so Bernama copy came through The Edge; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser; Malaysiakini is paywalled, so pl-2 rests on the readable part of its report.",
+    "Zetrix watch: no new filing. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company was named in an item body today, so there is no item-level flag.",
+    "Watchlist filings on 24 Dec, logged: Chin Hin Group share buy-back (6:21pm); Pesona Metro share buy-back (5:52pm); GDB Holdings director's interest notice and dealings outside closed period (both 5:46pm); Southern Cable Group EPF shareholding change (5:27pm); Chin Hin Group and PP Chin Hin Realty disclosures as substantial shareholders of Signature International (5:10-5:11pm).",
+    "No filings from OKA, Master Tec, Crest Builder, Tuju Setia, TCS, Inta Bina, Nestcon or Kumpulan Kitacon on 24 Dec.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 21,
+      "used": 4,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings resolved through the browser (40 nodes, 21 in window); four bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 41,
+      "used": 2,
+      "status": "partial",
+      "note": "business listing read in the browser (41 links); three bodies opened, the rest triaged by title only",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 410,
+      "used": 4,
+      "status": "checked",
+      "note": "24 Dec list captured through the KLSE Screener mirror (750 rows, 410 dated 24 Dec); all titles scanned, seven filings opened",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 59,
+      "used": 4,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; five bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; one article opened (paywall limited)",
+      "publishers": [
+        "Malaysiakini"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no body opened",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items; Bernama copy came through The Edge",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}
