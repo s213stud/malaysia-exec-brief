@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-26",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-26T07:23:34+08:00",
+    "2026-12-26T07:23:57+08:00",
+    "2026-12-26T07:24:09+08:00",
+    "2026-12-26T07:24:16+08:00",
+    "2026-12-26T07:24:40+08:00",
+    "2026-12-26T07:24:50+08:00",
+    "2026-12-26T07:25:32+08:00"
+  ],
+  "publishedAt": "2026-12-26T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "CIMB cut its default daily transfer limit to RM1,000 from RM5,000 and restricted CIMB Clicks to 6am-11:59pm until Jan 4",
+      "soWhat": "The RM10,000 interbank cap was a system-wide floor; a bank cutting its own default to a fifth of that is a bigger constraint on retail and small-business payments.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-26-ai-1"
+      ]
+    },
+    {
+      "headline": "Boost restored part of its eWallet after nine days offline, but DuitNow QR payments and transfers to other users are still unavailable",
+      "soWhat": "A wallet that cannot pay by QR is effectively out of the market over the festive week, and the absence of a restoration timeline is the part that matters for merchants who accept it.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-26-ai-2"
+      ]
+    },
+    {
+      "headline": "The Home Ministry will issue a Foreign Digital Identification tied to biometrics for MyNIISe users from Jan 1",
+      "soWhat": "A single biometric identity for non-citizens tightens verification at the border and shifts the compliance burden onto employers and agents who onboard foreign workers.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-26-ai-3"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Banks and wallets keep tightening access as the cyber lockdown runs into the holiday week",
+      "items": [
+        {
+          "id": "2026-12-26-ai-1",
+          "headline": "CIMB cuts its default daily transfer limit to RM1,000 from RM5,000 and restricts CIMB Clicks hours until Jan 4",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-25",
+          "detail": "CIMB Bank Bhd cut the default daily limit for money transfers, including QR code payments, through its CIMB OCTO app and CIMB Clicks website to RM1,000 from RM5,000, effective Dec 25 and until further notice, excluding transfers between a customer's own accounts. The default combined daily limit for foreign telegraphic transfers and SpeedSend transactions was halved to RM25,000 from RM50,000, and the default daily limit for ATM transfers to other banks was cut to RM10,000 from RM30,000. Customers who had previously amended their limits keep their existing settings, and those needing more can raise foreign transfers to RM50,000 or RM200,000. Separately, CIMB Clicks Web is available only from 6am to 11:59pm daily from Dec 25 to Jan 4, 2027, debit card purchases are capped at RM10,000 a day, and the bank said the previous default limits have not yet been restored (The Edge; Malay Mail).",
+          "soWhat": "Small businesses and anyone paying suppliers over the holiday now hit a RM1,000 default, and lifting it back is a customer action rather than an automatic restore.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831042",
+              "title": "CIMB cuts default daily transfer limit amid cybersecurity concerns",
+              "date": "2026-12-25"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464",
+              "title": "CIMB cuts daily transfer limit from RM5,000 to RM1,000; Clicks offline midnight to 6am, Octo app still available",
+              "date": "2026-12-25"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-26-ai-2",
+          "headline": "Boost restores part of its eWallet after the Dec 15 security suspension, but DuitNow QR and transfers stay offline",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-25",
+          "detail": "Boost has started restoring access to its eWallet app after more than a week of downtime that began with a security suspension on Dec 15, enabling services gradually while it implements additional security measures. Users can now log in, view balances, reload and use some Scan & Pay functions, but DuitNow QR payments and transfers to other users remain unavailable. Boost said PayFlex late fees will be waived, that users must update the app and log in again, and that its standalone Boost Bank app remains fully operational. There is still no timeline for full restoration (Malay Mail).",
+          "soWhat": "Merchants and users who rely on Boost for QR payment need a fallback for the rest of the festive week, and the missing restoration date makes that a planning problem rather than a one-day inconvenience.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/25/boost-ewallet-resumes-after-dec-15-security-suspension-duitnow-qr-money-transfers-remain-offline/248468",
+              "title": "Boost eWallet resumes after Dec 15 security suspension; DuitNow QR, money transfers remain offline",
+              "date": "2026-12-25"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-26-ai-3",
+          "headline": "Home Ministry to issue a biometric Foreign Digital Identification to MyNIISe users from Jan 1",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-25",
+          "detail": "The Home Ministry will introduce the Foreign Digital Identification, a digital identity verification mechanism for non-citizens using the National Integrated Immigration System (MyNIISe) application, effective Jan 1. The FDID is a unique identifier assigned to non-citizens based on biometric data, used to identify and verify individual profile records in the NIISe system. The ministry said the move follows the principle of one individual, one digital identity, aims to improve verification for foreign nationals entering or residing in Malaysia, and is intended to strengthen data security and reduce identity forgery. Non-citizens already registered with MyNIISe need not re-register and will receive an FDID automatically by email, while new users must register biometric information (The Edge).",
+          "soWhat": "Employers and agents onboarding foreign workers will be working to a biometric identifier rather than a document check, which should cut duplication but adds a registration step at the turn of the year.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831039",
+              "title": "Home Ministry to introduce foreign digital identification for MyNIISe users from Jan 1",
+              "date": "2026-12-25"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window construction news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "3 items: CIMB's limit cuts and restricted Clicks hours (The Edge + Malay Mail), Boost's partial restoration (Malay Mail) and the MyNIISe Foreign Digital Identification (The Edge). Logged: Japan's report that data of 300,000 people was exposed in a cyberattack and South Korea's suspected AI hack exposing 860,000 traveller records (both world), and 17 new airlines due to start in Malaysia by year-end (aviation, outside scope).",
+    "propertyDevelopment": "Checked: The Edge corporate and Malaysia listings, the Tech and Highlight flash categories, The Star business listing and the Bursa list. No verified in-window development news; the Star listing carried no new property story beyond yesterday's SimeProp and PTT items.",
+    "construction": "Checked: the same listings plus the Bursa list, which had no announcements on 25 or 26 Dec. No verified in-window construction news.",
+    "propertyInvestment": "Checked: The Star business listing and the Bursa list. No verified in-window retail-property news; the Capitaland Malaysia Trust piece on the listing is yesterday's analyst commentary.",
+    "plantation": "Checked: The Edge listings and the Bursa list. No verified in-window plantation news; the palm oil futures market was closed on Dec 25 and the Star's palm commentary piece is signed opinion.",
+    "capitalFinancing": "Checked: feeds, Edge listings and the Bursa list. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, Edge listings and the Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: feeds, Edge listings and the Bursa list. No announcements on 25 or 26 Dec and no sector news.",
+    "buildingMaterialsIbs": "Checked: feeds, Edge listings and the Bursa list. No announcements on 25 or 26 Dec and no IBS or wall-panel news.",
+    "hotels": "Checked: feeds, Edge listings and The Star business listing. No verified in-window hotel news; yesterday's Penang occupancy item remains the latest."
+  },
+  "generalCoverage": [
+    "Edition window: from the 25 Dec edition's verified cutoff (07:30:21 MYT 25 Dec) to the final recheck time recorded in the last check entry. It was a Saturday, with Bursa Malaysia closed on 25 Dec for Christmas Day and not publishing on 26 Dec, so there were no new filings.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings plus the Tech and Highlight flash categories (28 nodes, 23 in window, two bodies read); The Star's business listing was read in the browser (36 links) and carried no new story beyond those covered in the 25 Dec edition; the Bursa list was checked and its newest announcement is dated 24 Dec; six news feeds returned items in the window and were triaged in full. The Malay Mail money feed was re-fetched at 07:25:32 and carried no new item.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page with nothing in-window; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser. This is a thin news day - three verified items, all in AI/Telco/ICT - and the empty sectors are reported as unchecked news, not as absence of activity.",
+    "Zetrix watch: no new filing and no announcement on 25 or 26 Dec. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company was named in an item body today, so there is no item-level flag.",
+    "No announcements were made on 25 or 26 Dec, so there were no watchlist filings to log.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 23,
+      "used": 2,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings plus the Tech and Highlight flash categories read through the browser (28 nodes, 23 in window); two bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 36,
+      "used": 0,
+      "status": "partial",
+      "note": "business listing read in the browser (36 links); no new article opened because the listing carried over yesterday's stories",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "list checked; newest announcement dated 24 Dec, none on 25 or 26 Dec",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 40,
+      "used": 2,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; two bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no body opened",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; politics and rare-earth items outside sector scope",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}

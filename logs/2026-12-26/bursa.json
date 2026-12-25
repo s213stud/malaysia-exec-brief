@@ -1,0 +1,15 @@
+{
+ "checkedAt": "2026-12-26T07:24:40+08:00",
+ "method": "browser: KLSE Screener announcements list (Bursa mirror); newest entry is dated 24 Dec, so no announcements were made on 25 or 26 Dec",
+ "filters": {
+  "dateFrom": "2026-12-25",
+  "dateTo": "2026-12-26",
+  "market": null,
+  "category": null,
+  "keywords": null
+ },
+ "complete": true,
+ "reportedCount": 0,
+ "note": "Bursa Malaysia was closed on 25 Dec (Christmas Day) and does not publish on Saturday 26 Dec; the list's newest announcement is dated 24 Dec.",
+ "results": []
+}
