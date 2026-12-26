@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-27",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-27T07:17:14+08:00",
+    "2026-12-27T07:17:35+08:00",
+    "2026-12-27T07:17:46+08:00",
+    "2026-12-27T07:17:52+08:00",
+    "2026-12-27T07:18:00+08:00",
+    "2026-12-27T07:18:50+08:00"
+  ],
+  "publishedAt": "2026-12-27T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Maybank extended the Maybank2u web outage indefinitely and cut FPX limits to RM30,000 and overseas transfer limits by up to 70%",
+      "soWhat": "An outage that started as scheduled overnight maintenance is now open-ended, and the limit cuts are the first time a bank has cut existing customers' ceilings rather than just default settings.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-27-ai-1"
+      ]
+    },
+    {
+      "headline": "Bank Negara said the banking system remains on a sound footing and depositors' savings are safe",
+      "soWhat": "The central bank is separating resilience from disruption: services are being restricted, but it is telling depositors and businesses that the underlying system is not impaired.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-27-ai-2"
+      ]
+    },
+    {
+      "headline": "A nationwide immigration system glitch took out autogates for about two hours and left tens of thousands queuing at the checkpoints",
+      "soWhat": "This is the sixth major autogate breakdown at the Johor land crossings in three years, which makes it a capacity and redundancy question rather than a one-off.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-27-ai-3"
+      ]
+    },
+    {
+      "headline": "PLUS awarded Package 2 of the Juru-Sungai Dua traffic dispersal project to the Berjaya Construction-CRBC joint venture",
+      "soWhat": "With Gadang on Package 5, the two packages now cover both ends of a 17.3km build that runs to October 2030, and the 60% Bumiputera subcontracting rule shapes who gets the work underneath.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-27-con-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "The cyber lockdown deepens: an open-ended Maybank outage, a central bank reassurance and a border-system failure",
+      "items": [
+        {
+          "id": "2026-12-27-ai-1",
+          "headline": "Maybank extends the Maybank2u outage indefinitely and cuts FPX and overseas transfer limits by up to 70%",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-26",
+          "detail": "Maybank has said its Maybank2u web portal will remain temporarily unavailable until further notice, after earlier extending the downtime to 8am on Dec 26, with customers still able to transact through the MAE app, ATMs and self-service terminals. Effective Dec 26 the bank also cut daily transaction limits: FPX transactions fall to RM30,000 from RM50,000, a 40% reduction, while overseas transfer limits fall by up to 70%, with a RM100,000 limit cut to RM30,000 and a RM150,000 limit cut to RM50,000. Maybank has not said how long the revised limits will stay in effect, apologised for the inconvenience and said it will keep monitoring the situation (Malay Mail, citing SoyaCincau).",
+          "soWhat": "Cutting the ceilings of customers who had already raised their limits is a step beyond the default-limit changes other banks have made, and it bites hardest on businesses paying overseas suppliers.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533",
+              "title": "Still waiting for Maybank2u to come back online? Bank extends downtime indefinitely, slashes daily transfer limits by up to 70pc",
+              "date": "2026-12-26"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-27-ai-2",
+          "headline": "Bank Negara says the banking system remains on a sound footing and depositors' savings are safe",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-26",
+          "detail": "Bank Negara Malaysia has reaffirmed that the banking system remains on a sound footing and that depositors' savings in banking institutions are safe, saying financial institutions provide various alternatives so the public can keep accessing banking and payment services when a channel is disrupted, including during system upgrades. The central bank said it and financial institutions are constantly taking proactive measures to strengthen cybersecurity controls and operational resilience, including preventive measures to protect banking systems and customer information (Malay Mail; The Edge).",
+          "soWhat": "A public reassurance from the regulator is what stops a service outage turning into a deposit question, and it sets the line companies can use when explaining their own disruptions.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/26/your-savings-are-safe-says-bank-negara-as-it-reaffirms-banking-system-on-sound-footing/248508",
+              "title": "Your savings are safe, says Bank Negara as it reaffirms banking system on sound footing",
+              "date": "2026-12-26"
+            },
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831052",
+              "title": "Banking system remains strong, depositors' savings safe - BNM",
+              "date": "2026-12-26"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-27-ai-3",
+          "headline": "Nationwide immigration system glitch knocks out autogates for about two hours, stranding tens of thousands at the checkpoints",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-26",
+          "detail": "A nationwide immigration system glitch knocked out autogates at the country's checkpoints on Dec 26, leaving tens of thousands of travellers in long queues before the system was restored. It went down at about 9.30am and was back at about 11.40am, but queues at Johor's two land checkpoints with Singapore took about two hours to clear because of the holiday volume, with travel time across the Causeway at about an hour at the time of the report and immigration officers clearing travellers manually in the interim. Malay Mail noted it was the sixth major breakdown involving autogates at the two land checkpoints in three years (Malay Mail, citing The Star; Malaysiakini).",
+          "soWhat": "Two hours of downtime produced a queue that took two hours to clear, so the recovery cost is proportional to the volume at the border rather than to the length of the outage.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-back-up-after-nationwide-glitch-causes-massive-queues-at-checkpoints/248561",
+              "title": "Immigration system back up after nationwide glitch causes massive queues at checkpoints",
+              "date": "2026-12-26"
+            },
+            {
+              "publisher": "Malaysiakini",
+              "url": "https://www.malaysiakini.com/news/917233-nationwide-immigration-system-crash-hits-thousands-raises-tourism-concerns",
+              "title": "Nationwide immigration system crash hits thousands, raises tourism concerns",
+              "date": "2026-12-26"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-27-ai-4",
+          "headline": "Cyber security group says the higher alert does not mean the financial system is paralysed",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-26",
+          "detail": "The Malaysia Cyber Security Community Organisation said the country's cyber resilience is not solely the responsibility of government agencies and financial institutions and begins with a public able to tell cautionary warnings from panic. Its chairman, Tahrizi Tahrib, said the National Cyber Security Threat Level was raised from moderate to alert on Dec 24 as a proactive precaution after assessing an increasingly complex global threat picture, and urged the public to protect accounts with consistent digital discipline and avoid scams that exploit anxiety (Malay Mail).",
+          "soWhat": "The level name matters less than the behaviour it asks for, and the group's framing gives companies a way to explain restrictions without implying their systems have been breached.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-cyber-threat-alert-doesnt-mean-malaysias-financial-system-is-paralysed-says-cyber-security-group/248542",
+              "title": "Higher cyber threat alert doesn't mean Malaysia's financial system is paralysed, says cyber security group",
+              "date": "2026-12-26"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "PLUS splits the Juru-Sungai Dua works between two main contractors",
+      "items": [
+        {
+          "id": "2026-12-27-con-1",
+          "headline": "PLUS appoints the Berjaya Construction-CRBC joint venture as main contractor for Package 2 of the Juru-Sungai Dua traffic dispersal project",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-26",
+          "detail": "Projek Lebuhraya Usahasama Bhd has appointed the Berjaya Construction Bhd-CRBC (M) Holdings Sdn Bhd joint venture as main contractor for Package 2 of the Juru-Sungai Dua Traffic Dispersal project in Penang, following an open tender. Package 2 covers a 5.039km stretch near the Juru toll plaza comprising a main express lane, a collector distributor lane and related works, with preliminary construction to begin Jan 8, 2027, a 45-month construction period and completion expected by Oct 7, 2030. PLUS said the main contractor must appoint Bumiputera subcontractors for at least 60% of the contract value. The package is part of a 17.3km project spanning South, Central and North Seberang Perai that is expected to benefit 200,000 daily users (The Edge). The statement did not disclose the contract value.",
+          "soWhat": "Package 2 sits alongside Gadang's RM280.15m Package 5 award, so both ends of the corridor are now let, and the 60% Bumiputera subcontracting requirement will decide how much of the work reaches smaller contractors.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831057",
+              "title": "PLUS awards Package 2 of Juru-Sungai Dua project to Berjaya-CRBC JV",
+              "date": "2026-12-26"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property development news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: Maybank's open-ended Maybank2u outage and limit cuts (Malay Mail/SoyaCincau), Bank Negara's reassurance (Malay Mail + The Edge), the immigration autogate failure (Malay Mail/The Star + Malaysiakini) and the MCCO statement on the alert level (Malay Mail). Logged: a global cyber-attack story on banks (world), a Penang council AI early-warning pilot at planning stage, and Armizan's bid-rigging procurement remarks.",
+    "construction": "1 item: PLUS's Package 2 award to the Berjaya Construction-CRBC joint venture (The Edge). Logged: Armizan's statement that procurement officers are the first line of defence against bid-rigging cartels (Malay Mail, The Edge) - general enforcement rather than a sector development.",
+    "propertyDevelopment": "Checked: The Edge corporate and Malaysia listings, The Star business listing and the Bursa list. No verified in-window development news.",
+    "propertyInvestment": "Checked: The Edge listings, The Star business listing and the Bursa list. No verified in-window retail-property news.",
+    "plantation": "Checked: The Edge listings, The Star business listing and the Bursa list. No verified in-window plantation news; the futures market was shut on Dec 25 and reopens Dec 28.",
+    "capitalFinancing": "Checked: feeds, Edge listings and the Bursa list. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, Edge listings and the Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: feeds, Edge listings and the Bursa list. No announcements over the weekend and no sector news.",
+    "buildingMaterialsIbs": "Checked: feeds, Edge listings and the Bursa list. No announcements over the weekend and no IBS or wall-panel news.",
+    "hotels": "Checked: feeds, Edge listings and The Star business listing. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 26 Dec edition's verified cutoff (07:25:32 MYT 26 Dec) to the final recheck time recorded in the last check entry. It was a Sunday, with Bursa Malaysia not publishing over the weekend and the newest announcement still dated 24 Dec.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (25 nodes, 18 in window, two bodies read); The Star's business listing was read in the browser (40 links) and carried one new story, the BNM statement, which duplicates a covered item; the Bursa list was checked and its newest announcement is dated 24 Dec; seven news feeds returned items in the window and were triaged in full. The Malay Mail money feed was re-fetched at 07:18:50 and carried no new item.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page with nothing in-window; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser. Malaysiakini is paywalled, so the immigration item rests on the readable Malay Mail report.",
+    "Zetrix watch: no new filing and no announcement over the weekend. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company was named in an item body today, so there is no item-level flag.",
+    "No announcements were made on 25, 26 or 27 Dec, so there were no watchlist filings to log.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 18,
+      "used": 2,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings read through the browser (25 nodes, 18 in window); two bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 40,
+      "used": 0,
+      "status": "partial",
+      "note": "business listing read in the browser (40 links); one new story, a duplicate of the BNM statement",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "list checked; newest announcement dated 24 Dec, none over the weekend",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 47,
+      "used": 4,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; four bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; immigration crash item logged as corroboration",
+      "publishers": [
+        "Malaysiakini"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; JB CIQ glitch logged as a duplicate",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page with no in-window items",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}
