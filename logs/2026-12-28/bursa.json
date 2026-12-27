@@ -1,0 +1,15 @@
+{
+ "checkedAt": "2026-12-28T07:18:26+08:00",
+ "method": "browser: KLSE Screener announcements list (Bursa mirror); newest entry is still dated 24 Dec at 07:18 MYT on 28 Dec",
+ "filters": {
+  "dateFrom": "2026-12-25",
+  "dateTo": "2026-12-28",
+  "market": null,
+  "category": null,
+  "keywords": null
+ },
+ "complete": true,
+ "reportedCount": 0,
+ "note": "Bursa published nothing on 25-27 Dec (Christmas and the weekend) and no 28 Dec announcements were listed yet at 07:18 MYT, before the Monday session.",
+ "results": []
+}

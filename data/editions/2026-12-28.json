@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-28",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-28T07:17:19+08:00",
+    "2026-12-28T07:17:46+08:00",
+    "2026-12-28T07:17:55+08:00",
+    "2026-12-28T07:18:03+08:00",
+    "2026-12-28T07:18:26+08:00",
+    "2026-12-28T07:18:32+08:00",
+    "2026-12-28T07:19:02+08:00"
+  ],
+  "publishedAt": "2026-12-28T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "The Fire Department says 1,293 landslides were reported from 2021 to September this year, with 1,572 slope locations at critical risk",
+      "soWhat": "For developers and infrastructure owners, the number that matters is the 1,572 critical slopes needing immediate mitigation, because those are known sites rather than future weather risk.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-28-pd-2"
+      ]
+    },
+    {
+      "headline": "The Minerals and Geoscience Department wants landslide hazard maps released to homebuyers and 3D subsurface studies made a condition of approval",
+      "soWhat": "If disclosure becomes mandatory, site geology turns into a marketing and pricing variable for hillside projects, and buyers get a document they can hold developers to.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-28-pd-1"
+      ]
+    },
+    {
+      "headline": "A Kedah consumer group wants banks to waive late fees automatically and keep outage-related delays off CCRIS and CTOS records",
+      "soWhat": "The outage story is moving from inconvenience to liability, and credit-report protection is the part that would cost banks money if adopted.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-28-ai-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Consumer groups start pricing the banking outage",
+      "items": [
+        {
+          "id": "2026-12-28-ai-1",
+          "headline": "Kedah consumer group calls on banks to waive late fees automatically and keep outage-related delays off credit records",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-27",
+          "detail": "The Kedah Consumers Association has proposed that consumers affected by the recent banking system disruptions be compensated or exempted from penalties for late payments of financial commitments and bills. Its president, Mohamad Yusrizal Yusoff, said customers who rely on online facilities should not bear losses from failures beyond their control, and that banks should automatically waive penalties on housing loan, vehicle financing and credit card payments that could not be made during the disruption. He also sought compensation for direct losses such as third-party late charges, duplicate transactions and amounts deducted but not received, protection of credit records so outage-related delays are not recorded as arrears in CCRIS or CTOS, honest advance notice of the cause and expected recovery time, free alternative channels including other banks' ATMs and over-the-counter services at the bank's cost, and accessible complaint platforms (Malay Mail, citing Bernama).",
+          "soWhat": "These are proposals rather than policy, but the credit-reporting point is the one that would create a real cost and an operational change for every bank.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/27/waive-late-fees-protect-credit-records-when-banking-systems-fail-kedah-consumer-group-tells-banks/248639",
+              "title": "Waive late fees, protect credit records when banking systems fail, Kedah consumer group tells banks",
+              "date": "2026-12-27"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Landslide risk moves from engineering question to disclosure question",
+      "items": [
+        {
+          "id": "2026-12-28-pd-1",
+          "headline": "Minerals and Geoscience Department backs public landslide hazard maps and 3D subsurface studies as approval conditions",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-27",
+          "detail": "The Department of Minerals and Geoscience Malaysia said stronger geological risk assessments and clearer disclosure of landslide hazard information are crucial for residential developments, particularly in densely populated, hillside and sloping areas. Its director-general, Zamri, said geological assessments should be a key condition for approving development projects, and that mandatory detailed three-dimensional subsurface investigation is needed to catch fault zones, debris layers, soft ground, fractures and limestone cavities that surface assessments miss, with modelling that accounts for groundwater changes under extreme weather. JMG sits among the technical agencies feeding local authority One-Stop Centres, and the 2009 Guidelines for Development Planning in Hillside and Highland Areas already require projects above set gradient and height thresholds to submit technical reports before planning permission and earthworks approval. He said landslide hazard and risk maps should be available to the public, especially prospective buyers and residents, while how much to disclose is still under review (Malay Mail, citing Bernama).",
+          "soWhat": "Disclosure would give buyers a geological document to price and negotiate against, and 3D subsurface work adds a real cost and a longer approval path for hillside schemes.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/27/homebuyers-should-have-access-to-landslide-risk-maps-says-geoscience-dept-but-how-much-to-reveal-still-under-review/248607",
+              "title": "Homebuyers should have access to landslide risk maps, says Geoscience Dept, but how much to reveal still under review",
+              "date": "2026-12-27"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-28-pd-2",
+          "headline": "Fire Department counts 1,293 landslides since 2021 and flags 1,572 slope locations at critical risk",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-27",
+          "detail": "Malaysian Fire and Rescue Department director-general Datuk Seri Nor Hisham Mohammad said 1,293 landslides were reported nationwide from 2021 to September this year, with 2025 the highest year at 314 incidents against 188 in 2023, the lowest, and 84 incidents recorded in the first nine months of this year. He said data from the Slope Hazard and Risk Map developed by the Public Works Department's Slope Engineering Branch showed more than 1,572 high-risk slope locations nationwide at critical levels requiring immediate mitigation. He linked the trend to intense rainfall bursts, noted the December 2021 floods and the 2022 Batang Kali landslide that killed 31, and said that since 2024 the failures have increasingly involved road slope structures along routes in Ranau, Genting Highlands and Paya Terubong. Common risk factors he cited were sloping and hilly terrain where development, road construction or land cutting is under way, rapidly developing areas, and inadequate or clogged drainage before the Northeast Monsoon (Malay Mail, citing Bernama).",
+          "soWhat": "A published list of 1,572 critical slopes is a mitigation pipeline in waiting, and the concentration in developing and road-adjacent areas puts the burden on state authorities and asset owners rather than on weather alone.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/27/nearly-1300-landslides-since-2021-over-1500-slopes-at-critical-risk-fire-dept-sounds-alarm-as-monsoon-rains-intensify/248605",
+              "title": "Nearly 1,300 landslides since 2021, over 1,500 slopes at critical risk: Fire Dept sounds alarm as monsoon rains intensify",
+              "date": "2026-12-27"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "No verified in-window construction news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "1 item: the Kedah Consumers Association's demands on banks over outage-related penalties and credit records (Malay Mail/Bernama). Logged: an AI-powered hack hitting more than 50 Chinese payment firms and an Electrolux cyberattack affecting Australian customers (both world), and Malaysia Airports' 17 new airlines in 2026 (aviation, outside scope).",
+    "propertyDevelopment": "2 items: the Minerals and Geoscience Department's push for public landslide hazard maps and 3D subsurface studies (Malay Mail/Bernama) and the Fire Department's landslide and critical-slope figures (Malay Mail/Bernama). Logged: a geologist interview on dense development and unstable slopes, which is feature material for the same story.",
+    "construction": "Checked: The Edge corporate and Malaysia listings, The Star business listing and the Bursa list. No verified in-window construction news; the Edge's 07:00 items were branded or advertorial features.",
+    "propertyInvestment": "Checked: The Edge listings, The Star business listing and the Bursa list. No verified in-window retail-property news.",
+    "plantation": "Checked: The Edge listings, The Star business listing and the Bursa list. No verified in-window plantation news; the palm oil futures market reopens today after the Christmas break.",
+    "capitalFinancing": "Checked: feeds, Edge listings and the Bursa list. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, Edge listings and the Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: feeds, Edge listings and the Bursa list. No 28 Dec announcements were listed before the Monday session and no sector news.",
+    "buildingMaterialsIbs": "Checked: feeds, Edge listings and the Bursa list. No 28 Dec announcements were listed before the Monday session and no IBS or wall-panel news.",
+    "hotels": "Checked: feeds, Edge listings and The Star business listing. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 27 Dec edition's verified cutoff (07:18:50 MYT 27 Dec) to the final recheck time recorded in the last check entry. This run fell before the Monday session opened, so the weekend's policy and official statements carry the edition.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (33 nodes, 21 in window, of which ten were branded or advertorial features and the rest world or political); The Star's business listing was read in the browser (37 links) and carried no new story; the Bursa list was checked and its newest announcement is still dated 24 Dec, with no 28 Dec filings listed before the open; seven news feeds returned items in the window and were triaged in full. The Malay Mail money feed was re-fetched at 07:19:02 and carried no new item.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page, so Bernama copy came through Malay Mail; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser; The Star is marked partial because no new body was opened.",
+    "Zetrix watch: no new filing; nothing was published on 25-27 Dec and no 28 Dec announcement was listed before the open. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company was named in an item body today, so there is no item-level flag.",
+    "No announcements were listed for 25-28 Dec at the time of the check, so there were no watchlist filings to log.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 21,
+      "used": 0,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings read through the browser (33 nodes, 21 in window); no sector story, ten branded features excluded",
+      "publishers": []
+    },
+    {
+      "source": "The Star",
+      "scanned": 37,
+      "used": 0,
+      "status": "partial",
+      "note": "business listing read in the browser (37 links); no new story, so no body opened",
+      "publishers": []
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "newest announcement still dated 24 Dec; no 28 Dec filings listed before the Monday open",
+      "publishers": []
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 46,
+      "used": 3,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; three bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no body opened",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; politics and a PAS EPF-arrears warrant outside sector scope",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page; Bernama copy came through Malay Mail",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}
