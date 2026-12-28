@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-29",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-29T07:21:45+08:00",
+    "2026-12-29T07:22:27+08:00",
+    "2026-12-29T07:22:52+08:00",
+    "2026-12-29T07:22:58+08:00",
+    "2026-12-29T07:23:31+08:00",
+    "2026-12-29T07:23:59+08:00",
+    "2026-12-29T07:26:00+08:00"
+  ],
+  "publishedAt": "2026-12-29T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Maybank's Singapore arm lost S$227,000 (RM726,958) to unauthorised transfers from 138 customers' accounts, out of 1,160 customers affected",
+      "soWhat": "This is the first hard loss figure behind the week of banking restrictions, and it explains why access was cut before anything was disclosed.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-29-ai-1"
+      ]
+    },
+    {
+      "headline": "Mah Sing is buying 275 acres in Semenyih from S P Setia for RM273.51 million, with the conditional period pushed out to March 2027",
+      "soWhat": "Two of the largest developers are still trading land at scale, but the two-month extension shows the conditions are not yet satisfied.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-29-pd-1"
+      ]
+    },
+    {
+      "headline": "MN Holdings won a RM77.33 million Tenaga contract to build the 275kV Sedenak North switching station supplying the K2 Sedenak data centre",
+      "soWhat": "Grid work is now being specified around individual data centre campuses, which ties contractor revenue directly to the AI build-out.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-29-con-2"
+      ]
+    },
+    {
+      "headline": "SD Guthrie cut the Bukit Kerayong land price by RM30.54 million to RM767.77 million as the sale to its SimeProp joint venture became unconditional",
+      "soWhat": "The price fell with the acreage, from 1,022 to 983 acres, so the group took a smaller cheque but converted a conditional deal into a completed one.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-29-pl-1"
+      ]
+    },
+    {
+      "headline": "The proposed RM160 million sale of Courtyard by Marriott Melaka has lapsed after conditions went unmet",
+      "soWhat": "A hotel disposal failing at the contract stage is a data point on how thin hotel transaction demand is outside the Klang Valley.",
+      "sectorKeys": [
+        "hotels"
+      ],
+      "itemIds": [
+        "2026-12-29-ho-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "The breach behind the lockdown surfaces, and two more systems are hit",
+      "items": [
+        {
+          "id": "2026-12-29-ai-1",
+          "headline": "Maybank says the Singapore breach was localised: S$227,000 taken from 138 accounts, 1,160 customers affected",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "Maybank has confirmed a cybersecurity breach involving its Singapore operations that affected 1,160 customers, with the incident detected on Dec 24 producing unauthorised fund transfers totalling S$227,000 (RM726,958) from the accounts of 138 customers. A Maybank spokesperson told Malaysiakini the incident was localised and pointed to Maybank Singapore's statement that the bank had been on heightened alert across all its markets, saying it is reviewing controls and working closely with regulators and authorities. The spokesperson said precautionary measures included temporarily restricting access to Maybank2u web banking and adjusting outgoing transfer limits (Malaysiakini).",
+          "soWhat": "The loss is small against the bank's balance sheet, but it confirms the restrictions were a response to actual unauthorised transfers rather than a precaution against a general threat.",
+          "sources": [
+            {
+              "publisher": "Malaysiakini",
+              "url": "https://www.malaysiakini.com/news/917328-malaysias-maybank-says-cybersecurity-breach-in-singapore-localised",
+              "title": "Malaysia's Maybank says cybersecurity breach in Singapore 'localised'",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-29-ai-2",
+          "headline": "Standard Chartered's online banking goes down in Singapore, Hong Kong and Malaysia in a second outage this month",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "Standard Chartered Plc's online banking services in Singapore, Hong Kong and Malaysia were down on Monday as the lender continued to grapple with digital service disruptions. The bank said it was experiencing technical difficulties affecting access to some banking services across a few markets and that its investigations so far had found the issue was not cybersecurity-related. Earlier in December the bank suspended mobile and online banking across several markets in Asia and Africa over a weekend after detecting unusual activity (The Edge; FMT, citing Bloomberg).",
+          "soWhat": "Two outages in one month at the same bank, one attributed to unusual activity and one not, is the pattern regulators will press on when they review operational resilience.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831183",
+              "title": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/standard-chartered-online-banking-hit-by-outages-in-asia",
+              "title": "Standard Chartered's online banking hit by outages in Asia",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-29-ai-3",
+          "headline": "Penang detects a data breach in its state administration system, contained to a staging server",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "The Penang government has detected a data breach in its administration system, according to state infrastructure, transport and digital committee chairman Zairil Khir Johari. Preliminary investigations by the state ICT division found the incident occurred only in a staging and testing environment outside the official system and did not involve the live production system. The state shut down access to the affected testing server completely, updated security controls for administrator accounts and enforced mandatory password resets for all users (FMT; The Sun, citing Bernama).",
+          "soWhat": "A staging environment is where copies of real data usually sit, so the containment steps matter more than the assurance that production was untouched.",
+          "sources": [
+            {
+              "publisher": "FMT",
+              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/penang-detects-data-breach-in-state-admin-system",
+              "title": "Penang detects data breach in state admin system",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "The Sun",
+              "url": "https://thesun.my/news/malaysia-news/penang-detects-data-breach-in-state-administration-system-exco/",
+              "title": "Penang detects data breach in state administration system - Exco",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-29-ai-4",
+          "headline": "Nexgram terminates a RM250 million fundraising mandate for its Cyberjaya AI data centre project",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "Nexgram Holdings Bhd has terminated a memorandum of understanding with private equity firm MCI Capital Sdn Bhd for a fundraising mandate of up to RM250 million for its artificial intelligence data centre project in Cyberjaya, Selangor. In a filing, Nexgram said its indirect subsidiary NNDC-I Sdn Bhd issued a termination notice in relation to the MOU signed on June 29, 2026, after assessing the progress of the mandate against the project's prevailing financing requirements. The Neu Nexus Century City development is the project affected (The Edge; The Star).",
+          "soWhat": "A RM250 million mandate being pulled on financing grounds is a reminder that AI data centre announcements in Malaysia are only as good as the capital behind them.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831192",
+              "title": "Nexgram terminates RM250 mil fundraising mandate with MCI Capital for AI data centre project",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/nexgram-terminates-rm250mil-fund-raising-mandate-for-cyberjaya-ai-data-centre",
+              "title": "Nexgram terminates RM250mil fund-raising mandate for Cyberjaya AI data centre",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Mah Sing buys land from S P Setia, with the conditions pushed out",
+      "items": [
+        {
+          "id": "2026-12-29-pd-1",
+          "headline": "Mah Sing to buy 275 acres in Semenyih from S P Setia for RM273.51 million as the conditional period is extended to March 2027",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "Mah Sing Group Bhd's wholly-owned Mont Meridian Development Sdn Bhd and Peninsular Connection Sdn Bhd are proposing to acquire freehold land measuring 275 acres in Mukim Beranang, Daerah Ulu Langat, in Semenyih, Selangor for a total purchase consideration of RM273,514,214.79. The seller is S P Setia Bhd's indirect wholly-owned Petaling Garden Sdn Bhd, which filed the matching disposal announcement for 275.40 acres. S P Setia also said the parties agreed to amend terms of the sale and purchase agreements, extending the conditional period by two months from Jan 3, 2027 to March 2, 2027, and revising the previously agreed completion date of Dec 28, 2026 to one month from the date the agreement becomes unconditional (Bursa filings; The Star).",
+          "soWhat": "Two large developers trading a 275-acre parcel is a sign of land demand, but a two-month extension of conditions means the deal is not yet bankable.",
+          "sources": [
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721878",
+              "title": "MAH SING GROUP BERHAD - Proposed acquisition of 275 acres in Semenyih for RM273,514,214.79 (6:08pm)",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721672",
+              "title": "S P SETIA BERHAD - Proposed disposal of 275.40 acres to Mah Sing subsidiaries (5:04pm)",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/s-p-setia-extends-deadline-for-275-acre-land-sale-to-mah-sing",
+              "title": "S P Setia extends deadline for 275-acre land sale to Mah Sing",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-29-pd-2",
+          "headline": "Rehda says unsold homes do not necessarily signal a property oversupply",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "The Real Estate and Housing Developers' Association's research arm says unsold housing stock does not necessarily mean oversupply, with Rehda Institute chairman Datuk Jeffrey Ng Tiong Lip arguing that established infrastructure, amenities, employment opportunities and accessibility continue to make mature urban locations attractive to both developers and homebuyers. The association's position is that location and product mismatch, rather than aggregate excess, explain much of the unsold stock (Malay Mail).",
+          "soWhat": "The industry's own framing matters because it is the argument developers will use against blanket cooling measures or forced discounts on unsold units.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/28/rehda-unsold-homes-in-malaysia-do-not-necessarily-signal-property-oversupply/248724",
+              "title": "Rehda: Unsold homes in Malaysia do not necessarily signal property oversupply",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Data centre and R&D earthworks keep the order book ticking",
+      "items": [
+        {
+          "id": "2026-12-29-con-1",
+          "headline": "Tangerine Holdings wins a RM13.46 million earthworks contract for a Cyberjaya R&D building",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "Tangerine Holdings Bhd, formerly Silver Ridge Holdings Bhd, has secured a RM13.46 million earthworks contract for a research and development project in Cyberjaya, Selangor. Its wholly-owned Ingress Delta Sdn Bhd accepted a letter of award dated Dec 24 from Mutiara Timor Niaga Sdn Bhd covering earthworks for four phases of a two-storey R&D office building for Nextnation Datacity Sdn Bhd, with an exhibition space, multipurpose hall, office space, guardhouse and electrical substation (The Star; Bursa filing).",
+          "soWhat": "A RM13 million earthworks package is small, but it is early-stage work on a Cyberjaya project, which is where later structural and M&E packages follow.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/tangerine-holdings-bags-rm1346mil-earthworks-contract",
+              "title": "Tangerine Holdings bags RM13.46mil earthworks contract",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721773",
+              "title": "TANGERINE HOLDINGS BHD - Acceptance of letter of award from Mutiara Timor Niaga (5:39pm)",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-29-con-2",
+          "headline": "MN Holdings wins a RM77.33 million Tenaga contract for the Sedenak North switching station serving a Johor data centre",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "MN Holdings Bhd's wholly-owned MN Power Transmission Sdn Bhd has secured a RM77.33 million contract from Tenaga Nasional Bhd for the establishment of a new 275kV Sedenak North Switching Station to provide bulk electricity supply to the K2 Sedenak Data Centre in Johor. The project involves a new 275kV gas-insulated switchgear switching station with a double busbar arrangement, covering supply, erection, testing and commissioning of the station including associated equipment, secondary systems and civil works (The Star; Bursa filing).",
+          "soWhat": "This is the third Tenaga award to the group in a week, and the fact that the substation is named for a single data centre campus shows how grid work is now being built to order.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/mn-holdings-bags-rm773mil-power-supply-contract-from-tnb",
+              "title": "MN Holdings bags RM77.33mil power supply contract from TNB",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721589",
+              "title": "MN HOLDINGS BERHAD - Award of contract by Tenaga Nasional Berhad to MN Power Transmission (1:23pm)",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "SD Guthrie converts a conditional land sale into a completed one",
+      "items": [
+        {
+          "id": "2026-12-29-pl-1",
+          "headline": "SD Guthrie cuts the Bukit Kerayong land price by RM30.54 million to RM767.77 million as the sale becomes unconditional",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "SD Guthrie Bhd has lowered the disposal price of its Bukit Kerayong Estate land in Kuala Selangor district by RM30.54 million as the sale to its 50:50 joint venture with Sime Darby Property Bhd became unconditional on Dec 28. The price was reduced to RM767.77 million from RM798.31 million after the final land area came in at 983 acres against the 1,022 acres initially agreed. SD Guthrie shares closed four sen or 0.69% higher at RM5.83 on Monday, giving the group a market capitalisation of RM6.92 billion (The Edge; The Star).",
+          "soWhat": "The group gave up about 3.8% of the price for a 39-acre shortfall and got certainty in return, which matters more than the headline price in a year-end disposal.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831199",
+              "title": "SD Guthrie trims Bukit Kerayong land price by RM31 mil as deal turns unconditional",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/sd-guthrie-revises-kuala-selangor-land-disposal-value-to-rm76777mil",
+              "title": "SD Guthrie revises Kuala Selangor land disposal value to RM767.77mil",
+              "date": "2026-12-28"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11721823",
+              "title": "SD GUTHRIE BERHAD - Shareholders' agreement and land disposal (5:47pm)",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "A Melaka hotel sale falls through at the contract stage",
+      "items": [
+        {
+          "id": "2026-12-29-ho-1",
+          "headline": "The proposed RM160 million sale of Courtyard by Marriott Melaka lapses as conditions go unmet",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-28",
+          "detail": "Yong Tai Bhd has announced that the proposed RM160 million sale of Courtyard by Marriott Melaka has lapsed. The group said the sale and purchase agreement struck on July 31, 2024 between its wholly-owned Apple 99 Development Sdn Bhd and Southern Envoy Sdn Bhd for the disposal of the hotel had lapsed and is being discontinued because the stipulated conditions were not met, although Southern Envoy has indicated continued interest in acquiring the property. Yong Tai executive director and chief executive Datuk Wira Boo Kuang Loon said the property remains a consistent contributor of revenue for the group (The Star).",
+          "soWhat": "A two-year-old agreement failing on conditions, with the buyer still interested, points to financing or approval friction rather than a walk-away on price.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/rm160mil-sale-of-courtyard-by-marriot-melaka-lapses",
+              "title": "Proposed RM160mil sale of Courtyard by Marriott Melaka lapses",
+              "date": "2026-12-28"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: Maybank's Singapore breach figures (Malaysiakini), Standard Chartered's second outage (The Edge + FMT/Bloomberg), Penang's state data breach (FMT + The Sun/Bernama) and Nexgram's terminated RM250m mandate (The Edge + The Star). Logged: OGX's Shah Alam facility fire (The Edge and The Star), and global bank cyber-spending stories (world).",
+    "propertyDevelopment": "2 items: the Mah Sing-S P Setia 275-acre deal and its extended conditional period (two filings + The Star) and Rehda's view on unsold stock (Malay Mail). Logged: expert commentary on high-density housing and infrastructure risk, and a Klang Valley commuting study.",
+    "construction": "2 items: Tangerine's RM13.46m Cyberjaya earthworks (The Star + filing) and MN Holdings' RM77.33m Sedenak North switching station award (The Star + filing). Logged: EGH International's RM17.7m KL serviced apartment contract, LAC Med's RM57.4m hospital supply contract (healthcare procurement) and PLB Engineering's going-concern flag.",
+    "propertyInvestment": "Checked: The Edge listings, The Star business listing and the 388-announcement Bursa list. No verified in-window retail-property news; SkyGate's RM94.33m Penang office tower sale is office property and outside the retail-only scope.",
+    "plantation": "1 item: SD Guthrie's Bukit Kerayong price revision as the sale went unconditional (The Edge + The Star + filing). Logged: EPF shareholding changes in United Plantations and Johor Plantations Group, and the Star's palm oil year-in-review commentary.",
+    "capitalFinancing": "Checked: feeds, Edge listings and the full 28 Dec Bursa list. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, Edge listings and the full 28 Dec Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: Edge listings and the full 28 Dec Bursa list. Southern Cable filed an EPF shareholding change (5:20pm); no sector news.",
+    "buildingMaterialsIbs": "Checked: Edge listings and the full 28 Dec Bursa list. OKA filed a director's interest notice (6:08pm) and no IBS or wall-panel news appeared.",
+    "hotels": "1 item: the lapsed RM160m sale of Courtyard by Marriott Melaka (The Star)."
+  },
+  "generalCoverage": [
+    "Edition window: from the 28 Dec edition's verified cutoff (07:19:02 MYT 28 Dec) to the final recheck time recorded in the last check entry. Bursa traded on 28 Dec, so the announcement check covers the full 388-filing list for that day.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (30 nodes, 20 in window, three bodies read); The Star's business listing was read in the browser (34 links) with five bodies opened and the rest triaged by title; the 28 Dec Bursa list was captured through the KLSE Screener mirror (690 rows, 388 dated 28 Dec) and every title scanned; seven news feeds returned items in the window and were triaged in full. The Malay Mail money feed was re-checked at 07:26:00 and carried no new item.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page, so its Penang breach copy was reached through The Sun; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser; The Star is marked partial because most listing items were triaged by title only.",
+    "Zetrix watch: no new filing on 28 Dec. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company was named in an item body today, so there is no item-level flag.",
+    "Watchlist filings on 28 Dec, logged: OKA Corporation director's interest notice (6:08pm); Chin Hin Group buy-back (5:58pm) and a substantial shareholder change for Datuk Seri Chiau Beng Teik (5:08pm); Kumpulan Kitacon buy-back (5:52pm); Pesona Metro buy-back (5:51pm); Southern Cable EPF shareholding change (5:20pm); Chin Hin and PP Chin Hin Realty disclosures as substantial shareholders of Signature International (5:13-5:14pm).",
+    "No filings from Master Tec, Crest Builder, Tuju Setia, GDB, TCS, Inta Bina or Nestcon on 28 Dec.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 20,
+      "used": 3,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings read through the browser (30 nodes, 20 in window); three bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 34,
+      "used": 6,
+      "status": "partial",
+      "note": "business listing read in the browser (34 links); five bodies opened, the rest triaged by title",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 388,
+      "used": 4,
+      "status": "checked",
+      "note": "28 Dec list captured through the KLSE Screener mirror (690 rows, 388 dated 28 Dec); all titles scanned, five filings opened",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 56,
+      "used": 1,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; one body opened (Rehda)",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; Maybank Singapore breach body read",
+      "publishers": [
+        "Malaysiakini"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 2,
+      "status": "checked",
+      "note": "feed triaged; Penang breach and Standard Chartered bodies read",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "feed triaged; Penang breach copy read",
+      "publishers": [
+        "The Sun"
+      ]
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page; Penang breach copy reached via The Sun",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}
