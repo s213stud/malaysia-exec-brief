@@ -137,24 +137,24 @@
         },
         {
           "id": "2026-12-29-ai-4",
-          "headline": "Nexgram terminates a RM250 million fundraising mandate for its Cyberjaya AI data centre project",
-          "verdict": "Negative",
+          "headline": "Nexgram says its board has yet to decide on terminating the RM250 million fundraising mandate for its Cyberjaya AI data centre",
+          "verdict": "Watch",
           "freshness": "current",
           "publishedDate": "2026-12-28",
-          "detail": "Nexgram Holdings Bhd has terminated a memorandum of understanding with private equity firm MCI Capital Sdn Bhd for a fundraising mandate of up to RM250 million for its artificial intelligence data centre project in Cyberjaya, Selangor. In a filing, Nexgram said its indirect subsidiary NNDC-I Sdn Bhd issued a termination notice in relation to the MOU signed on June 29, 2026, after assessing the progress of the mandate against the project's prevailing financing requirements. The Neu Nexus Century City development is the project affected (The Edge; The Star).",
+          "detail": "Nexgram Holdings Bhd said on Dec 29 that its board has yet to deliberate on terminating a fundraising mandate of up to RM250 million for its proposed artificial intelligence data centre project in Cyberjaya, Selangor, a day after announcing that its indirect subsidiary NNDC-I Sdn Bhd had issued a notice to terminate a memorandum of understanding with private equity firm MCI Capital Sdn Bhd signed on June 29, 2026. In a bourse filing the company said no decision on terminating the MOU had been made and the board will deliberate on the matter at a coming meeting, and that day-to-day operations continue as usual. Nexgram also said it is likely to miss a Dec 31 deadline to release its quarterly results and has applied for an extension (The Edge; The Star).",
           "soWhat": "A RM250 million mandate being pulled on financing grounds is a reminder that AI data centre announcements in Malaysia are only as good as the capital behind them.",
           "sources": [
             {
               "publisher": "The Edge",
-              "url": "https://theedgemalaysia.com/node/831192",
-              "title": "Nexgram terminates RM250 mil fundraising mandate with MCI Capital for AI data centre project",
-              "date": "2026-12-28"
+              "url": "https://theedgemalaysia.com/node/831349",
+              "title": "Nexgram now says board yet to decide on terminating RM250 mil fundraising",
+              "date": "2026-12-29"
             },
             {
               "publisher": "The Star",
-              "url": "https://www.thestar.com.my/business/business-news/2026/12/28/nexgram-terminates-rm250mil-fund-raising-mandate-for-cyberjaya-ai-data-centre",
-              "title": "Nexgram terminates RM250mil fund-raising mandate for Cyberjaya AI data centre",
-              "date": "2026-12-28"
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/30/nexgram-seeks-time-extension-for-1q-report",
+              "title": "Nexgram seeks time extension for 1Q report",
+              "date": "2026-12-30"
             }
           ],
           "watchlistCompanyKeys": []
@@ -371,7 +371,8 @@
     "Edition window: from the 28 Dec edition's verified cutoff (07:19:02 MYT 28 Dec) to the final recheck time recorded in the last check entry. Bursa traded on 28 Dec, so the announcement check covers the full 388-filing list for that day.",
     "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (30 nodes, 20 in window, three bodies read); The Star's business listing was read in the browser (34 links) with five bodies opened and the rest triaged by title; the 28 Dec Bursa list was captured through the KLSE Screener mirror (690 rows, 388 dated 28 Dec) and every title scanned; seven news feeds returned items in the window and were triaged in full. The Malay Mail money feed was re-checked at 07:26:00 and carried no new item.",
     "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page, so its Penang breach copy was reached through The Sun; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser; The Star is marked partial because most listing items were triaged by title only.",
-    "Zetrix watch: no new filing on 28 Dec. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+    "Zetrix watch: no new filing on 28 Dec. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported.",
+    "Correction logged 30 Dec 2026: the Nexgram item (ai-4) originally reported the RM250m MOU as terminated on the basis of the 28 Dec announcement; the company clarified on 29 Dec that its board had not deliberated or decided on termination, so the item was revised in place to reflect the clarification and the verdict changed from Negative to Watch."
   ],
   "watchlistCoverage": [
     "No watchlist company was named in an item body today, so there is no item-level flag.",

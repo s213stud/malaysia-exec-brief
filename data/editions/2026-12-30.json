@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-30",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-30T07:26:45+08:00",
+    "2026-12-30T07:27:10+08:00",
+    "2026-12-30T07:27:23+08:00",
+    "2026-12-30T07:27:46+08:00",
+    "2026-12-30T07:28:22+08:00",
+    "2026-12-30T07:28:09+08:00"
+  ],
+  "publishedAt": "2026-12-30T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Nexgram clarified that its board has not decided to terminate the RM250 million fundraising mandate for its Cyberjaya AI data centre, a day after announcing a termination notice",
+      "soWhat": "A company walking back its own termination announcement within 24 hours is a governance signal that matters more than the mandate itself.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-30-ai-1"
+      ]
+    },
+    {
+      "headline": "The Cybercrimes Act 2026 comes into force on Jan 1, replacing the 1997 Computer Crimes Act",
+      "soWhat": "The new Act's cross-border reach is the part that changes the operating picture for any company holding Malaysian user data offshore.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-30-ai-2"
+      ]
+    },
+    {
+      "headline": "Gamuda moves Datuk Lin Yun Ling to executive chairman and names Justin Chin Jing Ho group managing director from Dec 30",
+      "soWhat": "A 36-year-old taking the top operating job at the country's largest contractor is a succession decision that will define its next decade of bids.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-30-con-1"
+      ]
+    },
+    {
+      "headline": "Ekovest will pay the EPF RM500 million upfront by the first quarter of 2027 under a revised DUKE deal that drops the 10% guaranteed return",
+      "soWhat": "Paying early removes a RM2.9 billion buy-back obligation, which is a balance-sheet gain even though cash leaves sooner.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-30-con-2"
+      ]
+    },
+    {
+      "headline": "Kim Loong's third-quarter net profit rose 21.4% to RM53.29 million and it declared a three sen special dividend",
+      "soWhat": "Higher fruit bunch output and prices are flowing straight to the dividend, which is the clearest sign yet that the palm price recovery is reaching estates.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2026-12-30-pl-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Nexgram walks back a termination notice as the new cybercrime law is dated",
+      "items": [
+        {
+          "id": "2026-12-30-ai-1",
+          "headline": "Nexgram says its board has yet to decide on terminating the RM250 million fundraising mandate, a day after issuing a termination notice",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "Nexgram Holdings Bhd said on Dec 29 that its board has yet to deliberate on terminating a fundraising mandate of up to RM250 million for its proposed artificial intelligence data centre project in Cyberjaya, Selangor. The clarification came a day after the company announced that its indirect subsidiary NNDC-I Sdn Bhd had issued a notice to terminate a memorandum of understanding with private equity firm MCI Capital Sdn Bhd, signed June 29, 2026, to raise the sum, which is about eight times the group's market capitalisation. Nexgram said no decision on terminating the MOU had been made, the board will deliberate at a coming meeting, and day-to-day operations are continuing as usual. Separately, the company said it is likely to miss a Dec 31 deadline to release its quarterly results and has applied for an extension (The Edge; The Star).",
+          "soWhat": "The reversal within 24 hours, plus a missed results deadline, is a disclosure-quality problem rather than a financing one, and it will weigh on how investors read any Nexgram data centre announcement.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831349",
+              "title": "Nexgram now says board yet to decide on terminating RM250 mil fundraising",
+              "date": "2026-12-29"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/30/nexgram-seeks-time-extension-for-1q-report",
+              "title": "Nexgram seeks time extension for 1Q report",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-30-ai-2",
+          "headline": "The Cybercrimes Act 2026 takes effect on Jan 1, replacing the Computer Crimes Act 1997",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "Prime Minister Datuk Seri Anwar Ibrahim, as the minister overseeing cybercrime, has set Jan 1, 2027 as the effective date for the Cybercrimes Act 2026 (Act 889), through an Appointment of Date of Coming into Operation gazetted on Dec 28, 2026. The Act received royal assent on Dec 1 and was gazetted on Dec 11. It prevents and combats cybercrimes, covering offences under Parts III to VI of the Act and offences under any other written law committed using a computer system, and replaces the Computer Crimes Act 1997 (Act 563). It was passed in the Dewan Rakyat on July 1 and approved in the Dewan Negara on July 20. The Prime Minister's Office described the enforcement date as a strategic move to strengthen the legal framework against cybercrime (Malay Mail, citing Bernama).",
+          "soWhat": "A technology-neutral replacement for a 1997 statute, in force the same week as the national cyber alert, gives investigators a stronger basis to act on incidents that are already disrupting banks and state systems.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793",
+              "title": "PMO: New cybercrime law with cross-border powers kicks in Jan 1",
+              "date": "2026-12-29"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Succession at Gamuda and a balance-sheet fix at Ekovest",
+      "items": [
+        {
+          "id": "2026-12-30-con-1",
+          "headline": "Gamuda names Datuk Lin Yun Ling executive chairman and Justin Chin Jing Ho group managing director from Dec 30",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "Gamuda Bhd has named long-serving group managing director Datuk Lin Yun Ling as group executive chairman, with Justin Chin Jing Ho appointed group managing director, effective Dec 30. Lin succeeds Tan Sri Ambrin Buang, a former auditor general who remains on the board as a director. Lin joined Gamuda in 1978 as a senior project manager and was appointed to the board as managing director on Feb 10, 1981, and holds 163.23 million direct shares, a 2.7% stake; his move to chairman comes three years after the group renewed his managing director contract to run from June 2023 to mid-2028. Chin, 36, has been a managing director within the group (The Edge).",
+          "soWhat": "The founder-era leader moves up rather than out, so the test is how much operating authority the new managing director actually carries on bids and on the data centre workstream.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831335",
+              "title": "Gamuda names Lin Yun Ling executive chairman, Justin Chin Jing Ho takes over MD role",
+              "date": "2026-12-29"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-30-con-2",
+          "headline": "Ekovest to pay the EPF RM500 million upfront under a revised DUKE deal that removes the 10% guaranteed return",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "Ekovest Bhd is set to pay the Employees Provident Fund RM500 million upfront by the first quarter of 2027 under a revised arrangement for the retirement fund's stake in the concessionaire of the Duta-Ulu Kelang Expressway. The payment forms part of a RM2.1 billion return agreed between the parties in exchange for scrapping, among others, a guaranteed annualised return of 10% on the EPF's investment in Konsortium Lebuhraya Utara-Timur (KL) Sdn Bhd, which owns the DUKE 1, DUKE 2 and DUKE 3 concessions. The revised arrangement is also slated to relieve Ekovest of a potential RM2.9 billion obligation to buy back the EPF's stake in Kesturi on exit, and the EPF retains its 40% stake (The Edge).",
+          "soWhat": "Trading a guaranteed 10% return for RM500 million of cash now is a clear win for Ekovest's balance sheet, since the buy-back obligation it removes was larger than the payment it makes.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831353",
+              "title": "Ekovest to pay EPF RM500 mil upfront under revised DUKE deal",
+              "date": "2026-12-29"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Kim Loong's quarter flows into a special dividend",
+      "items": [
+        {
+          "id": "2026-12-30-pl-1",
+          "headline": "Kim Loong's third-quarter net profit rises 21.4% to RM53.29 million and it declares a three sen special dividend",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "Kim Loong Resources Bhd's net profit for the third quarter ended Oct 31, 2026 rose 21.4% year on year to RM53.29 million from RM43.88 million, while revenue increased 7.8% to RM505.68 million from RM469.03 million, driven by stronger earnings from its plantation and palm oil milling operations. Profit from plantation operations rose 15% to RM46.26 million on higher fresh fruit bunch production and selling prices. The group declared a special dividend of three sen per share payable on Feb 16, bringing total dividends declared for the financial year to eight sen per share, unchanged from the same period a year earlier (The Edge).",
+          "soWhat": "Estate-level profit rising with production as well as price is the combination that makes the current palm price stickier than a pure price rally would.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831355",
+              "title": "Kim Loong's 3Q net profit rises 21%, declares three sen special dividend",
+              "date": "2026-12-29"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Crescendo's quarter collapses without land sales; MUI Properties starts a factory park",
+      "items": [
+        {
+          "id": "2026-12-30-pd-1",
+          "headline": "Crescendo's third-quarter net profit falls 95.7% to RM3.02 million without the data centre land sales of a year earlier",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "Crescendo Corp Bhd's net profit for the third quarter ended Oct 31, 2026 fell 95.7% year on year to RM3.02 million from RM70.42 million, while revenue slumped 78.8% to RM45.82 million from RM216.5 million, on weaker contributions from property development and construction in the absence of the data centre land sales recorded a year earlier. Despite the decline the group declared a special dividend of two sen per share payable on Feb 16, lower than the six sen declared in the same quarter last year, bringing total dividends for the financial year to four sen. The Star reported that Crescendo's nine-month profit doubled, reflecting the earlier land sales (The Edge; The Star).",
+          "soWhat": "A 95.7% drop in one quarter against a doubled nine-month figure shows how lumpy data centre land sales make this developer's earnings, and why the dividend was cut rather than held.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831347",
+              "title": "Crescendo declares two sen special dividend despite 3Q profit shrinking in absence of major land sales",
+              "date": "2026-12-29"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/30/crescendos-nine-month-profit-doubles",
+              "title": "Crescendo's nine-month profit doubles",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-30-pd-2",
+          "headline": "MUI Properties' 60%-owned unit forms a joint venture to build 142 factories in Negri Sembilan",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-29",
+          "detail": "MUI Properties Bhd's 60%-owned subsidiary West Synergy Sdn Bhd has entered a joint venture agreement with Century Marque Sdn Bhd to develop 142 factories in Negri Sembilan. The project, Ortis Point, will have 136 semi-detached and six detached factories over two phases on six freehold lots, 74 units in Phase 1 and 68 in Phase 2. West Synergy provides the land, which had a net book value of RM23.16 million as at June 30, 2026 and was acquired in 1995 for RM1.49 million, while Century Marque develops. MUI Properties will receive 30% of net development value with a guaranteed combined minimum of RM45 million before approved infrastructure set-offs, against Century Marque's estimate of RM150 million in NDV, with West Synergy's external infrastructure contribution capped at RM7 million (The Star; Bursa filing).",
+          "soWhat": "Contributing land rather than cash caps the downside at RM7 million of infrastructure while locking in RM45 million, which is a low-risk way to monetise a 1995 land bank.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/30/mui-properties-forms-jv-to-construct-142-factories",
+              "title": "MUI Properties forms JV to construct 142 factories",
+              "date": "2026-12-30"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11722218",
+              "title": "MUI PROPERTIES BERHAD - Joint venture for the Ortis Point factory development (6:07pm)",
+              "date": "2026-12-29"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "2 items: Nexgram's clarification and results extension (The Edge + The Star) and the Cybercrimes Act 2026 commencement (Malay Mail/Bernama). Logged: Google's Gemini code theft, China's cyber directives and the Singapore Pools breach (all outside Malaysia).",
+    "propertyDevelopment": "2 items: Crescendo's third-quarter results and special dividend (The Edge + The Star) and MUI Properties' Ortis Point factory JV (The Star + filing). Logged: analyst outlook pieces on construction and property in The Star.",
+    "construction": "2 items: Gamuda's board change (The Edge) and Ekovest's revised DUKE arrangement with the EPF (The Edge). Logged: Lianson Fleet's 15-year TNB coal shipping contract (shipping, outside sector scope) and the Star's construction-sector outlook piece.",
+    "propertyInvestment": "Checked: The Edge listings, The Star business listing and the 312-announcement Bursa list. No verified in-window retail-property news; IGB Commercial REIT's earnings preview is office assets and outside the retail-only scope.",
+    "plantation": "1 item: Kim Loong's third quarter and special dividend (The Edge). Logged: Rimbunan Sawit's proposed disposal (5:48pm filing) and the industry call for written palm oil blending rules (Malay Mail).",
+    "capitalFinancing": "Checked: feeds, Edge listings and the full 29 Dec Bursa list. No verified in-window licensed-moneylending news.",
+    "consumerFinancing": "Checked: feeds, Edge listings and the full 29 Dec Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: Edge listings and the full 29 Dec Bursa list. Southern Cable filed an EPF shareholding change (5:07pm); no sector news.",
+    "buildingMaterialsIbs": "Checked: Edge listings and the full 29 Dec Bursa list. No IBS or wall-panel news; no filings from OKA or Crest Group on 29 Dec.",
+    "hotels": "Checked: feeds, Edge listings and The Star business listing. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 29 Dec edition's verified cutoff (07:26:00 MYT 29 Dec) to the final recheck time recorded in the last check entry. Bursa traded on 29 Dec, so the announcement check covers the full 312-filing list for that day.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (22 nodes, 16 in window, five bodies read); The Star's business listing was read in the browser (38 links) with three bodies opened and the rest triaged by title; the 29 Dec Bursa list was captured through the KLSE Screener mirror (690 rows, 312 dated 29 Dec) and every title scanned; seven news feeds returned items in the window and were triaged in full.",
+    "Correction to the 29 Dec edition, logged in that edition's coverage notes: its Nexgram item originally reported the RM250 million MOU as terminated on the basis of the 28 Dec announcement. Nexgram clarified on 29 Dec that its board had not deliberated or decided on termination, so the 29 Dec item was revised in place and its verdict changed from Negative to Watch.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page, so its cybercrime law copy came through Malay Mail; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser; The Star is marked partial because most listing items were triaged by title only.",
+    "Zetrix watch: no new filing on 29 Dec. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company was named in an item body today, so there is no item-level flag.",
+    "Watchlist filings on 29 Dec, logged: Chin Hin Group buy-back (6:24pm); Kumpulan Kitacon buy-back (5:55pm); Pesona Metro buy-back (5:37pm) and buy-back notice (5:06pm); Southern Cable EPF shareholding change (5:07pm).",
+    "Chin Hin Group Property Berhad filed two non-related-party transaction announcements (6:29pm and 5:55pm). It is a separate listed entity from Chin Hin Group Berhad, the watchlist company, so these are logged as related-entity filings and not as watchlist items.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 16,
+      "used": 5,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings read through the browser (22 nodes, 16 in window); five bodies read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 38,
+      "used": 3,
+      "status": "partial",
+      "note": "business listing read in the browser (38 links); three bodies opened, the rest triaged by title",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 312,
+      "used": 1,
+      "status": "checked",
+      "note": "29 Dec list captured through the KLSE Screener mirror (690 rows, 312 dated 29 Dec); all titles scanned, one filing opened",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 37,
+      "used": 1,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; two bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no body opened",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; politics only",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page; cybercrime law copy came through Malay Mail",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}
