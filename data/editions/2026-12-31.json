@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-31",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2026-12-31T07:20:39+08:00",
+    "2026-12-31T07:20:59+08:00",
+    "2026-12-31T07:21:14+08:00",
+    "2026-12-31T07:21:34+08:00",
+    "2026-12-31T07:21:54+08:00",
+    "2026-12-31T07:22:33+08:00"
+  ],
+  "publishedAt": "2026-12-31T07:45:00+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Singapore's central bank says the Maybank cyberattack came from weaknesses in consumer internet banking authentication that attackers exploited",
+      "soWhat": "Naming authentication, rather than malware or insiders, points the fix at login and transaction verification across the sector, not just at one bank's perimeter.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-31-ai-1"
+      ]
+    },
+    {
+      "headline": "The Finance Minister says the capital market is orderly, incidents were isolated to individual intermediaries and no unauthorised transactions have been reported",
+      "soWhat": "This is the first official statement that separates market infrastructure from bank-side losses, which is what brokers and fund managers needed to hear.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-31-ai-2"
+      ]
+    },
+    {
+      "headline": "China General Nuclear plans to invest more than RM5 billion in Melaka's generation capacity to supply data centres planned in the state",
+      "soWhat": "Power, not land, is the binding constraint on Melaka's data centre ambitions, and an intention of this size from an existing operator is the strongest signal yet that the state can supply it.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2026-12-31-ai-3"
+      ]
+    },
+    {
+      "headline": "Inta Bina won a RM166.37 million contract from Gamuda Land to build 480 terrace houses at Gamuda Cove",
+      "soWhat": "The award takes Inta Bina's FY2026 contract haul to about RM835 million across seven jobs and lifts its unbilled order book to RM1.7 billion, which is unusually strong visibility for a contractor of its size.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2026-12-31-con-1"
+      ]
+    },
+    {
+      "headline": "Teladan Group entered a joint venture for a RM76 million GDV residential project in Bachang, Melaka",
+      "soWhat": "A small Melaka launch is a bet on steady mid-range demand rather than on the data centre spillover that has driven Johor land values.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2026-12-31-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Authorities name the flaw behind the breach and draw a line around the capital market",
+      "items": [
+        {
+          "id": "2026-12-31-ai-1",
+          "headline": "Singapore's central bank attributes the Maybank cyberattack to weaknesses in consumer internet banking authentication",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "A cyberattack on Maybank Singapore that triggered unauthorised money transfers was caused by weaknesses in its consumer internet banking authentication, the Monetary Authority of Singapore said in a joint statement with the Cyber Security Agency of Singapore. The authorities said attackers exploited a weakness in the lender's authentication process to conduct the transactions. The incident led to unauthorised transfers of S$227,000 (about RM726,000), with nearly 1,160 customers affected and 138 of them experiencing unauthorised fund transfers. It occurred in the same week that Singapore public healthcare group NHG Health disclosed a suspected cyberattack involving AI tools (The Edge, citing Reuters).",
+          "soWhat": "Authentication failures are fixable with stronger verification, which is cheaper than a breach of core systems, but it also means every bank running similar login flows is exposed until they are re-checked.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831533",
+              "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-31-ai-2",
+          "headline": "Finance Minister says the capital market is operating normally, with no unauthorised transactions reported from the cyber incidents",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-30",
+          "detail": "Newly appointed Finance Minister Tan Sri Johan Mahmood Merican said the Malaysian capital market continues to operate in an orderly manner with no systemic disruption to trading systems or market infrastructure despite heightened cybersecurity activity, and that incidents reported so far had largely been isolated to individual intermediaries and contained within their own environments. He said there had been no systemic disruption to the capital market's transactional or trading systems and no reports of unauthorised transactions arising from the incidents, and that some affected services had been restored after security assessments. The Securities Commission continues close oversight, focused on containment, recovery and supervisory vigilance. Bank Negara governor Datuk Seri Abdul Rasheed Ghaffour and Nacsa chief executive Ir Dr Megat Zuhairy Megat Tajuddin attended the same briefing (Malay Mail).",
+          "soWhat": "The distinction between bank-side losses and market infrastructure is the one that matters for counterparties, and it is now on the record from the minister rather than inferred.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/30/malaysias-capital-market-weathers-cyber-incidents-no-unauthorised-transactions-reported-says-finance-minister/248986",
+              "title": "Malaysia's capital market weathers cyber incidents, no unauthorised transactions reported, says finance minister",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-31-ai-3",
+          "headline": "China General Nuclear plans more than RM5 billion of investment in Melaka to power data centres planned in the state",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-30",
+          "detail": "China General Nuclear Power Corporation, owner of Masjid Tanah-based Edra Power Holdings, plans to invest more than RM5 billion in Melaka to increase the state's power generation capacity. Chief Minister Datuk Seri Ab Rauf Yusoh said the investment could also meet the energy needs of data centres planned in Melaka, and that it was discussed during a working visit to Shenzhen. He said the collaboration supports the state's new data centre industry policy, to be announced soon, and that Masjid Tanah is positioned to become a high-impact corridor because of the Pengkalan Balak subsea cable hub, which connects to 80 countries and sits about two kilometres from an area with data centre potential, alongside connectivity from Telekom Malaysia (Malay Mail).",
+          "soWhat": "The state is lining up generation before it publishes the data centre policy, which is the reverse of the sequence in Johor and the reason Melaka's offer may be more credible on power.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/30/chinese-energy-giant-cgn-eyes-over-rm5b-investment-to-power-melakas-data-centre-ambitions/248992",
+              "title": "Chinese energy giant CGN eyes over RM5b investment to power Melaka's data centre ambitions",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2026-12-31-ai-4",
+          "headline": "Banks say transfers above RM10,000 can be split into several payments within the daily limit",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-30",
+          "detail": "The Association of Banks in Malaysia, the Association of Islamic Banking and Financial Institutions Malaysia and the Association of Development Finance Institutions of Malaysia said larger sums may be sent through multiple transactions of up to RM10,000 each, within the customer's daily limit, following the temporary cap on DuitNow and instant transfers introduced during the cyber alert (Malay Mail).",
+          "soWhat": "A workaround that requires customers to repeat transfers is a stopgap, and it tells businesses to expect the cap to persist into the new year rather than lift on Jan 1.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/30/need-to-send-more-than-rm10000-via-duitnow-you-can-split-it-into-several-transfers-say-banks/248899",
+              "title": "Need to send more than RM10,000 via DuitNow? You can split it into several transfers, say banks",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Inta Bina adds a Gamuda Cove housing job",
+      "items": [
+        {
+          "id": "2026-12-31-con-1",
+          "headline": "Inta Bina wins a RM166.37 million Gamuda Land contract to build 480 terrace houses at Gamuda Cove",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-30",
+          "detail": "Inta Bina Group Bhd has secured a RM166.37 million contract from Gamuda Land (T12) Sdn Bhd to build 480 double-storey terrace houses at Gamuda Cove in Kuala Langat, Selangor. The company said the award is the latest in a series of contracts from Gamuda Land over the past 26 years, and that with it Inta Bina has secured seven contracts worth approximately RM835 million in the financial year ending Dec 31, 2026, of which the Gamuda Cove project accounts for about one-fifth. Its unbilled order book stands at RM1.7 billion including work secured in earlier financial years. Managing director Paul Lim said the group will coordinate resources across both sections to keep the project on schedule (The Star; Bursa filing).",
+          "soWhat": "A repeat client awarding about a fifth of the year's contract haul is the clearest evidence that the group's order book is relationship-driven and repeatable rather than a one-off tender win.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/31/inta-bina-wins-housing-job-from-gamuda-land",
+              "title": "Inta Bina wins housing job from Gamuda Land",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11722701",
+              "title": "INTA BINA GROUP BERHAD - Letter of award from Gamuda Land (T12) Sdn Bhd (6:51pm)",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": [
+            "intabina"
+          ]
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "A small Melaka launch via joint venture",
+      "items": [
+        {
+          "id": "2026-12-31-pd-1",
+          "headline": "Teladan Group enters a joint venture for a RM76 million GDV apartment project in Bachang, Melaka",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-30",
+          "detail": "Teladan Group Bhd has entered a joint venture with Fullrise Resources Sdn Bhd to undertake a proposed residential development in Bachang, Melaka, with an estimated gross development value of RM76 million. The joint venture, entered into by its wholly-owned Teladan Setia Sdn Bhd, grants the company the exclusive right to develop two parcels of leasehold land measuring about 12,988 square metres. The project will comprise a 13-storey apartment block with 183 residential units, a five-storey car park, a swimming pool and supporting infrastructure, positioned as a mid-range development in the established Melaka Tengah district (The Star; Bursa filing).",
+          "soWhat": "At RM76 million GDV the project is small for the group, so the signal is pipeline continuity in its home state rather than a step change in scale.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/31/teladan-group-plans-rm76mil-deal-in-melaka",
+              "title": "Teladan Group plans RM76mil deal in Melaka",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.klsescreener.com/v2/announcements/view/11722467",
+              "title": "TELADAN GROUP BERHAD - Joint venture with Fullrise Resources for a Melaka development (5:26pm)",
+              "date": "2026-12-30"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "No verified in-window plantation news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: the MAS/CSA finding on Maybank Singapore's authentication (The Edge/Reuters), the Finance Minister's capital-market statement (Malay Mail), CGN's RM5b Melaka generation plan (Malay Mail) and the banks' guidance on splitting DuitNow transfers (Malay Mail). Logged: explainers on the Cybercrimes Act, Matta's warning on fraudulent travel tickets, a consumer-group call for a cyber volunteer corps, and a context piece on banks tightening defences.",
+    "propertyDevelopment": "1 item: Teladan Group's RM76m Melaka joint venture (The Star + filing). Logged: a Sabah housing-affordability feature and an analyst note projecting Avaland's fourth-quarter profit.",
+    "construction": "1 item: Inta Bina's RM166.37m Gamuda Land award (The Star + filing). Logged: BDB Infra's quarry operations update and the Star's construction-sector outlook piece.",
+    "propertyInvestment": "Checked: The Edge listings, The Star business listing and the 366-announcement Bursa list. No verified in-window retail-property news.",
+    "plantation": "Checked: feeds, Edge listings and the full 30 Dec Bursa list. No verified in-window plantation news; the palm oil market closed the year without a fresh corporate development.",
+    "capitalFinancing": "Checked: feeds, Edge listings and the full 30 Dec Bursa list. Carro's RM5b ABS programme is an auto-marketplace financing vehicle, not licensed moneylending, so it is outside scope.",
+    "consumerFinancing": "Checked: feeds, Edge listings and the full 30 Dec Bursa list. No verified in-window civil-servant financing news.",
+    "cablesManufacturing": "Checked: Edge listings and the full 30 Dec Bursa list. No cable-manufacturer news.",
+    "buildingMaterialsIbs": "Checked: Edge listings and the full 30 Dec Bursa list. No IBS or wall-panel news and no filings from OKA or Crest Group.",
+    "hotels": "Checked: feeds, Edge listings and The Star business listing. No verified in-window hotel news."
+  },
+  "generalCoverage": [
+    "Edition window: from the 30 Dec edition's verified cutoff (07:28:09 MYT 30 Dec) to the final recheck time recorded in the last check entry. Bursa traded on 30 Dec, so the announcement check covers the full 366-filing list for that day.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia category listings (34 nodes, 21 in window, one body read); The Star's business listing was read in the browser (33 links) with two bodies opened and the rest triaged by title; the 30 Dec Bursa list was captured through the KLSE Screener mirror (690 rows, 366 dated 30 Dec) and every title scanned; seven news feeds returned items in the window and were triaged in full.",
+    "Access gaps this run: Berita Harian, NST/Business Times, TNGlobal and The Malaysian Reserve all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page, so its copy came through Malay Mail; KiniBiz's feed carried nothing in the window; EdgeProp was not swept in the browser; The Star is marked partial. KLSE Screener's individual filing pages began serving a system-maintenance notice during the run, so filing text was read where it rendered and the list itself came from the capture.",
+    "Zetrix watch: no new filing on 30 Dec. The court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m in unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "One item-level watchlist flag: Inta Bina Group Berhad (intabina) - the RM166.37m Gamuda Land contract for Gamuda Cove (con-1).",
+    "Other filings on 30 Dec from watchlist names: none beyond Inta Bina's own award; no filings from OKA, Master Tec, Crest Builder, Tuju Setia, GDB, TCS, Nestcon or Kumpulan Kitacon appeared in the scanned list.",
+    "Zetrix AI (context, not watchlist): ruling on 4 Jan 2027."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 21,
+      "used": 1,
+      "status": "checked",
+      "note": "corporate and Malaysia category listings read through the browser (34 nodes, 21 in window); one body read",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 33,
+      "used": 2,
+      "status": "partial",
+      "note": "business listing read in the browser (33 links); two bodies opened, the rest triaged by title",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 366,
+      "used": 2,
+      "status": "checked",
+      "note": "30 Dec list captured through the KLSE Screener mirror (690 rows, 366 dated 30 Dec); all titles scanned, two filings opened",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 57,
+      "used": 3,
+      "status": "checked",
+      "note": "money and malaysia feeds triaged; three bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no body opened",
+      "publishers": []
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; no in-window sector developments",
+      "publishers": []
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "feed triaged; politics only",
+      "publishers": []
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "feed returned a small page; copy came through Malay Mail",
+      "publishers": []
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned 10 items, none in window",
+      "publishers": []
+    },
+    {
+      "source": "EdgeProp",
+      "scanned": 0,
+      "used": 0,
+      "status": "partial",
+      "note": "not swept in the browser this run",
+      "publishers": []
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; unchecked today",
+      "publishers": []
+    }
+  ]
+}
