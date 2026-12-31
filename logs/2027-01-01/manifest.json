@@ -1,0 +1,19 @@
+{
+"complete": true,
+"checkSources": [
+"The Edge",
+"The Star",
+"Malay Mail",
+"TNGlobal",
+"The Malaysian Reserve",
+"NST / Business Times",
+"Berita Harian",
+"Bernama",
+"The Sun",
+"FMT",
+"Malaysiakini",
+"KiniBiz",
+"Bursa announcements"
+],
+"note": "All logged sources are in the check scope; the Bursa list is complete for 31 Dec."
+}

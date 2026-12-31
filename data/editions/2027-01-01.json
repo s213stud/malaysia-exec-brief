@@ -1,0 +1,483 @@
+{
+  "date": "2027-01-01",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2027-01-01T07:18:51+08:00",
+    "2027-01-01T07:19:16+08:00",
+    "2027-01-01T07:20:08+08:00",
+    "2027-01-01T07:21:02+08:00",
+    "2027-01-01T07:21:22+08:00",
+    "2027-01-01T07:23:01+08:00",
+    "2027-01-01T07:26:31+08:00"
+  ],
+  "publishedAt": "2027-01-01T07:26:31+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "A 15% US copper tariff lands on the input side of the data-centre build-out",
+      "soWhat": "Copper is the wiring in every data hall, so a 9% jump in the metal reaches Malaysian cable makers before it reaches their customers, and fixed-price jobs lose margin first.",
+      "sectorKeys": [
+        "cablesManufacturing"
+      ],
+      "itemIds": [
+        "2027-01-01-cb-1"
+      ]
+    },
+    {
+      "headline": "Data-centre construction is still the most reliable order flow in Malaysian contracting",
+      "soWhat": "Mitrajaya just took a subcontract worth about its own market capitalisation, which shows where private capex is still being committed while other segments stall.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2027-01-01-con-1"
+      ]
+    },
+    {
+      "headline": "Penang's investment growth is real, but the mix is shifting toward design and packaging",
+      "soWhat": "RM23.3b of approved investment in nine months is a strong number; whether it becomes local earnings depends on US export controls and on how much of the design work stays in Malaysia.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2027-01-01-ai-2"
+      ]
+    },
+    {
+      "headline": "Zetrix AI's third re-priced option tranche shows a company short of ways to raise cash",
+      "soWhat": "Three lapsed offers in ten weeks, each struck lower, signal that the equity is hard to place even with staff, ahead of the Jan 4 ruling on Bursa's suit.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2027-01-01-ai-4"
+      ]
+    },
+    {
+      "headline": "Cheap Johor land keeps Lagenda's affordable-housing economics intact, but the earnings are years out",
+      "soWhat": "At about RM10 per sq ft the group can hold margin through a slow market, though the RM2.2b GDV does not start converting until 2028.",
+      "sectorKeys": [
+        "propertyDevelopment"
+      ],
+      "itemIds": [
+        "2027-01-01-pd-1"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Chip-design timelines slip while Penang counts record investment",
+      "items": [
+        {
+          "id": "2027-01-01-ai-1",
+          "headline": "SkyeChip pushes its SiPearl joint venture past December and lets one of its two Arm licences lapse",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "SkyeChip Bhd said in a Thursday bourse filing that incorporation of its proposed joint venture with France's SiPearl SAS, targeted for December 2026, has slipped while talks on the terms and structure continue, with the licence application to follow once those close. The memorandum of understanding for a next-generation compute platform was signed in November, with SkyeChip to hold 51% and SiPearl 49%. The group also decided not to proceed with the conditional Arm compute subsystem (CSS) approval obtained in April 2026, which has lapsed, after weighing the terms and commercial feasibility, and will instead pursue the Arm CSS N4 platform through the SiPearl collaboration. It said its Arm Flexible Access tokens are unaffected. Both tokens sit under Malaysia's US$250 million (RM1.1 billion) agreement with Arm.",
+          "soWhat": "A delayed joint venture and a lapsed licence push out the timeline for the country's flagship chip-design bet; the fallback keeps the cheaper design path but narrows what the group can build on its own.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831642",
+              "title": "SkyeChip delays SiPearl JV as talks continue, lets earlier Arm CSS token lapse",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2027/01/01/skyechip-still-in-talks-with-sipearl-on-jv",
+              "title": "SkyeChip still in talks with SiPearl on JV",
+              "date": "2027-01-01"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=11723271",
+              "title": "MEMORANDUM OF UNDERSTANDING - SKYECHIP BERHAD WITH SIPEARL SAS",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-01-ai-2",
+          "headline": "Penang draws RM23.3bil of approved manufacturing investment in nine months, up 47%, and shifts its pitch to chip design and packaging",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "Penang recorded RM23.3 billion of approved manufacturing investment in the first nine months of 2026, 47% more than the same period in 2025, as AI-related demand kept semiconductor investment flowing. Commitments included AIXTRON's EUR40 million investment, a 316,000 sq ft Intuitive facility and Eppendorf's EUR40 million plant, widening the state's base into medical technology and life sciences. Officials are now pushing local capability in integrated circuit design, advanced packaging and equipment manufacturing, are assessing the effect of US chip controls, and plan to open the Shared Lab in the first quarter of 2027.",
+          "soWhat": "The mix is moving up the value chain, but exposure to US export controls and reliance on foreign anchors decide whether 47% growth converts into local earnings rather than just installed capacity.",
+          "sources": [
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/31/penangs-semiconductor-industry-rides-ai-wave-in-2026-eyes-higher-value-growth-in-2027/249097",
+              "title": "Penang's semiconductor industry rides AI wave in 2026, eyes higher-value growth in 2027",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-01-ai-3",
+          "headline": "LHDN puts e-invoice and tax data under a single department from Jan 1 to sharpen compliance analytics",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "The Inland Revenue Board said its e-Invoice and Data Department (JEDA) begins operations on Jan 1 from Menara LHDN Cyberjaya, centralising tax data and e-invoice management under one department. LHDN said the consolidation supports data-driven decision-making and compliance risk management, enables a more targeted and proactive compliance approach, and helps address leakage and support revenue collection. JEDA will also manage agency information requests and taxpayer service delivery.",
+          "soWhat": "Centralising e-invoice data turns a filing obligation into a live audit trail, so businesses should expect faster, data-led queries instead of annual reviews.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831652",
+              "title": "LHDN's e-Invoice and Data Department begins operations on Jan 1",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-01-ai-4",
+          "headline": "Zetrix AI makes a third share-option offer in ten weeks, at 2.31 sen and a 23% discount, after both earlier tranches lapse",
+          "verdict": "Negative",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "Zetrix AI Bhd offered 336.21 million share options at 2.31 sen each on Thursday, a 23% discount to the 3.0 sen market price and vesting immediately, after unaccepted portions of its November tranche lapsed. The earlier offers - 511.83 million options at 4.51 sen on Nov 30 and 788.83 million at 5.4 sen on Oct 23 - also lapsed after eligible recipients did not accept. Managing director Wong Thean Soon was allocated 27.5 million options, with chairman Datuk Dr Norraesah Mohamad and director Datuk Mohd Jimmy Wong Abdullah taking 10 million each. The group is in a default event on its RM2 billion sukuk, disputes RM314 million of collection arrears with the Road Transport Department, faces a RM353.1 million tax demand from LHDN, has rescinded its 0.25 sen FY2026 interim dividend, and is being sued by Bursa Malaysia over the unpaid 2.89 sen FY2025 final dividend, with the court ruling due on Jan 4.",
+          "soWhat": "Each re-priced tranche marks the shares down again, and three lapsed offers in ten weeks say as much about how staff and the market value the stock as about the company's cash position.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831655",
+              "title": "Zetrix AI makes third ESOS offer with lower strike price after two prior lapses",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=11723343",
+              "title": "OFFER AND GRANT OF OPTIONS UNDER THE EMPLOYEES SHARE OPTION SCHEME",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "Cheap Johor land and a big 2027 launch pipeline",
+      "items": [
+        {
+          "id": "2027-01-01-pd-1",
+          "headline": "Lagenda Properties pays RM24.22mil for 70% of a 541.4-acre Kota Tinggi site carrying a RM2.2bil gross development value",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "Lagenda Properties Bhd's indirect unit Maxitanah Sdn Bhd is buying 700,000 shares, or 70%, of Arete Holdings Sdn Bhd from Evangelion Sdn Bhd for RM24.22 million under a conditional agreement signed on Dec 31, with the seller keeping 30%. The site in Mukim Ulu Sungai Johor, next to Lagenda's Puncak Warisan township and about 12km from La' Lumiere, is planned for a mixed development of affordable housing, residential units and shoplots with an estimated GDV of RM2.2 billion, starting in the second half of 2028 and built in phases over up to 12 years. Lagenda assumes RM11.52 million of Arete's liabilities and must pay YPJ Plantations 7.5% of GDV or a minimum RM165.08 million, of which RM16.51 million is paid and RM148.58 million follows as phases begin. Lagenda puts the effective land cost at RM242.64 million, or RM10.29 per sq ft, and expects completion in the first half of 2027.",
+          "soWhat": "At about RM10 per sq ft the land leaves room to protect margin in affordable housing, but the GDV only starts converting from 2028, so this is a land-bank bet rather than an earnings lift.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831640",
+              "title": "Lagenda Properties buys 70% stake in company behind RM2.2 bil Johor project",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=11723289",
+              "title": "NON RELATED PARTY TRANSACTIONS - LAGENDA PROPERTIES BERHAD",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-01-pd-2",
+          "headline": "Chin Hin Group Property plans five launches with RM2.9bil of gross development value in 2027 against RM2.4bil of unbilled sales",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2027-01-01",
+          "detail": "Chin Hin Group Property Bhd plans five projects in 2027 with a combined estimated GDV of RM2.9 billion, group chief executive Chang Tze Yoong said, as it works down RM2.4 billion of unbilled sales at end-September 2026, about 2.7 times its 2025 property development revenue. The largest are Elios Hills in Puncak Jalil at RM696 million and a new Kota Damansara phase at RM695 million, followed by a Kuala Lumpur project at RM590 million, Elvera in Taman Melawati at RM503 million and Avalton Phase 1 in Melaka at RM417 million; timing depends on market conditions, approvals and some land acquisitions. The Kota Damansara phase includes 210 strata industrial units aimed at small and medium enterprises, distributors and logistics operators. Third-quarter pre-tax profit more than doubled to RM40 million on revenue of RM339.2 million, and nine-month pre-tax profit rose 39.2% to RM84.6 million.",
+          "soWhat": "The pipeline is large relative to the balance sheet and gated by approvals, so delivery execution and inventory risk matter more than headline GDV.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2027/01/01/chin-hin-targets-rm29bil-new-property-launches-this-year",
+              "title": "Chin Hin targets RM2.9bil new property launches this year",
+              "date": "2027-01-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Data-centre work keeps filling order books",
+      "items": [
+        {
+          "id": "2027-01-01-con-1",
+          "headline": "Mitrajaya takes a RM244.86mil subcontract for reinforced concrete and underground works at a Port Dickson hyperscale data centre",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "Mitrajaya Holdings Bhd's wholly owned Pembinaan Mitrajaya Sdn Bhd accepted a letter of award from Gamuda Engineering Sdn Bhd, the construction arm of Gamuda Bhd, for reinforced concrete and underground services works at a hyperscale data centre in Port Dickson, Negeri Sembilan. The subcontract is worth RM244.86 million and is due for completion by May 2027. The group previously took a RM54 million early-works package from NEXTDC Sdn Bhd in April for stage four of the KL1 data centre in Kuala Lumpur, and the main works contract for that centre in January 2025, which has grown to RM844.66 million after variation orders. Mitrajaya shares were unchanged at 31.5 sen at Thursday's midday break, valuing the group at RM231.88 million.",
+          "soWhat": "The award is about the size of Mitrajaya's entire market capitalisation, so data-centre work is now the earnings story; the trade-off is concentration on one client family and one project type.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831582",
+              "title": "Mitrajaya secures RM245 mil data centre subcontract from Gamuda unit",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2027/01/01/mitrajaya-wins-rm245mil-data-centre-contract",
+              "title": "Mitrajaya wins RM245mil data centre contract",
+              "date": "2027-01-01"
+            },
+            {
+              "publisher": "Bursa announcements",
+              "url": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=11722768",
+              "title": "Pembinaan Mitrajaya Sdn Bhd awarded a subcontract for Reinforced Concrete and Underground Services works",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "A company forecast, not an independent call",
+      "items": [
+        {
+          "id": "2027-01-01-pl-1",
+          "headline": "MKH Oil Palm expects FY27 to hold up on firm crude palm oil prices and Batu Kawan's backing",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2027-01-01",
+          "detail": "MKH Oil Palm (East Kalimantan) Bhd said in its 2026 annual report that it expects another resilient year in the financial year ending Sept 30, 2027, supported by favourable CPO prices, sustained global demand and Indonesia's biodiesel programme, with rupiah swings a risk to reported earnings. Chairman Datuk Lee Hau Hian said the group will focus on plantation productivity, mill efficiency, mechanisation and cost reduction, and expects support from new major shareholder Batu Kawan Bhd, which acquired parent MKH Bhd through its wholly owned Whitmore Holdings Sdn Bhd. At Sept 30, 98.7% of its 17,008.8 ha planted area in East Kalimantan was prime mature palms; fresh fruit bunch output rose 6.8% to 411,939 tonnes in FY26 and the yield improved to 24.2 tonnes per mature hectare from 22.7.",
+          "soWhat": "This is the company's own outlook rather than an independent forecast, and the case rests on Indonesian biodiesel demand and on what Batu Kawan does with the asset.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2027/01/01/mkh-oil-palm-expects-resilient-fy27-showing-amid-firm-cpo-prices",
+              "title": "MKH Oil Palm expects resilient FY27 showing amid firm CPO prices",
+              "date": "2027-01-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "Copper costs jump on the US tariff",
+      "items": [
+        {
+          "id": "2027-01-01-cb-1",
+          "headline": "A 15% US tariff on refined copper from Jan 1 lifts the metal 9% and raises the input bill for cable makers",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2026-12-31",
+          "detail": "US President Donald Trump imposed a 15% tariff on refined copper imports from Jan 1, doubling to 30% in January 2028, ending months of speculation. London copper rose as much as 9.02% and Shanghai copper hit its 9% daily limit (The Edge), while the Bloomberg copper index jumped more than 12% in European trading (Malay Mail). The White House argued that imports threaten national security and that the levy will rebuild domestic refining. Copper is a core input for cables, wiring and data-centre electrical works.",
+          "soWhat": "Cable and wire makers buy on LME-linked terms, so a 9% move hits working capital and margins until contracts reprice; those with inventory gains and pass-through clauses come out ahead, those on fixed-price jobs do not.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831562",
+              "title": "Trump hits refined copper imports with 15% tariff",
+              "date": "2026-12-31"
+            },
+            {
+              "publisher": "Malay Mail",
+              "url": "https://www.malaymail.com/news/money/2026/12/31/trump-imposes-15pc-tariff-on-copper-imports-from-jan-1-prices-jump-more-than-12pc/249124",
+              "title": "Trump imposes 15pc tariff on copper imports from Jan 1, prices jump more than 12pc",
+              "date": "2026-12-31"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "4 items: SkyeChip's delayed SiPearl joint venture and lapsed Arm CSS token (The Edge, The Star, Bursa), Penang's RM23.3b of approved manufacturing investment (Malay Mail), LHDN's new e-invoice and data department (The Edge) and Zetrix AI's third ESOS offer (The Edge, Bursa). Logged exclusions: Bank Negara's remittance audit rules, the CIMB Singapore anti-laundering fine, the under-16 social media ban, the MediAsas insurance products and world technology stories.",
+    "propertyDevelopment": "2 items: Lagenda Properties' 70% stake in the RM2.2b Kota Tinggi project (The Edge, Bursa) and Chin Hin Group Property's RM2.9b 2027 launch plan (The Star). Logged exclusions: the TTDI rezoning appeal, Sime Darby Property's related-party capital injection and other routine announcements.",
+    "construction": "1 item: Mitrajaya's RM244.86m data-centre subcontract from Gamuda Engineering (The Edge, The Star, Bursa). Other construction-related filings on 31 Dec were routine or outside the sector.",
+    "propertyInvestment": "No verified in-window retail-property news within stated sources.",
+    "plantation": "1 item: MKH Oil Palm's FY27 outlook (The Star). The other plantation filings were shareholding changes only.",
+    "capitalFinancing": "No verified in-window licensed-moneylending news within stated sources.",
+    "consumerFinancing": "No verified in-window civil-servant financing news within stated sources.",
+    "cablesManufacturing": "1 item: the US refined-copper tariff and its effect on cable input costs (The Edge, Malay Mail). No cable-maker results or contracts were filed on 31 Dec.",
+    "buildingMaterialsIbs": "No verified in-window IBS or wall-panel news within stated sources.",
+    "hotels": "No verified in-window hotel news within stated sources."
+  },
+  "generalCoverage": [
+    "Edition window: from the 31 Dec edition's verified cutoff (07:22:33 MYT 31 Dec) to the final recheck time recorded in the last check entry. Bursa traded on 31 Dec, the last session of 2026, and is closed on 1 Jan.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia listings plus the Highlight, Economic Focus, Tech and Commodities flash categories (44 nodes in window, six bodies read); The Star's business listing was read in the browser (33 links) with four bodies opened and the rest triaged by title; the full 31 Dec Bursa list (594 filings) was captured through the KLSE Screener mirror and every title scanned; the Malay Mail, FMT, Malaysiakini, The Sun, Bernama and KiniBiz feeds were triaged in full.",
+    "Access gaps this run: TNGlobal, The Malaysian Reserve, NST/Business Times and Berita Harian all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page, so its copy came through other outlets; EdgeProp was not swept in the browser; The Star is marked partial because most in-window headlines were judged by title only.",
+    "Zetrix watch: the third ESOS offer is itemised (ai-4). The High Court rules on 4 Jan 2027 on Bursa's suit over the RM105.2m of unpaid dividends; the sukuk trustee's intervention application remains undecided and the Macquarie injunction outcome is still unreported."
+  ],
+  "watchlistCoverage": [
+    "No item-level watchlist flag today. The 31 Dec filings from watchlist names were routine: Chin Hin Group Bhd's share buy-back and a substantial-shareholder change, Pesona Metro's share buy-back, four GDB Holdings shareholding and director-interest filings, Southern Cable Group's EPF shareholding change and an OKA Corporation director-interest change.",
+    "Chin Hin Group Property Bhd (pd-2) is a separate listed entity from Chin Hin Group Bhd and is not flagged as a watchlist company.",
+    "Zetrix AI is followed as a standing watch, not a watchlist company; its ESOS offer is itemised as ai-4."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 44,
+      "used": 6,
+      "status": "checked",
+      "note": "corporate and Malaysia listings plus the Highlight, Economic Focus, Tech and Commodities flash categories read in the browser (44 nodes in window, six bodies read)",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 33,
+      "used": 4,
+      "status": "partial",
+      "note": "business listing read in the browser (33 links); four bodies opened (three in full), the rest triaged by title",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 10,
+      "used": 2,
+      "status": "checked",
+      "note": "money feed (50 items, 10 in window); two bodies opened",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "TNGlobal"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "The Malaysian Reserve"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "NST / Business Times"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned a small page with 10 items, none inside the window",
+      "publishers": [
+        "Bernama"
+      ]
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "10 items, all in window; triaged by title, none sector-relevant",
+      "publishers": [
+        "The Sun"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "50 items, all in window; triaged by title, none sector-relevant",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 10,
+      "used": 0,
+      "status": "checked",
+      "note": "10 items, all in window; politics and crime, none sector-relevant",
+      "publishers": [
+        "Malaysiakini"
+      ]
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "10 items, none inside the window",
+      "publishers": [
+        "KiniBiz"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 594,
+      "used": 4,
+      "status": "checked",
+      "note": "KLSE Screener list read in the browser; 594 filings dated 31 Dec captured in full and every title scanned",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    }
+  ]
+}

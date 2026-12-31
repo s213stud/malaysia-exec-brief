@@ -1,0 +1,54 @@
+{
+"The Edge": {
+"status": "checked",
+"note": "corporate and Malaysia listings plus the Highlight, Economic Focus, Tech and Commodities flash categories read in the browser (44 nodes in window, six bodies read)"
+},
+"The Star": {
+"status": "partial",
+"note": "business listing read in the browser (33 links); four bodies opened (three in full), the rest triaged by title"
+},
+"Malay Mail": {
+"status": "checked",
+"note": "money feed (50 items, 10 in window); two bodies opened"
+},
+"TNGlobal": {
+"status": "blocked",
+"note": "feed returned HTTP 403; not retried, so unchecked today"
+},
+"The Malaysian Reserve": {
+"status": "blocked",
+"note": "feed returned HTTP 403; not retried, so unchecked today"
+},
+"NST / Business Times": {
+"status": "blocked",
+"note": "feed returned HTTP 403; not retried, so unchecked today"
+},
+"Berita Harian": {
+"status": "blocked",
+"note": "feed returned HTTP 403; not retried, so unchecked today"
+},
+"Bernama": {
+"status": "checked",
+"note": "feed returned a small page with 10 items, none inside the window"
+},
+"The Sun": {
+"status": "checked",
+"note": "10 items, all in window; triaged by title, none sector-relevant"
+},
+"FMT": {
+"status": "checked",
+"note": "50 items, all in window; triaged by title, none sector-relevant"
+},
+"Malaysiakini": {
+"status": "checked",
+"note": "10 items, all in window; politics and crime, none sector-relevant"
+},
+"KiniBiz": {
+"status": "checked",
+"note": "10 items, none inside the window"
+},
+"Bursa announcements": {
+"status": "checked",
+"note": "KLSE Screener list read in the browser; 594 filings dated 31 Dec captured in full and every title scanned"
+}
+}
