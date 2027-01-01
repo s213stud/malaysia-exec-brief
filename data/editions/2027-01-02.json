@@ -1,0 +1,373 @@
+{
+  "date": "2027-01-02",
+  "status": "published",
+  "demo": false,
+  "checkedAt": [
+    "2027-01-02T07:17:50+08:00",
+    "2027-01-02T07:18:00+08:00",
+    "2027-01-02T07:18:32+08:00",
+    "2027-01-02T07:18:47+08:00",
+    "2027-01-02T07:19:00+08:00",
+    "2027-01-02T07:20:05+08:00"
+  ],
+  "publishedAt": "2027-01-02T07:20:05+08:00",
+  "keyTakeaways": [
+    {
+      "headline": "Government contract awards become public information in 2027",
+      "soWhat": "Disclosure of winners and contract values, plus a formal challenge route for losing bidders, exposes pricing patterns and makes tender discipline a board-level issue for contractors.",
+      "sectorKeys": [
+        "construction"
+      ],
+      "itemIds": [
+        "2027-01-02-con-1"
+      ]
+    },
+    {
+      "headline": "A 17.6% minimum wage rise splits the cost by company size",
+      "soWhat": "Plantations and hotels above the RM50 million sales line carry the full increase while smaller rivals are exempt, so labour cost per hectare or per room stops being comparable across the sector.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2027-01-02-pl-1"
+      ]
+    },
+    {
+      "headline": "Data centres and heavy industry now sit in the top electricity fuel-adjustment tier",
+      "soWhat": "At 13.44 sen/kWh for ultra-high-voltage users, power supply terms matter as much as land and connectivity when siting new capacity.",
+      "sectorKeys": [
+        "aiTelcoIct"
+      ],
+      "itemIds": [
+        "2027-01-02-ai-1"
+      ]
+    },
+    {
+      "headline": "Rubber at a 14-year high gives Malaysian producers an unexpected margin window",
+      "soWhat": "SMR 20 at RM10.98 a kilogramme is a supply-driven rally, so the question is how much of it survives Europe's deforestation compliance checks.",
+      "sectorKeys": [
+        "plantation"
+      ],
+      "itemIds": [
+        "2027-01-02-pl-2"
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sectorKey": "aiTelcoIct",
+      "theme": "Power tariffs and incentives decide where AI money lands",
+      "items": [
+        {
+          "id": "2027-01-02-ai-1",
+          "headline": "Ultra-high-voltage users face a 13.44 sen/kWh fuel adjustment in January under the new four-tier AFA schedule",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2027-01-01",
+          "detail": "The Energy Commission published the January 2027 rates for Peninsular Malaysia's segment-based automatic fuel adjustment mechanism, with non-domestic fuel adjustments running as high as 13.44 sen/kWh for ultra-high-voltage users. The framework, which runs from Jan 1 to Dec 31, replaces the previous uniform average AFA with four differentiated tiers, as announced by the Ministry of Energy Transition and Water Transformation on Dec 24. For January the rates are 3.24 sen/kWh for Tier 1 domestic customers, 6.60 sen/kWh for Tier 2 low-voltage non-domestic users, 8.29 sen/kWh for Tier 3 medium- and high-voltage accounts and 13.44 sen/kWh for Tier 4 ultra-high-voltage users. A footnote says the government will announce how the domestic rate applies, and a temporary 800kWh bill protection threshold for domestic customers expired on Dec 31.",
+          "soWhat": "Large industrial users, including data centres and plants on ultra-high-voltage supply, now sit in the highest fuel-adjustment tier, which turns power sourcing and siting into a bigger line in operating cost than a uniform tariff did.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831686",
+              "title": "EC unveils January 2027 electricity fuel adjustment rates, household billing pending",
+              "date": "2027-01-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-02-ai-2",
+          "headline": "An AI investor tells Malaysia to cut bureaucracy and speed up incentives if it wants to keep the value its data-centre build-out creates",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2027-01-02",
+          "detail": "Jason Sosa, founder of AI research and technology company Sosa Research, said Malaysia must lower bureaucratic barriers and build a more conducive business environment to attract AI entrepreneurs and keep the value the technology generates, moving the country beyond an infrastructure hub. Speaking at the MDX Forum 2026 and in an interview with SunBiz, he said founders need easier access to incentives and funding, and cited Singapore's Infocomm Development Authority, which in 2010 offered to cover half his engineers' salaries for two years, provide S$250,000 and help him relocate after he finished the Techstars accelerator. He warned that Malaysia could lose companies and talent to markets with more attractive grants and support.",
+          "soWhat": "The argument is about converting data-centre investment into a domestic AI software layer, and the lever he names is speed and incentives rather than more infrastructure.",
+          "sources": [
+            {
+              "publisher": "The Sun",
+              "url": "https://thesun.my/business/expert-urges-malaysia-to-reduce-bureaucracy-create-more-conducive-business-environment-to-attract-ai-entrepreneurs/",
+              "title": "Expert urges Malaysia to reduce bureaucracy, create more conducive business environment to attract AI entrepreneurs",
+              "date": "2027-01-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyDevelopment",
+      "theme": "No verified in-window property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "construction",
+      "theme": "Procurement goes under the spotlight",
+      "items": [
+        {
+          "id": "2027-01-02-con-1",
+          "headline": "The Government Procurement Act 2026 brings public disclosure of contract winners and values, plus a challenge route for losing bidders",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2027-01-01",
+          "detail": "The Government Procurement Act 2026 comes into force in 2027 and will require public disclosure of project details, including the names of successful contractors and the value of contracts awarded. The law also lets aggrieved bidders challenge procurement decisions above prescribed thresholds. The Edge, reviewing the changes awaiting Corporate Malaysia, notes the disclosure will show how public contracts are distributed and whether certain suppliers consistently dominate government procurement, with construction, information technology and healthcare among the industries most reliant on government spending.",
+          "soWhat": "Public contract values and a formal challenge route raise the cost of getting a bid wrong and make pricing patterns visible to competitors, so tender strategy becomes a governance matter rather than a relationships one.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831663",
+              "title": "New rules, new hurdles: What awaits Corporate Malaysia in 2027",
+              "date": "2027-01-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "propertyInvestment",
+      "theme": "No verified in-window retail-property news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "plantation",
+      "theme": "Labour costs, rubber prices and an Indonesian export gate",
+      "items": [
+        {
+          "id": "2027-01-02-pl-1",
+          "headline": "The minimum wage rises 17.6% to RM2,000 in June, with MSMEs exempt for now and a RM2,500 graduate floor being drafted",
+          "verdict": "Mixed",
+          "freshness": "current",
+          "publishedDate": "2027-01-01",
+          "detail": "Malaysia's monthly minimum wage will rise 17.6% to RM2,000 in June 2027 from RM1,700, a change expected to benefit more than four million workers, but micro, small and medium enterprises with annual sales below RM50 million are exempted for the time being. The Edge reports the exemption could create a two-tier labour market in which similar jobs carry different minimums depending on employer size, and that labour-intensive industries including manufacturing, plantations, retail, hospitality and security services will feel pressure to preserve pay differentials above the floor. The government is also preparing voluntary guidelines for a minimum starting basic salary of RM2,500 for graduates and semi-skilled workers to coincide with the June change. Offsetting some of the cost, about 300,000 MSMEs get a one-percentage-point corporate tax cut from the 2027 year of assessment, worth RM6,000 a year to an eligible business with chargeable income of RM600,000.",
+          "soWhat": "Planters and hoteliers on the wrong side of the RM50 million sales line absorb the full 17.6% while smaller competitors do not, which distorts labour cost within the same sector.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831663",
+              "title": "New rules, new hurdles: What awaits Corporate Malaysia in 2027",
+              "date": "2027-01-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-02-pl-2",
+          "headline": "Natural rubber hits a 14-year high as SMR 20 reaches RM10.98 a kilogramme",
+          "verdict": "Positive",
+          "freshness": "current",
+          "publishedDate": "2027-01-02",
+          "detail": "Natural rubber prices have reached their highest level in more than 14 years, with the benchmark Standard Malaysian Rubber 20 climbing to RM10.98 per kilogramme this week amid tightening global supplies and weather-related disruption in major producing countries, The Star reported. Only the opening section of the article was readable; the rest of the body did not render.",
+          "soWhat": "A 14-year high gives Malaysian smallholders and processors a margin window, but the move is supply-driven, and Europe's deforestation rules decide whether that price holds for exports into the EU.",
+          "sources": [
+            {
+              "publisher": "The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2027/01/02/rubbers-rally-meets-europes-green-rules",
+              "title": "Rubber's rally meets Europe's green rules",
+              "date": "2027-01-02"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        },
+        {
+          "id": "2027-01-02-pl-3",
+          "headline": "Indonesia puts palm oil exports behind a state-run verification portal, checking contracts and prices before customs clearance",
+          "verdict": "Watch",
+          "freshness": "current",
+          "publishedDate": "2027-01-01",
+          "detail": "Indonesia launched a monitoring system for shipments of palm oil, coal and ferroalloys, requiring exporters to submit sales contracts and customs declarations through the National Data and Intelligence portal, known as Nadi, operated by state-owned Danantara Sumberdaya Indonesia. The platform lets the agency verify declared prices, volumes and product specifications before customs clears a shipment, although companies can still sell directly to overseas buyers. Nearly 500 exporters registered during a pilot of just over two weeks, with more than three million tonnes of cargo processed, and the launch was marked by a 58,000-tonne coal shipment from PT Bukit Asam to Bangladesh.",
+          "soWhat": "Malaysian planters with Indonesian estates face another verification step and closer scrutiny of transfer prices on exports, while tighter Indonesian supply discipline would support crude palm oil prices for everyone.",
+          "sources": [
+            {
+              "publisher": "The Edge",
+              "url": "https://theedgemalaysia.com/node/831681",
+              "title": "Indonesia launches state-owned Danantara portal to monitor palm oil, coal, ferroalloy exports",
+              "date": "2027-01-01"
+            }
+          ],
+          "watchlistCompanyKeys": []
+        }
+      ]
+    },
+    {
+      "sectorKey": "capitalFinancing",
+      "theme": "No verified in-window licensed-moneylending news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "consumerFinancing",
+      "theme": "No verified in-window civil-servant financing news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "cablesManufacturing",
+      "theme": "No verified in-window cable-manufacturer news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "buildingMaterialsIbs",
+      "theme": "No verified in-window IBS or wall-panel news within stated sources",
+      "items": []
+    },
+    {
+      "sectorKey": "hotels",
+      "theme": "No verified in-window hotel news within stated sources",
+      "items": []
+    }
+  ],
+  "sectorCoverage": {
+    "aiTelcoIct": "2 items: the Energy Commission's January AFA tiers (The Edge) and an AI investor's call to cut bureaucracy (The Sun). Logged exclusions: the SkyeChip cover-story interview, which repeats the joint-venture position already itemised on 1 Jan, plus world technology stories and a cryptocurrency security incident.",
+    "propertyDevelopment": "No verified in-window property development news within stated sources. The Star's 2 Jan business pages carried insight pieces only and Bursa made no announcements.",
+    "construction": "1 item: the Government Procurement Act 2026 disclosure and challenge regime (The Edge). No contract awards were announced, with Bursa closed for the holiday and the weekend.",
+    "propertyInvestment": "No verified in-window retail-property news within stated sources.",
+    "plantation": "3 items: the minimum wage increase and MSME exemption (The Edge), rubber at a 14-year high (The Star) and Indonesia's Danantara export portal (The Edge).",
+    "capitalFinancing": "No verified in-window licensed-moneylending news within stated sources.",
+    "consumerFinancing": "No verified in-window civil-servant financing news within stated sources.",
+    "cablesManufacturing": "No verified in-window cable-manufacturer news within stated sources.",
+    "buildingMaterialsIbs": "No verified in-window IBS or wall-panel news within stated sources.",
+    "hotels": "No verified in-window hotel news within stated sources."
+  },
+  "generalCoverage": [
+    "Edition window: from the 1 Jan edition's verified cutoff (07:26:31 MYT 1 Jan) to the final recheck time recorded in the last check entry. 1 Jan was a public holiday and 2 Jan is a Saturday, so Bursa made no announcements in the window; the newest filing on the exchange list is dated 31 Dec 2026 at 7:29pm.",
+    "Coverage is complete within the stated sources, period and sector scope. The Edge was read through its corporate and Malaysia listings plus the four flash categories (16 nodes in window, five bodies read); The Star's business listing was read in the browser (34 links) with the 2 Jan items triaged by title and two bodies opened; the Malay Mail, FMT, Malaysiakini, The Sun, Bernama and KiniBiz feeds were triaged in full.",
+    "Access gaps this run: TNGlobal, The Malaysian Reserve, NST/Business Times and Berita Harian all returned HTTP 403 to the feed fetch and are unchecked today; Bernama's feed returned a small page; EdgeProp was not swept in the browser; The Star is marked partial because most 2 Jan items were judged by title only and the rubber article's body only partly rendered.",
+    "A holiday-weekend edition: the volume is genuinely thin rather than unsearched, and empty sectors say so. Zetrix watch: no new filing, and the High Court ruling on Bursa's RM105.2m suit remains fixed for 4 Jan 2027."
+  ],
+  "watchlistCoverage": [
+    "No watchlist company appeared in any in-window article body or announcement today. Bursa made no announcements in the window, so there were no filings to scan.",
+    "Zetrix AI is followed as a standing watch, not a watchlist company; nothing new was filed today and the ruling is due on 4 Jan."
+  ],
+  "sourceTally": [
+    {
+      "source": "The Edge",
+      "scanned": 17,
+      "used": 4,
+      "status": "checked",
+      "note": "corporate and Malaysia listings plus the four flash categories read in the browser (16 nodes in window, five bodies read)",
+      "publishers": [
+        "The Edge"
+      ]
+    },
+    {
+      "source": "The Star",
+      "scanned": 34,
+      "used": 1,
+      "status": "partial",
+      "note": "business listing read in the browser (34 links); the 2 Jan items were triaged by title, two bodies opened; the 1 Jan links were already triaged in the previous edition",
+      "publishers": [
+        "The Star"
+      ]
+    },
+    {
+      "source": "Malay Mail",
+      "scanned": 4,
+      "used": 0,
+      "status": "checked",
+      "note": "money feed (50 items, 4 in window); triaged by title, none sector-relevant",
+      "publishers": [
+        "Malay Mail"
+      ]
+    },
+    {
+      "source": "TNGlobal",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "TNGlobal"
+      ]
+    },
+    {
+      "source": "The Malaysian Reserve",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "The Malaysian Reserve"
+      ]
+    },
+    {
+      "source": "NST / Business Times",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "NST / Business Times"
+      ]
+    },
+    {
+      "source": "Berita Harian",
+      "scanned": 0,
+      "used": 0,
+      "status": "blocked",
+      "note": "feed returned HTTP 403; not retried, so unchecked today",
+      "publishers": [
+        "Berita Harian"
+      ]
+    },
+    {
+      "source": "Bernama",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "feed returned a small page with 10 items, none inside the window",
+      "publishers": [
+        "Bernama"
+      ]
+    },
+    {
+      "source": "The Sun",
+      "scanned": 10,
+      "used": 1,
+      "status": "checked",
+      "note": "10 items, all in window; one used, the rest triaged by title",
+      "publishers": [
+        "The Sun"
+      ]
+    },
+    {
+      "source": "FMT",
+      "scanned": 50,
+      "used": 0,
+      "status": "checked",
+      "note": "50 items, all in window; triaged by title, none sector-relevant",
+      "publishers": [
+        "FMT"
+      ]
+    },
+    {
+      "source": "Malaysiakini",
+      "scanned": 4,
+      "used": 0,
+      "status": "checked",
+      "note": "10 items, 4 in window; politics, none sector-relevant",
+      "publishers": [
+        "Malaysiakini"
+      ]
+    },
+    {
+      "source": "KiniBiz",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "10 items, none inside the window",
+      "publishers": [
+        "KiniBiz"
+      ]
+    },
+    {
+      "source": "Bursa announcements",
+      "scanned": 0,
+      "used": 0,
+      "status": "checked",
+      "note": "KLSE Screener list read in the browser; no filing dated 1 or 2 Jan because 1 Jan was a public holiday and 2 Jan is a Saturday",
+      "publishers": [
+        "Bursa announcements"
+      ]
+    }
+  ]
+}
